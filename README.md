@@ -57,11 +57,10 @@
 | 11-20~21 | combat gate pilot / margin / confirm（n=32/32/128） | 8v7（p=1.0）、4v1（p=0.25）；confirm 10v19 且 combat 臂 65 局超时 —— combat 搜索臂有害 |
 | 11-22~23 | combat 价值头 v1（fightWon 目标，holdout AUC 0.979）+ 门控 n=256 | 52 vs 37（p=0.0026，表观 +5.9pp）→ **新鲜 confirm 面板 n=256：29 vs 39（p=0.031，反向）**，未复现；两面板合并 81/512 vs 76/512，净效应为零 |
 
-### 结论与当前方向
+### 结论
 
 - 在"冻结官方战斗、仅接管 CardReward"的干预面上，监督信号（顺序教师、DAgger、critic）与一步偏离 oracle 均未能产生可靠的在线增益；combat 搜索/价值头臂未能在新鲜面板复现 pilot 信号。诚实的判读是：该干预面 + 该类零搜索监督方法的天花板大概率远低于 50%。
 - 本线的方法论资产（可见边界审计、无泄漏采样单元检查、预注册面板纪律、两阶段 confirm 规则）为后续实验提供了防假阳性基础设施——价值头一例正是靠它拦下的。
-- **下一步（2026-11-24 起）已转向**：借鉴 [spire-mentor](https://tfriedel.github.io/spire-mentor/index.html) 的 Instinct 路线（单网络端到端 PPO、零搜索、位精确快速模拟器），主攻其表现最弱的角色 **Necrobinder**（其官方五角色网 4.5B 决策时 A10 胜率 52.8%，六角色中最低）。
 
 ---
 
