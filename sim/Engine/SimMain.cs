@@ -25,6 +25,9 @@ public static class SimMain
         StateEncoder.EncodeAllies = args.Contains("--allies");
         switch (mode)
         {
+            case "teachermulti":
+                MultiDecisionTeacher.Run(Arg, pump, vocab, print);
+                break;
             case "mapcheck":
             {
                 // generate every act's map for many seeds (with --verify-maps: compare against the original algorithm)
@@ -280,6 +283,9 @@ public static class SimMain
                 break;
             case "searchplay":
                 ForkTest.SearchPlay(Arg, pump, vocab, print);
+                break;
+            case "stratplay":
+                StratSearch.Play(Arg, pump, vocab, print);
                 break;
             case "savetest":
                 SaveTest.Run(Arg, pump, vocab, print);

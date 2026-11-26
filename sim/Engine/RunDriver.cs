@@ -35,6 +35,11 @@ public sealed partial class RunDriver : ICardSelector
     readonly RunHistorySummary _history = new();
     readonly DecisionBuilder _build;
     public PolicyFn Policy = (_, _) => 0;
+    /// <summary>Opt-in diagnostic boundary, AFTER a genuine decision/observation is built,
+    /// BEFORE forced-action bypass or Policy. Not a legacy policy callback. Null by default.</summary>
+    public Action<Decision, StateEncoder, bool>? DiagnosticDecisionBoundary;
+    /// <summary>Opt-in diagnostic source fence immediately before top-level action execution.</summary>
+    public Action<Decision, int>? DiagnosticBeforeExecute;
     public Action<string>? Trace;
 
     public RunState State { get; private set; } = null!;
@@ -338,7 +343,9 @@ public sealed partial class RunDriver : ICardSelector
     {
         if (++Steps > MaxSteps) { Fail("step limit; recent: " + string.Join(" | ", _recent)); throw new RunAbortedException(); }
         if (d.Actions.Count == 0) { Fail("decision without actions: " + d.Type); throw new RunAbortedException(); }
-        if (d.Actions.Count == 1 && d.Type != DecisionType.Combat) return 0; // forced: don't bother the policy
+        bool forced = d.Actions.Count == 1 && d.Type != DecisionType.Combat;
+        DiagnosticDecisionBoundary?.Invoke(d, Enc, forced);
+        if (forced) return 0; // legacy behavior unchanged; diagnostic observer cannot select an action
         int a = Policy(d, Enc);
         if (a < 0 || a >= d.Actions.Count) a = 0;
         // the same non-combat choice over and over means it has no effect (a no-op the game refuses):
@@ -511,6 +518,7 @@ public sealed partial class RunDriver : ICardSelector
 
     void Execute(Decision d, int idx)
     {
+        DiagnosticBeforeExecute?.Invoke(d, idx);
         var a = d.Actions[idx];
         switch (a.Type)
         {
