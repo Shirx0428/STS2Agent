@@ -1,0 +1,248 @@
+{
+  "version": "sequential-teacher-supervised-train-v1",
+  "frozen_hkt": "2026-11-18T20:13:55.196472+08:00",
+  "budget_start_hkt": "2026-11-18T20:13:55.196472+08:00",
+  "hard_collection_deadline_hkt": "2026-11-19T01:43:55.196472+08:00",
+  "hard_train_deadline_hkt": "2026-11-19T02:03:55.196472+08:00",
+  "hard_eval_deadline_hkt": "2026-11-19T03:13:55.196472+08:00",
+  "hard_overall_deadline_hkt": "2026-11-19T03:33:55.196472+08:00",
+  "hard_game_deadline_hkt": "2026-11-19T01:43:55.196472+08:00",
+  "collection_seconds": 19800,
+  "train_seconds": 1200,
+  "eval_seconds": 4200,
+  "slack_seconds": 1200,
+  "budget_seconds": 26400,
+  "main_worlds": [
+    {
+      "id": "world_0",
+      "seed": "DAGEYYZUQ5",
+      "numeric_seed": 347967147165009,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_1",
+      "seed": "43SKRD3XLB",
+      "numeric_seed": 705236281642586,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_2",
+      "seed": "YFSNYDQLL1",
+      "numeric_seed": 97521047491798,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_3",
+      "seed": "FV1GEJXA8B",
+      "numeric_seed": 682747231285965,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_4",
+      "seed": "C12DNY7WMU",
+      "numeric_seed": 1739165467445310,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_5",
+      "seed": "TTQFGQTEYA",
+      "numeric_seed": 665093481692361,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_6",
+      "seed": "BGU5KXWFQV",
+      "numeric_seed": 1804487472447571,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_7",
+      "seed": "Y12VHNHTQH",
+      "numeric_seed": 1076493346315586,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    }
+  ],
+  "canaries": [
+    {
+      "id": "canary_0",
+      "seed": "BRK4J5EF8U",
+      "numeric_seed": 1715171877625353,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    },
+    {
+      "id": "canary_1",
+      "seed": "PGKT78SN4Q",
+      "numeric_seed": 1465547054554187,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    }
+  ],
+  "eval_seeds": [
+    {
+      "id": "eval_0",
+      "seed": "YB723C46DR",
+      "numeric_seed": 1541462008564978,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_1",
+      "seed": "5CNH0GZYP5",
+      "numeric_seed": 346390677056061,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_2",
+      "seed": "CEN8JVHF78",
+      "numeric_seed": 499051953414912,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_3",
+      "seed": "CM57JSLS3U",
+      "numeric_seed": 1706830888024450,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_4",
+      "seed": "478VAJYVL2",
+      "numeric_seed": 158723306876634,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_5",
+      "seed": "A1L8XV781U",
+      "numeric_seed": 1702293951189260,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_6",
+      "seed": "4EWT3F9DUE",
+      "numeric_seed": 900737521495936,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_7",
+      "seed": "QR1YAJATC7",
+      "numeric_seed": 447882887182798,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_8",
+      "seed": "7BUJ101KWG",
+      "numeric_seed": 1026045191944013,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_9",
+      "seed": "W5UXD5ZATS",
+      "numeric_seed": 1627434705207904,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_10",
+      "seed": "AK2ZB21TLH",
+      "numeric_seed": 1069324537256656,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_11",
+      "seed": "S96T000EKZ",
+      "numeric_seed": 2038326173456828,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_12",
+      "seed": "M69ZUX2DJR",
+      "numeric_seed": 1550756449833645,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_13",
+      "seed": "2RKCX573V2",
+      "numeric_seed": 173390661554256,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_14",
+      "seed": "0GCPG5TM61",
+      "numeric_seed": 72576705745000,
+      "role": "eval",
+      "split": "eval"
+    },
+    {
+      "id": "eval_15",
+      "seed": "8J1JBVRRA9",
+      "numeric_seed": 565663910847376,
+      "role": "eval",
+      "split": "eval"
+    }
+  ],
+  "max_game_parents": 2,
+  "max_process_calls_per_world": 120,
+  "max_prefix_ordinals": 32,
+  "per_process_timeout_seconds": 180,
+  "total_canary_game_calls_cap": 8,
+  "retries": 0,
+  "training": true,
+  "online_search": false,
+  "distribution": false,
+  "push": false,
+  "merge_with_exp12": false,
+  "merge_with_teacher_pilot": false,
+  "min_examples_to_train": 80,
+  "official_weights_rel": "weights/ironclad.bin",
+  "official_weights_sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17",
+  "isolated_teacher_dll": "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/binary_teacher_prefix_20261117/Sts2Sim.dll",
+  "official_play_dll": "/home/shi/project/sts2ai/sim/bin/Release/net9.0/Sts2Sim.dll",
+  "mixed_play_dll": "/home/shi/project/sts2ai/eval/stratsearch/mixed_play_cardreward_v2/Sts2Sim.dll",
+  "isolated_teacher_dll_sha256": "785c6f7b8b2a7e7499c79dcc250d93749f765a4e72b2ce1e7df7e6b02c930155",
+  "official_play_dll_sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63",
+  "character": "Ironclad",
+  "ascension": 10,
+  "purpose": "sequential_teacher_supervised_train_v2",
+  "student_controls": "CardReward only",
+  "init_from_official_weights": true,
+  "not_using_round1_student_bin": true,
+  "first_round_scope": "expanded labels; mixed CardReward-student eval; no performance jump is promised"
+}

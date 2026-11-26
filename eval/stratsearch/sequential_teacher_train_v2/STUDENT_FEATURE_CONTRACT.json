@@ -1,0 +1,32 @@
+{
+  "schema": "public-obs-only-v1",
+  "allowed_model_input_keys": [
+    "num_tokens",
+    "num_actions",
+    "tok_cat",
+    "tok_num_f32_le_b64",
+    "act_cat",
+    "act_ref",
+    "act_num_f32_le_b64"
+  ],
+  "metadata_only": [
+    "row_id"
+  ],
+  "forbidden": [
+    "seed",
+    "numeric_seed",
+    "world_id",
+    "path",
+    "filename",
+    "outcome",
+    "win",
+    "future",
+    "assignment",
+    "chosen_action",
+    "teacher_value",
+    "terminal_floor",
+    "prefix_hash"
+  ],
+  "candidate_prior": "public-derived frozen policy probabilities; not behavior propensities; optional feature only if recomputed from allowed observation",
+  "labels": "PRIVATE_LABELS only; future outcome/seed never feature values; source PublicCriticRecord unchanged from prior audited public encoder"
+}

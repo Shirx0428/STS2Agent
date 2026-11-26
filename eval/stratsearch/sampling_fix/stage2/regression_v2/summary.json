@@ -1,0 +1,91 @@
+{
+  "status": "STAGE2_LOCAL_REFERENCE_AND_PUBLIC_LEDGER_ONLY_FULL_SAMPLER_NOT_PASSED",
+  "referenceRows": 120,
+  "referenceMismatches": 0,
+  "exhaustiveConditionalPrefixChecks": 97,
+  "smallSampler": {
+    "eventSupport": 3,
+    "relicSupport": 3,
+    "sameKeyReplay": true,
+    "preActionCRN": true,
+    "differentKeyChanges": true,
+    "inputHistoryUnchanged": true,
+    "exactness": "uniform initial permutation prior for this small component ONLY; not posterior over finite real game seeds or entire run state"
+  },
+  "ledgerRegression": [
+    {
+      "seed": "AX67DW3X0K",
+      "complete": true,
+      "actions": 417,
+      "allActionsAndObservationHashesEqual": true,
+      "auditChecks": 126,
+      "auditFailures": 0,
+      "publicEvents": 11,
+      "regularEvents": 8,
+      "unknownEligibility": {
+        "SPIRALING_WHIRLPOOL": 3,
+        "CRYSTAL_SPHERE": 8,
+        "FAKE_MERCHANT": 8,
+        "RANWID_THE_ELDER": 6,
+        "RELIC_TRADER": 8,
+        "SLIPPERY_BRIDGE": 8,
+        "STONE_OF_ALL_TIME": 8,
+        "THE_LEGENDS_WERE_TRUE": 2,
+        "WAR_HISTORIAN_REPY": 8,
+        "WELCOME_TO_WONGOS": 8,
+        "AMALGAMATOR": 4,
+        "COLORFUL_PHILOSOPHERS": 4,
+        "COLOSSAL_FLOWER": 4,
+        "FIELD_OF_MAN_SIZED_HOLES": 4,
+        "ZEN_WEAVER": 4,
+        "GRAVE_OF_THE_FORGOTTEN": 1
+      },
+      "publicRelicChangeSnapshots": 9,
+      "poolSizes": [
+        25,
+        28
+      ],
+      "exactPosteriorRefusals": {
+        "unresolved public eligibility": 8
+      },
+      "publicSchemaLint": true
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "complete": true,
+      "actions": 599,
+      "allActionsAndObservationHashesEqual": true,
+      "auditChecks": 148,
+      "auditFailures": 0,
+      "publicEvents": 10,
+      "regularEvents": 7,
+      "unknownEligibility": {
+        "SPIRALING_WHIRLPOOL": 2,
+        "CRYSTAL_SPHERE": 7,
+        "FAKE_MERCHANT": 7,
+        "RANWID_THE_ELDER": 7,
+        "RELIC_TRADER": 7,
+        "SLIPPERY_BRIDGE": 3,
+        "STONE_OF_ALL_TIME": 7,
+        "THE_LEGENDS_WERE_TRUE": 2,
+        "WAR_HISTORIAN_REPY": 7,
+        "WELCOME_TO_WONGOS": 7,
+        "AMALGAMATOR": 4,
+        "COLORFUL_PHILOSOPHERS": 4,
+        "COLOSSAL_FLOWER": 4,
+        "FIELD_OF_MAN_SIZED_HOLES": 4,
+        "ZEN_WEAVER": 4,
+        "GRAVE_OF_THE_FORGOTTEN": 1
+      },
+      "publicRelicChangeSnapshots": 14,
+      "poolSizes": [
+        25,
+        28
+      ],
+      "exactPosteriorRefusals": {
+        "unresolved public eligibility": 7
+      },
+      "publicSchemaLint": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "hkt": "2026-11-17T21:54:11.258836+08:00",
+  "passed": true,
+  "validation_scope": "terminal_summary_only",
+  "full_trajectory_verified": false,
+  "act_mapping_source": "ab06220cd7409e35e242113533a9b51448cc6303 SimMain.cs:201; teacher v1 CurrentActIndex",
+  "canary": "canary_0",
+  "normal_play_vs_offline_greedy": {
+    "won": false,
+    "floor": 49,
+    "act": 3,
+    "steps": 642,
+    "error": "-"
+  },
+  "normalized_terminal": {
+    "canonical": {
+      "won": false,
+      "floor": 49,
+      "act_index": 2,
+      "steps": 642,
+      "error": null
+    },
+    "play_act_ordinal_raw": 3,
+    "teacher_act_index_raw": 2,
+    "act_index": 2,
+    "teacher_dead_fact": true,
+    "mapping": "play ordinal minus one vs teacher CurrentActIndex",
+    "full_parity_verified": false
+  },
+  "complete_parity": {
+    "full_parity_verified": false,
+    "explicit_standard_death_verified": false,
+    "scope": "terminal_summary_only"
+  },
+  "teacher_reference_seconds": 51.361707800999284,
+  "normal_reference_seconds": 46.31997030200728,
+  "current_public_observation_invariant_to_future_forcing": true,
+  "public_serialization_roundtrip": "C# forward/hash equality enforced for both nodes",
+  "model_feature_keys_exact_allowlist": true,
+  "attempts": []
+}

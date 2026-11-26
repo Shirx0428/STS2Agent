@@ -1,0 +1,72 @@
+{
+  "hkt": "2026-11-20T10:12:29.090976+08:00",
+  "purpose": "dagger_train_v4 (recovered train phase after uint32 seed bug; collection untouched)",
+  "collection": {
+    "n_groups": 181,
+    "worlds": [
+      {
+        "world_id": "world_0",
+        "n_groups": 24,
+        "valid_terminal": true
+      },
+      {
+        "world_id": "world_1",
+        "n_groups": 24,
+        "valid_terminal": true
+      },
+      {
+        "world_id": "world_2",
+        "n_groups": 24,
+        "valid_terminal": true
+      },
+      {
+        "world_id": "world_3",
+        "n_groups": 24,
+        "valid_terminal": true
+      },
+      {
+        "world_id": "world_4",
+        "n_groups": 24,
+        "valid_terminal": true
+      },
+      {
+        "world_id": "world_5",
+        "n_groups": 24,
+        "valid_terminal": true
+      },
+      {
+        "world_id": "world_6",
+        "n_groups": 24,
+        "valid_terminal": true
+      },
+      {
+        "world_id": "world_7",
+        "n_groups": 13,
+        "valid_terminal": null
+      }
+    ]
+  },
+  "train": {
+    "n_groups": 181,
+    "device": "cuda:0",
+    "epochs": 25,
+    "exported_epoch": 25,
+    "hyper": {
+      "lr": 3e-05,
+      "kl_coef": 1.0,
+      "ce_weight": 1.0,
+      "pair_weight": 1.0,
+      "tau": 1.0,
+      "tie_greedy_weight": 0.05,
+      "seed": 20261120
+    },
+    "student_bin": "eval/stratsearch/dagger_train_v4/student/student.bin",
+    "student_pt": "eval/stratsearch/dagger_train_v4/student/student.pt",
+    "loss": "CE(expected-win argmax) + |\u0394mean_win|-weighted pairwise + zero-safe KL",
+    "init": "official STS2NET1 weights only",
+    "dagger_iteration": 1,
+    "walked_by": "v3 wide pairwise student"
+  },
+  "online_eval": "deferred_to_new_preregistered_gate",
+  "not_a_performance_promise": true
+}

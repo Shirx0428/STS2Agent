@@ -1,0 +1,38 @@
+{
+  "frozen_hkt": "2026-11-17T04:54:27.193273+08:00",
+  "seed": 202611170454,
+  "blocks": 8,
+  "nominal_rows": 32768,
+  "n_envs": 2,
+  "deadline_hkt": "2026-11-17T05:10:00+08:00",
+  "max_artifact_bytes": 1073741824,
+  "baseline": {
+    "gamma": 0.9998,
+    "lam": 0.99,
+    "strat_pg_coef": 1,
+    "aux_coef": 0.2,
+    "hp_label_fix": 1,
+    "advantage_normalization": "separate PPO strategic/non-strategic per rollout"
+  },
+  "alternative": {
+    "name": "strategic_lambda_0999",
+    "gamma": 0.9998,
+    "combat_lam": 0.99,
+    "strategic_lam": 0.999,
+    "reward_unchanged": true
+  },
+  "mc": "only observed complete non-error episodes; right-censored roots excluded; realized return not true action advantage",
+  "gradient_panel": {
+    "seed": 202611170455,
+    "max_rows": {
+      "strategic": 64,
+      "combat": 64,
+      "other": 32
+    },
+    "microbatch": 16,
+    "selection": "uniform without replacement within observed decision group, independent of returns/labels"
+  },
+  "confirm8_used": false,
+  "prior_data_gap": "Previous32776 per-step reward/value/logp/prefix/public obs NOT persisted, only1242 combat-end headers plus64-row HP gradient batch. Cannot reconstruct their exact GAE; current collection explicitly new replacement diagnostic, not identical replay.",
+  "training_started": false
+}

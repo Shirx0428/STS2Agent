@@ -1,0 +1,61 @@
+{
+  "hkt": "2026-11-17T02:30:10.455206+08:00",
+  "planned_worlds": 8,
+  "reached_roots": 6,
+  "unreached_worlds": [
+    "pair_04",
+    "pair_06"
+  ],
+  "requested_branches": 24,
+  "valid_branch_labels": 24,
+  "death0_labels": 18,
+  "win_labels": 6,
+  "complete_common_roots": 6,
+  "all_win_roots": 1,
+  "all_lose_roots": 3,
+  "discordant_roots": 2,
+  "all_win_fraction": 0.16666666666666666,
+  "all_lose_fraction": 0.5,
+  "discordant_fraction": 0.3333333333333333,
+  "paired_alt_minus_greedy": {
+    "n_correlated_contrasts": 18,
+    "counts": {
+      "0": 16,
+      "1": 2
+    },
+    "descriptive_mean": 0.1111111111111111,
+    "descriptive_sample_variance": 0.10457516339869281,
+    "variance_across_independent_root_mean_contrasts": 0.029629629629629627,
+    "n_independent_root_means": 6,
+    "note": "Pooled contrasts within root are correlated. One world is not expected Q; variance is descriptive, no policy significance claim."
+  },
+  "censored_or_missing": [],
+  "process_failures": 0,
+  "timeouts": 0,
+  "process_executions": 39,
+  "process_seconds": 752.6013344119983,
+  "collection_wall_seconds": 398.17113679400063,
+  "wall_seconds_per_reached_root": 66.36185613233344,
+  "max_cpu_simulator_parents": 2,
+  "old_greedy_references_matched": 6,
+  "exact_replays": [
+    {
+      "run_id": "pair_00",
+      "match": true
+    }
+  ],
+  "roots_with_divergent_end_rng_counters": 6,
+  "checks_passed": 177,
+  "checks_total": 177,
+  "failures": [],
+  "model_sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17",
+  "collection_dll_sha256": "ed012cb90cb765464191f4704fa369288585fa615ec4c995592abdcd6cae6ec0",
+  "original_dll_sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63",
+  "feature_export_dll_sha256": "7444e3eecf52228b30e54c5b9ad1cb9b11ed4e9d85030c0b1ba7e082e4f977f3",
+  "manifest_sha256": "8fdb9e70b36f33f99a06f5ce3d97a1d0caf681c9d514dfcb578d7d592e69beaf",
+  "frozen_public_latents_sha256": "7db35c93127603eda68d98f1c00cdc923b68d19a07083ab054dd0652bdf88812",
+  "training": false,
+  "expansion": false,
+  "online_search": false,
+  "confirm_used": 0
+}

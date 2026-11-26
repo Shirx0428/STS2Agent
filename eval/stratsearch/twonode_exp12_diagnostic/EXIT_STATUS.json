@@ -1,0 +1,74 @@
+{
+  "status": "SUCCEEDED",
+  "success": true,
+  "canary_passed": true,
+  "merge_with_pilot4": false,
+  "canary_validation_scope": "terminal_summary_only",
+  "full_trajectory_verified": false,
+  "completed_worlds": 12,
+  "hkt": "2026-11-17T19:21:18.182716+08:00",
+  "worlds": {
+    "world_0": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_1": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_2": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_3": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_4": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_5": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 1
+    },
+    "world_6": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_7": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 1
+    },
+    "world_8": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 1
+    },
+    "world_9": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_10": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_11": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    }
+  },
+  "ended_by_absolute_budget": false,
+  "purpose": "diagnostic_privileged_oracle_not_training"
+}

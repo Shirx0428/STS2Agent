@@ -1,0 +1,92 @@
+{
+  "completed_hkt": "2026-11-16T23:36:14.588993+08:00",
+  "tests_passed": 1024,
+  "tests_total": 1024,
+  "forbidden_column_negative_controls": 4,
+  "exact_public_array_hash_checks": 315,
+  "csharp_roundtrip_forward_checks": 24,
+  "episodes": 8,
+  "label_schema": "terminal-label-v1.1",
+  "raw_label_contract_corrections": 2,
+  "terminal_status_counts": {
+    "terminal_death": 6,
+    "terminal_win": 2
+  },
+  "class_balance": {
+    "train": {
+      "runs": 6,
+      "wins": 2,
+      "deaths": 4,
+      "rows": 229,
+      "positive_rows": 100
+    },
+    "validation": {
+      "runs": 2,
+      "wins": 0,
+      "deaths": 2,
+      "rows": 86,
+      "positive_rows": 0
+    }
+  },
+  "decision_type_counts": {
+    "CardReward": 158,
+    "Shop": 77,
+    "Rest": 55,
+    "CardSelect": 25
+  },
+  "feature_rows": 315,
+  "training_smoke": {
+    "floor_aux": {
+      "task": "terminal floor/50 auxiliary regression PIPELINE SMOKE ONLY",
+      "feature_dimension": 106,
+      "steps": 100,
+      "lr": 0.005,
+      "ridge": 0.01,
+      "weighting": "first observed public strategic callback per run, selected by past-only row order; equal weights; no future-length weights",
+      "train_mean_constant_train_mse": 0.05872222222222221,
+      "train_mean_constant_validation_mse": 0.026677777777777776,
+      "train_mse_before": 0.7256666666666666,
+      "train_mse_after": 0.0968877974438006,
+      "validation_mse_before": 0.9603999999999999,
+      "validation_mse_after": 0.3263010249563064,
+      "train_runs": 6,
+      "validation_runs": 2
+    },
+    "win_critic_trained": false,
+    "reason": "First-stage plumbing only; independent sample count is at most6 train/2 validation. Do not fit/claim a useful win/action critic from this data.",
+    "class_balance": {
+      "train": {
+        "runs": 6,
+        "wins": 2,
+        "deaths": 4,
+        "rows": 229,
+        "positive_rows": 100
+      },
+      "validation": {
+        "runs": 2,
+        "wins": 0,
+        "deaths": 2,
+        "rows": 86,
+        "positive_rows": 0
+      }
+    }
+  },
+  "confirmation_used": 0,
+  "warnings": [],
+  "total_data_bytes": 4642311,
+  "finalized_hkt": "2026-11-16T23:38:56.890837+08:00",
+  "actual_full_run_count": 8,
+  "additional_same_seed_regression_replays": 1,
+  "intentional_capped_contract_episodes": 1,
+  "engine_errors": 0,
+  "external_timeouts": 0,
+  "process_nonzero_exits": 0,
+  "physical_dead_flag_on_reference_wins": 2,
+  "reference_win_count": 2,
+  "mean_terminal_floor": 42.875,
+  "sampling_future_queries": 0,
+  "online_policy_changes": 0,
+  "all_final_replay_checks_pass": true,
+  "remaining_processes": [],
+  "note": "2/8 is dataset class balance under unchanged frozen greedy, NOT evidence of improvement.315 rows represent8 independent runs. Floor auxiliary smoke is not a deployed value/policy."
+}

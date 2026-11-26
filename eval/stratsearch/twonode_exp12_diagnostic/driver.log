@@ -1,0 +1,28 @@
+CANARY {"hkt": "2026-11-17T17:50:25.500077+08:00", "passed": true, "validation_scope": "terminal_summary_only", "full_trajectory_verified": false, "act_mapping_source": "ab06220cd7409e35e242113533a9b51448cc6303 SimMain.cs:201; teacher v1 CurrentActIndex", "canary": "canary_0", "normal_play_vs_offline_greedy": {"won": false, "floor": 25, "act": 2, "steps": 237, "error": "-"}, "normalized_terminal": {"canonical": {"won": false, "floor": 25, "act_index": 1, "steps": 237, "error": null}, "play_act_ordinal_raw": 2, "teacher_act_index_raw": 1, "act_index": 1, "teacher_dead_fact": true, "mapping": "play ordinal minus one vs teacher CurrentActIndex", "full_parity_verified": false}, "complete_parity": {"full_parity_verified": false, "explicit_standard_death_verified": false, "scope": "terminal_summary_only"}, "teacher_reference_seconds": 24.280305825996038, "normal_reference_seconds": 18.223326735998853, "current_public_observation_invariant_to_future_forcing": true, "public_serialization_roundtrip": "C# forward/hash equality enforced for both nodes", "model_feature_keys_exact_allowlist": true, "attempts": []}
+MAIN_START 2026-11-17T17:50:25.500170+08:00
+SUMMARY 2026-11-17T18:02:56.146041+08:00 completed 1 of12 {'n_worlds': 12, 'completed': 1, 'unreached_first_node': 0, 'greedy_wins': 0, 'best_at_most_one_wins': 0, 'best_two_node_wins': 0, 'wins_requiring_two_changes': 0}
+WORLD world_1 complete cells 16
+SUMMARY 2026-11-17T18:05:06.230047+08:00 completed 2 of12 {'n_worlds': 12, 'completed': 2, 'unreached_first_node': 0, 'greedy_wins': 0, 'best_at_most_one_wins': 1, 'best_two_node_wins': 1, 'wins_requiring_two_changes': 0}
+WORLD world_0 complete cells 16
+SUMMARY 2026-11-17T18:16:42.072434+08:00 completed 3 of12 {'n_worlds': 12, 'completed': 3, 'unreached_first_node': 0, 'greedy_wins': 0, 'best_at_most_one_wins': 1, 'best_two_node_wins': 2, 'wins_requiring_two_changes': 1}
+WORLD world_3 complete cells 16
+SUMMARY 2026-11-17T18:19:11.973665+08:00 completed 4 of12 {'n_worlds': 12, 'completed': 4, 'unreached_first_node': 0, 'greedy_wins': 0, 'best_at_most_one_wins': 1, 'best_two_node_wins': 2, 'wins_requiring_two_changes': 1}
+WORLD world_2 complete cells 16
+SUMMARY 2026-11-17T18:27:27.247410+08:00 completed 5 of12 {'n_worlds': 12, 'completed': 5, 'unreached_first_node': 0, 'greedy_wins': 0, 'best_at_most_one_wins': 1, 'best_two_node_wins': 2, 'wins_requiring_two_changes': 1}
+WORLD world_4 complete cells 16
+SUMMARY 2026-11-17T18:36:49.688518+08:00 completed 6 of12 {'n_worlds': 12, 'completed': 6, 'unreached_first_node': 0, 'greedy_wins': 1, 'best_at_most_one_wins': 2, 'best_two_node_wins': 3, 'wins_requiring_two_changes': 1}
+WORLD world_5 complete cells 16
+SUMMARY 2026-11-17T18:42:46.075748+08:00 completed 7 of12 {'n_worlds': 12, 'completed': 7, 'unreached_first_node': 0, 'greedy_wins': 1, 'best_at_most_one_wins': 2, 'best_two_node_wins': 3, 'wins_requiring_two_changes': 1}
+WORLD world_6 complete cells 16
+SUMMARY 2026-11-17T18:49:58.736073+08:00 completed 8 of12 {'n_worlds': 12, 'completed': 8, 'unreached_first_node': 0, 'greedy_wins': 2, 'best_at_most_one_wins': 3, 'best_two_node_wins': 4, 'wins_requiring_two_changes': 1}
+WORLD world_7 complete cells 16
+SUMMARY 2026-11-17T19:00:03.085294+08:00 completed 9 of12 {'n_worlds': 12, 'completed': 9, 'unreached_first_node': 0, 'greedy_wins': 3, 'best_at_most_one_wins': 4, 'best_two_node_wins': 5, 'wins_requiring_two_changes': 1}
+WORLD world_8 complete cells 16
+SUMMARY 2026-11-17T19:06:16.354544+08:00 completed 10 of12 {'n_worlds': 12, 'completed': 10, 'unreached_first_node': 0, 'greedy_wins': 3, 'best_at_most_one_wins': 5, 'best_two_node_wins': 6, 'wins_requiring_two_changes': 1}
+WORLD world_9 complete cells 16
+SUMMARY 2026-11-17T19:15:16.335500+08:00 completed 11 of12 {'n_worlds': 12, 'completed': 11, 'unreached_first_node': 0, 'greedy_wins': 3, 'best_at_most_one_wins': 6, 'best_two_node_wins': 7, 'wins_requiring_two_changes': 1}
+WORLD world_10 complete cells 16
+SUMMARY 2026-11-17T19:21:18.132145+08:00 completed 12 of12 {'n_worlds': 12, 'completed': 12, 'unreached_first_node': 0, 'greedy_wins': 3, 'best_at_most_one_wins': 6, 'best_two_node_wins': 7, 'wins_requiring_two_changes': 1}
+WORLD world_11 complete cells 16
+SUMMARY 2026-11-17T19:21:18.164778+08:00 completed 12 of12 {'n_worlds': 12, 'completed': 12, 'unreached_first_node': 0, 'greedy_wins': 3, 'best_at_most_one_wins': 6, 'best_two_node_wins': 7, 'wins_requiring_two_changes': 1}
+DONE 2026-11-17T19:21:18.182940+08:00

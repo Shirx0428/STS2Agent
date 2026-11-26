@@ -1,0 +1,9 @@
+{
+  "pid": 436,
+  "started_hkt": "2026-11-16T23:26:41.912165+08:00",
+  "hard_driver_budget_seconds": 480,
+  "per_run_timeout_seconds": 100,
+  "max_workers": 2,
+  "planned_full_runs": 8,
+  "confirmation_collected": false
+}

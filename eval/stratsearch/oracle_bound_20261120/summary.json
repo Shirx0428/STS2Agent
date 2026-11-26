@@ -1,0 +1,262 @@
+{
+  "hkt": "2026-11-20T19:27:26.476508+08:00",
+  "n_seeds": 16,
+  "oracle_wins": 1,
+  "oracle_errors": 0,
+  "official_wins": 5,
+  "official_errors": 0,
+  "discordant": {
+    "b_oracle_only": 0,
+    "c_official_only": 4
+  },
+  "mcnemar_exact_two_sided_p": 0.125,
+  "mean_floor": {
+    "oracle": 32.5,
+    "official": 42.8
+  },
+  "paired": [
+    {
+      "seed": "VBFFHEGVQ3",
+      "oracle": {
+        "seed": "VBFFHEGVQ3",
+        "won": false,
+        "floor": 22,
+        "nodes": 28
+      },
+      "official": {
+        "seed": "VBFFHEGVQ3",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "LGHKMBN7Y4",
+      "oracle": {
+        "seed": "LGHKMBN7Y4",
+        "won": false,
+        "floor": 33,
+        "nodes": 52
+      },
+      "official": {
+        "seed": "LGHKMBN7Y4",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "MLRM95SN4E",
+      "oracle": {
+        "seed": "MLRM95SN4E",
+        "won": false,
+        "floor": 17,
+        "nodes": 23
+      },
+      "official": {
+        "seed": "MLRM95SN4E",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "A8X7R3ZLUH",
+      "oracle": {
+        "seed": "A8X7R3ZLUH",
+        "won": false,
+        "floor": 28,
+        "nodes": 42
+      },
+      "official": {
+        "seed": "A8X7R3ZLUH",
+        "rc": 0,
+        "won": false,
+        "floor": 46
+      }
+    },
+    {
+      "seed": "TXZ6MDMQKW",
+      "oracle": {
+        "seed": "TXZ6MDMQKW",
+        "won": true,
+        "floor": 49,
+        "nodes": 76
+      },
+      "official": {
+        "seed": "TXZ6MDMQKW",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "JQX9H5H36D",
+      "oracle": {
+        "seed": "JQX9H5H36D",
+        "won": false,
+        "floor": 48,
+        "nodes": 69
+      },
+      "official": {
+        "seed": "JQX9H5H36D",
+        "rc": 0,
+        "won": false,
+        "floor": 36
+      }
+    },
+    {
+      "seed": "F2KDVT5GLS",
+      "oracle": {
+        "seed": "F2KDVT5GLS",
+        "won": false,
+        "floor": 49,
+        "nodes": 69
+      },
+      "official": {
+        "seed": "F2KDVT5GLS",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "8A6P6AXAX0",
+      "oracle": {
+        "seed": "8A6P6AXAX0",
+        "won": false,
+        "floor": 48,
+        "nodes": 70
+      },
+      "official": {
+        "seed": "8A6P6AXAX0",
+        "rc": 0,
+        "won": false,
+        "floor": 24
+      }
+    },
+    {
+      "seed": "Q8SUB2CALM",
+      "oracle": {
+        "seed": "Q8SUB2CALM",
+        "won": false,
+        "floor": 21,
+        "nodes": 29
+      },
+      "official": {
+        "seed": "Q8SUB2CALM",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "4HT4DM3YLL",
+      "oracle": {
+        "seed": "4HT4DM3YLL",
+        "won": false,
+        "floor": 15,
+        "nodes": 19
+      },
+      "official": {
+        "seed": "4HT4DM3YLL",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "YFQZB53ZJH",
+      "oracle": {
+        "seed": "YFQZB53ZJH",
+        "won": false,
+        "floor": 17,
+        "nodes": 25
+      },
+      "official": {
+        "seed": "YFQZB53ZJH",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "90262CCNNU",
+      "oracle": {
+        "seed": "90262CCNNU",
+        "won": false,
+        "floor": 49,
+        "nodes": 70
+      },
+      "official": {
+        "seed": "90262CCNNU",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "VBWZ4LXWQU",
+      "oracle": {
+        "seed": "VBWZ4LXWQU",
+        "won": false,
+        "floor": 25,
+        "nodes": 34
+      },
+      "official": {
+        "seed": "VBWZ4LXWQU",
+        "rc": 0,
+        "won": false,
+        "floor": 25
+      }
+    },
+    {
+      "seed": "R5JMP5VV4W",
+      "oracle": {
+        "seed": "R5JMP5VV4W",
+        "won": false,
+        "floor": 33,
+        "nodes": 58
+      },
+      "official": {
+        "seed": "R5JMP5VV4W",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "EB891EYYME",
+      "oracle": {
+        "seed": "EB891EYYME",
+        "won": false,
+        "floor": 17,
+        "nodes": 29
+      },
+      "official": {
+        "seed": "EB891EYYME",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "E71AQENXQ6",
+      "oracle": {
+        "seed": "E71AQENXQ6",
+        "won": false,
+        "floor": 49,
+        "nodes": 85
+      },
+      "official": {
+        "seed": "E71AQENXQ6",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    }
+  ],
+  "interpretation": "HONEST out-of-combat ceiling with frozen official combat: forked children evaluate candidates on RE-SAMPLED futures (ResetRunAndPlayers+EncounterComponents), i.e. expectation, not the realized future a deployable policy also cannot see. One-step deviation semantics; children continue greedy.",
+  "not_deployable": true,
+  "recovery_note": "official arm rerun after driver mkdir bug; oracle runs untouched"
+}

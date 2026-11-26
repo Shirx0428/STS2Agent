@@ -1,0 +1,10 @@
+{
+  "driver_pid": 131621,
+  "started_hkt": "2026-11-17T23:23:23.008163+08:00",
+  "absolute_deadline": "2026-11-18T02:23:23.003421+08:00",
+  "collection_deadline": "2026-11-18T01:33:23.003421+08:00",
+  "train_deadline": "2026-11-18T01:48:23.003421+08:00",
+  "eval_deadline": "2026-11-18T02:13:23.003421+08:00",
+  "mode": "sequential_teacher_supervised_train",
+  "merge_with_exp12": false
+}

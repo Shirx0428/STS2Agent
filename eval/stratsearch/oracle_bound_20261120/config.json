@@ -1,0 +1,96 @@
+{
+  "status": "RUNNING",
+  "hkt": "2026-11-20T12:02:49.508948+08:00",
+  "n_seeds": 16,
+  "futures": 1,
+  "budget_seconds": 25200,
+  "exclusion_union_count": 121816,
+  "output_dir": "/home/shi/project/sts2ai/eval/stratsearch/oracle_bound_20261120",
+  "output_exists": false,
+  "decision_rule": "ceiling estimate: oracle win rate vs official on same seeds; McNemar reported but this measures a bound, not a deployable policy",
+  "seeds": [
+    {
+      "id": "oracle_0",
+      "seed": "VBFFHEGVQ3",
+      "numeric_seed": 226558585462679
+    },
+    {
+      "id": "oracle_1",
+      "seed": "LGHKMBN7Y4",
+      "numeric_seed": 300415553790400
+    },
+    {
+      "id": "oracle_2",
+      "seed": "MLRM95SN4E",
+      "numeric_seed": 858376993027193
+    },
+    {
+      "id": "oracle_3",
+      "seed": "A8X7R3ZLUH",
+      "numeric_seed": 1083292721941502
+    },
+    {
+      "id": "oracle_4",
+      "seed": "TXZ6MDMQKW",
+      "numeric_seed": 1856733487481757
+    },
+    {
+      "id": "oracle_5",
+      "seed": "JQX9H5H36D",
+      "numeric_seed": 800219751404150
+    },
+    {
+      "id": "oracle_6",
+      "seed": "F2KDVT5GLS",
+      "numeric_seed": 1615207053693559
+    },
+    {
+      "id": "oracle_7",
+      "seed": "8A6P6AXAX0",
+      "numeric_seed": 55933196773644
+    },
+    {
+      "id": "oracle_8",
+      "seed": "Q8SUB2CALM",
+      "numeric_seed": 1311316604049504
+    },
+    {
+      "id": "oracle_9",
+      "seed": "4HT4DM3YLL",
+      "numeric_seed": 1251742086750338
+    },
+    {
+      "id": "oracle_10",
+      "seed": "YFQZB53ZJH",
+      "numeric_seed": 1066071315488150
+    },
+    {
+      "id": "oracle_11",
+      "seed": "90262CCNNU",
+      "numeric_seed": 1740537862860769
+    },
+    {
+      "id": "oracle_12",
+      "seed": "VBWZ4LXWQU",
+      "numeric_seed": 1744559356005651
+    },
+    {
+      "id": "oracle_13",
+      "seed": "R5JMP5VV4W",
+      "numeric_seed": 1830221193854979
+    },
+    {
+      "id": "oracle_14",
+      "seed": "EB891EYYME",
+      "numeric_seed": 889270389474876
+    },
+    {
+      "id": "oracle_15",
+      "seed": "E71AQENXQ6",
+      "numeric_seed": 408823888430352
+    }
+  ],
+  "frozen_hkt": "2026-11-20T12:02:49.509082+08:00",
+  "hard_deadline_hkt": "2026-11-20T19:02:49.509082+08:00",
+  "oracle_dll_sha256": "cca6dae3e8352700f1cad5540992329d284dc45e551f8c845618569a978cf35b"
+}

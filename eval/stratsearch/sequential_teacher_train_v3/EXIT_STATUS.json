@@ -1,0 +1,104 @@
+{
+  "status": "FAILED",
+  "success": false,
+  "canary_passed": true,
+  "trained": true,
+  "canary_id": "canary_0",
+  "canary_validation_scope": "terminal_summary_only",
+  "error_type": "KeyError",
+  "error": "'n_complete_worlds'",
+  "protected_unchanged": true,
+  "hkt": "2026-11-19T18:49:55.052034+08:00",
+  "worlds": {
+    "world_0": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 1,
+      "nodes_changed_from_greedy": 3,
+      "intervened_nodes": 32,
+      "calls": 70,
+      "unreached_first_cardreward": false,
+      "recording_capped": true
+    },
+    "world_1": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 1,
+      "nodes_changed_from_greedy": 1,
+      "intervened_nodes": 32,
+      "calls": 69,
+      "unreached_first_cardreward": false,
+      "recording_capped": true
+    },
+    "world_2": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 1,
+      "sequential_win": 1,
+      "nodes_changed_from_greedy": 0,
+      "intervened_nodes": 32,
+      "calls": 67,
+      "unreached_first_cardreward": false,
+      "recording_capped": true
+    },
+    "world_3": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 0,
+      "nodes_changed_from_greedy": 1,
+      "intervened_nodes": 32,
+      "calls": 74,
+      "unreached_first_cardreward": false,
+      "recording_capped": true
+    },
+    "world_4": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 1,
+      "nodes_changed_from_greedy": 1,
+      "intervened_nodes": 32,
+      "calls": 69,
+      "unreached_first_cardreward": false,
+      "recording_capped": true
+    },
+    "world_5": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 0,
+      "nodes_changed_from_greedy": 1,
+      "intervened_nodes": 32,
+      "calls": 69,
+      "unreached_first_cardreward": false,
+      "recording_capped": true
+    },
+    "world_6": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 0,
+      "nodes_changed_from_greedy": 1,
+      "intervened_nodes": 32,
+      "calls": 66,
+      "unreached_first_cardreward": false,
+      "recording_capped": true
+    },
+    "world_7": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 1,
+      "nodes_changed_from_greedy": 2,
+      "intervened_nodes": 32,
+      "calls": 75,
+      "unreached_first_cardreward": false,
+      "recording_capped": true
+    }
+  },
+  "ended_by_absolute_budget": false,
+  "purpose": "wide_decision_collection_v3"
+}

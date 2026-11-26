@@ -1,0 +1,26 @@
+{
+  "weights/ironclad.bin": {
+    "sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17",
+    "mtime_ns": 1794213629000000000
+  },
+  "weights/ironclad_released_ema.pt": {
+    "sha256": "a695cedcf6a817c8247f234a268c34fa6ba57128fc4c181d892f2adccb04d9f6",
+    "mtime_ns": 1794493432075879930
+  },
+  "sim/bin/Release/net9.0/Sts2Sim.dll": {
+    "sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63",
+    "mtime_ns": 1794846438635367716
+  },
+  "runs/ironclad_hi/latest.pt": {
+    "sha256": "5bb3e46194ef9ab0d5e2a24c92f1e62538e75d73b5a4b8b0440596265e287922",
+    "mtime_ns": 1794578639361440634
+  },
+  "runs/ironclad_hi/STOP": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mtime_ns": 1794578749964691167
+  },
+  "train/sts2ai/ppo.py": {
+    "sha256": "5ba96e4e4d4924230c671408447cc6a455015e998854615e7712985e23f10920",
+    "mtime_ns": 1794469213834555904
+  }
+}

@@ -1,0 +1,130 @@
+MAIN_START 2026-11-21T16:44:20.882272+08:00
+COMBAT_DONE cg_2 won=False floor=7 decisions=69 sec=55
+COMBAT_DONE cg_4 won=False floor=17 decisions=116 sec=172
+COMBAT_DONE cg_3 won=False floor=31 decisions=282 sec=586
+COMBAT_DONE cg_1 won=False floor=49 decisions=464 sec=1053
+COMBAT_DONE cg_5 won=False floor=49 decisions=397 sec=999
+COMBAT_DONE cg_7 won=False floor=24 decisions=217 sec=300
+COMBAT_DONE cg_8 won=False floor=17 decisions=123 sec=168
+COMBAT_DONE cg_9 won=False floor=17 decisions=125 sec=143
+COMBAT_DONE cg_6 won=False floor=49 decisions=423 sec=958
+COMBAT_DONE cg_0 won=False floor=49 decisions=596 sec=1618
+COMBAT_DONE cg_12 won=False floor=48 decisions=388 sec=861
+COMBAT_DONE cg_10 won=False floor=49 decisions=509 sec=1420
+COMBAT_DONE cg_11 won=True floor=49 decisions=593 sec=1750
+COMBAT_DONE cg_13 won=True floor=49 decisions=576 sec=1710
+COMBAT_DONE cg_15 won=True floor=49 decisions=438 sec=1238
+COMBAT_DONE cg_14 won=False floor=48 decisions=568 sec=2002
+COMBAT_DONE cg_18 won=False floor=33 decisions=275 sec=514
+COMBAT_DONE cg_17 won=False floor=49 decisions=487 sec=1610
+COMBAT_DONE cg_21 won=False floor=7 decisions=42 sec=46
+COMBAT_DONE cg_19 won=True floor=49 decisions=348 sec=716
+COMBAT_DONE cg_20 won=False floor=33 decisions=354 sec=656
+COMBAT_DONE cg_16 won=True floor=51 decisions=618 sec=2456
+COMBAT_DONE cg_22 won=False floor=49 decisions=395 sec=1024
+COMBAT_DONE cg_25 won=False floor=48 decisions=381 sec=701
+COMBAT_DONE cg_24 won=True floor=49 decisions=414 sec=1179
+COMBAT_DONE cg_23 won=True floor=49 decisions=556 sec=1348
+COMBAT_DONE cg_27 won=False floor=49 decisions=362 sec=744
+COMBAT_DONE cg_26 won=False floor=49 decisions=481 sec=1261
+COMBAT_DONE cg_28 won=False floor=49 decisions=435 sec=958
+COMBAT_DONE cg_29 won=False floor=49 decisions=427 sec=1137
+COMBAT_DONE cg_32 won=False floor=40 decisions=357 sec=599
+COMBAT_DONE cg_30 won=False floor=45 decisions=419 sec=860
+COMBAT_DONE cg_31 won=False floor=49 decisions=441 sec=1015
+COMBAT_DONE cg_36 won=False floor=33 decisions=287 sec=405
+COMBAT_DONE cg_37 won=False floor=17 decisions=127 sec=150
+COMBAT_DONE cg_34 won=False floor=49 decisions=341 sec=940
+COMBAT_DONE cg_33 won=False floor=49 decisions=479 sec=1515
+COMBAT_DONE cg_35 won=False floor=48 decisions=447 sec=1179
+COMBAT_DONE cg_40 won=False floor=7 decisions=66 sec=63
+COMBAT_DONE cg_41 won=False floor=17 decisions=98 sec=160
+COMBAT_DONE cg_38 won=False floor=49 decisions=356 sec=637
+COMBAT_DONE cg_39 won=False floor=48 decisions=388 sec=961
+COMBAT_DONE cg_45 won=False floor=14 decisions=69 sec=71
+COMBAT_DONE cg_43 won=False floor=48 decisions=484 sec=1070
+COMBAT_DONE cg_42 won=True floor=49 decisions=466 sec=1342
+COMBAT_DONE cg_46 won=False floor=43 decisions=286 sec=792
+COMBAT_DONE cg_44 won=True floor=49 decisions=501 sec=1574
+COMBAT_DONE cg_48 won=False floor=39 decisions=306 sec=614
+COMBAT_DONE cg_49 won=False floor=49 decisions=413 sec=1063
+COMBAT_DONE cg_51 won=False floor=48 decisions=347 sec=676
+COMBAT_DONE cg_53 won=False floor=17 decisions=90 sec=114
+COMBAT_DONE cg_52 won=False floor=27 decisions=214 sec=317
+COMBAT_DONE cg_50 won=False floor=49 decisions=479 sec=1109
+COMBAT_DONE cg_47 won=False floor=49 decisions=630 sec=1938
+COMBAT_DONE cg_54 won=False floor=49 decisions=336 sec=661
+COMBAT_DONE cg_55 won=True floor=49 decisions=446 sec=747
+COMBAT_DONE cg_56 won=False floor=48 decisions=429 sec=972
+COMBAT_DONE cg_58 won=False floor=49 decisions=446 sec=1127
+COMBAT_DONE cg_59 won=False floor=49 decisions=445 sec=998
+COMBAT_DONE cg_60 won=False floor=35 decisions=338 sec=858
+COMBAT_DONE cg_57 won=False floor=48 decisions=605 sec=1648
+COMBAT_DONE cg_61 won=False floor=33 decisions=270 sec=450
+COMBAT_DONE cg_63 won=False floor=17 decisions=139 sec=244
+COMBAT_DEADLINE cg_65
+COMBAT_DEADLINE cg_64
+COMBAT_DEADLINE cg_62
+COMBAT_DEADLINE cg_66
+COMBAT_DEADLINE cg_67
+COMBAT_DEADLINE cg_68
+COMBAT_DEADLINE cg_69
+COMBAT_DEADLINE cg_70
+COMBAT_DEADLINE cg_71
+COMBAT_DEADLINE cg_72
+COMBAT_DEADLINE cg_73
+COMBAT_DEADLINE cg_74
+COMBAT_DEADLINE cg_75
+COMBAT_DEADLINE cg_77
+COMBAT_DEADLINE cg_76
+COMBAT_DEADLINE cg_78
+COMBAT_DEADLINE cg_79
+COMBAT_DEADLINE cg_80
+COMBAT_DEADLINE cg_81
+COMBAT_DEADLINE cg_82
+COMBAT_DEADLINE cg_83
+COMBAT_DEADLINE cg_84
+COMBAT_DEADLINE cg_85
+COMBAT_DEADLINE cg_86
+COMBAT_DEADLINE cg_87
+COMBAT_DEADLINE cg_88
+COMBAT_DEADLINE cg_89
+COMBAT_DEADLINE cg_90
+COMBAT_DEADLINE cg_91
+COMBAT_DEADLINE cg_92
+COMBAT_DEADLINE cg_93
+COMBAT_DEADLINE cg_94
+COMBAT_DEADLINE cg_95
+COMBAT_DEADLINE cg_96
+COMBAT_DEADLINE cg_97
+COMBAT_DEADLINE cg_98
+COMBAT_DEADLINE cg_99
+COMBAT_DEADLINE cg_100
+COMBAT_DEADLINE cg_101
+COMBAT_DEADLINE cg_102
+COMBAT_DEADLINE cg_103
+COMBAT_DEADLINE cg_104
+COMBAT_DEADLINE cg_105
+COMBAT_DEADLINE cg_106
+COMBAT_DEADLINE cg_107
+COMBAT_DEADLINE cg_108
+COMBAT_DEADLINE cg_109
+COMBAT_DEADLINE cg_110
+COMBAT_DEADLINE cg_111
+COMBAT_DEADLINE cg_112
+COMBAT_DEADLINE cg_113
+COMBAT_DEADLINE cg_114
+COMBAT_DEADLINE cg_117
+COMBAT_DEADLINE cg_115
+COMBAT_DEADLINE cg_116
+COMBAT_DEADLINE cg_118
+COMBAT_DEADLINE cg_119
+COMBAT_DEADLINE cg_120
+COMBAT_DEADLINE cg_121
+COMBAT_DEADLINE cg_122
+COMBAT_DEADLINE cg_124
+COMBAT_DEADLINE cg_123
+COMBAT_DEADLINE cg_125
+COMBAT_DEADLINE cg_126
+COMBAT_DEADLINE cg_127
+RESULT {"combat_wins": 10, "official_wins": 19, "discordant": {"b_combat_only": 5, "c_official_only": 4}, "mcnemar_exact_two_sided_p": 1.0, "mean_floor": {"combat": 40.0, "official": 40.0}}

@@ -1,0 +1,1 @@
+{"status":"SOURCE_BOUNDARY_DIAGNOSTIC_NOT_GLOBAL_SAFETY_CERTIFICATE","nodes":8,"forks":289,"hung":0,"errors":0,"changed":0,"minutes":1.51301429,"runs":[{"seed":"AX67DW3X0K","Won":false,"floor":39,"Steps":449,"error":null},{"seed":"WLHSV4VHNZ","Won":false,"floor":43,"Steps":636,"error":null}]}

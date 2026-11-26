@@ -1,0 +1,74 @@
+{
+  "version": "full-sequential-teacher-pilot-v1",
+  "frozen_hkt": "2026-11-17T21:52:24.571020+08:00",
+  "budget_start_hkt": "2026-11-17T21:52:24.571020+08:00",
+  "hard_game_deadline_hkt": "2026-11-17T22:52:19.571020+08:00",
+  "hard_overall_deadline_hkt": "2026-11-17T22:52:24.571020+08:00",
+  "main_worlds": [
+    {
+      "id": "world_0",
+      "seed": "1N2TEDZDL3",
+      "numeric_seed": 218601248928397,
+      "k1": 1,
+      "k2": 2,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_1",
+      "seed": "P765WUKJ20",
+      "numeric_seed": 4547671881957,
+      "k1": 1,
+      "k2": 2,
+      "role": "dev_label_only",
+      "split": "describe"
+    }
+  ],
+  "canaries": [
+    {
+      "id": "canary_0",
+      "seed": "5YWR1B6J6Y",
+      "numeric_seed": 1954613723229685,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    },
+    {
+      "id": "canary_1",
+      "seed": "SCHU43LUL6",
+      "numeric_seed": 401519527361270,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    }
+  ],
+  "max_game_parents": 2,
+  "max_process_calls_per_world": 100,
+  "max_prefix_ordinals": 32,
+  "tie_break": "lexicographic: higher y_win, then higher floor, then keep the official greedy action if still tied, then smaller stable action index",
+  "myopic_not_globally_optimal": true,
+  "k_policy": "path-local eligible CardReward ordinals discovered at run time; unreached worlds are kept, not replaced, and no Q/win is fabricated",
+  "skip_is_legal": true,
+  "shop_remove_upgrade_included": false,
+  "per_process_timeout_seconds": 180,
+  "total_canary_game_calls_cap": 8,
+  "retries": 0,
+  "training": false,
+  "online_search": false,
+  "distribution": false,
+  "push": false,
+  "merge_with_exp12": false,
+  "merge_with_teacher_pilot": false,
+  "confirm8_used": false,
+  "sampler_seed": 202611172120,
+  "canary_validation_scope": "terminal_summary_only",
+  "full_trajectory_verified": false,
+  "canary_execution_note": "Two canaries are configured; canary() returns after the first that reaches node1.",
+  "teacher_prefix_schema": "privileged-prefix-card-node-LABEL-only-v1",
+  "old_two_slot_schema_reserved_for_unprefixed_runs": "privileged-two-card-node-LABEL-only-v1",
+  "patched_teacher_cs_sha256": "cb9b852e75442f1399e5024cabe1da73894801f5314e7e527195a923c917830d",
+  "isolated_teacher_dll": "binary_teacher_prefix_20261117/Sts2Sim.dll",
+  "isolated_teacher_dll_sha256": "785c6f7b8b2a7e7499c79dcc250d93749f765a4e72b2ce1e7df7e6b02c930155",
+  "historical_teacher_dll_sha256": "a1d91654f50bd04360816c34e218b17410d27ac6597f7cff05c9b498ce63b069",
+  "official_play_dll_sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63"
+}

@@ -1,0 +1,8 @@
+{
+  "weights/ironclad.bin": true,
+  "weights/ironclad_released_ema.pt": true,
+  "sim/bin/Release/net9.0/Sts2Sim.dll": true,
+  "runs/ironclad_hi/latest.pt": true,
+  "runs/ironclad_hi/STOP": true,
+  "train/sts2ai/ppo.py": true
+}

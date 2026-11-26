@@ -1,0 +1,39 @@
+{
+  "frozen_hkt": "2026-11-17T04:27:09.615687+08:00",
+  "absolute_deadline_hkt": "2026-11-17T04:49:00+08:00",
+  "one_main_model": true,
+  "features": "256 frozen policy_mlp per-action latents; within-root differences remove additive common state component; nonlinear state-action interactions remain",
+  "loss": "0.5 * mean_over_train_roots(mean_over_unordered_action_pairs((beta dot (h_i-h_j)/train_scalar_RMS - (Y_i-Y_j))^2)) + 0.5*lambda*||beta||^2",
+  "no_intercept": true,
+  "no_pca": true,
+  "normalization": "one scalar RMS of train root-weighted pair-difference coordinates, no mean; refit in each training LOO fold",
+  "root_weighting": "each root equal weight; each of its unordered pairs weight1/C(M,2). All-win/all-lose roots retained with tie target0, NOT binary negative pairs or independent examples.",
+  "lambda_grid": [
+    1.0,
+    10.0,
+    100.0
+  ],
+  "selection": "42-fold leave-one-whole-train-root-out MSE, every fold train-only preprocessing; choose min root-mean CV MSE, ties <=1e-12 choose largest lambda; no val parameter selection",
+  "tie_rule": "absolute score tolerance1e-10; if greedy within top tie choose greedy; otherwise descending original public policy probability then lowest action index",
+  "tie_tolerance": 1e-10,
+  "baselines": [
+    "original greedy action",
+    "official stored policy action probabilities, full ranking; top choice should equal greedy",
+    "previous frozen action-Q full256, transported descriptive baseline only"
+  ],
+  "negative_control": "LOO-root sensitivity at selected lambda: coefficients cosine/L2 change and predictions on TRAIN roots only; no using val results to select sensitivity models",
+  "metrics": [
+    "selected branch win over14 independent val roots",
+    "root bootstrap paired win difference vs greedy",
+    "all-root and mixed-outcome-root top-choice hits and pair concordance separately",
+    "pair-difference regression MSE, root averaged"
+  ],
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 202611170424,
+  "labels": "real terminal win after forced root action then frozen greedy; no floor target",
+  "validation": "single evaluation after model and all public-input predictions frozen; read val_targets.sealed.json only in evaluate.py",
+  "confirm_used": 0,
+  "new_game_runs": 0,
+  "new_collection": false,
+  "deployed": false
+}

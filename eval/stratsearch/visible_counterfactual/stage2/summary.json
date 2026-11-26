@@ -1,0 +1,3077 @@
+{
+  "status": "EXPLICIT_PUBLIC_BOUNDARIES_TESTED_NOT_WHOLE_GAME_PROOF",
+  "driver": {
+    "status": "SOURCE_BOUNDARY_DIAGNOSTIC_NOT_GLOBAL_SAFETY_CERTIFICATE",
+    "nodes": 8,
+    "forks": 291,
+    "hung": 0,
+    "errors": 0,
+    "changed": 0,
+    "minutes": 1.52563499,
+    "runs": [
+      {
+        "seed": "AX67DW3X0K",
+        "Won": false,
+        "floor": 39,
+        "Steps": 449,
+        "error": null
+      },
+      {
+        "seed": "WLHSV4VHNZ",
+        "Won": false,
+        "floor": 43,
+        "Steps": 636,
+        "error": null
+      }
+    ]
+  },
+  "controls": {
+    "rngBefore": true,
+    "rngThrows": true,
+    "queueBefore": true,
+    "queueThrows": true,
+    "mechanism": "actual state poisoning, no method interception or JIT flags"
+  },
+  "coverage": {
+    "CardReward": {
+      "nodes": 3,
+      "candidates": 12,
+      "baselineCaptures": 12,
+      "invariant01": 12,
+      "poisonMatch": 12,
+      "unchangedAndPoisonMatch": 12
+    },
+    "Rest": {
+      "nodes": 2,
+      "candidates": 34,
+      "baselineCaptures": 34,
+      "invariant01": 34,
+      "poisonMatch": 34,
+      "unchangedAndPoisonMatch": 34
+    },
+    "CardSelect": {
+      "nodes": 2,
+      "candidates": 27,
+      "baselineCaptures": 27,
+      "invariant01": 27,
+      "poisonMatch": 27,
+      "unchangedAndPoisonMatch": 27
+    },
+    "Shop": {
+      "nodes": 1,
+      "candidates": 22,
+      "baselineCaptures": 22,
+      "invariant01": 22,
+      "poisonMatch": 22,
+      "unchangedAndPoisonMatch": 22
+    }
+  },
+  "statuses": {
+    "SOURCE_BOUNDARY_CAPTURE": 285,
+    "SOURCE_MAP_EXECUTION_FENCE": 1,
+    "CONTROL_PUBLIC_CHANGE_DETECTED": 2,
+    "NEED_SECONDARY": 3
+  },
+  "parentAudits": 8,
+  "parentFailures": 0,
+  "snapshotRoundTripFailures": 0,
+  "capturedKnownHiddenChanged": 0,
+  "invariance": [
+    {
+      "node": 1,
+      "action": 2,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 1,
+      "action": 0,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 1,
+      "action": 1,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 1,
+      "action": 3,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 2,
+      "action": 1,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 2,
+      "action": 0,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 2,
+      "action": 2,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 2,
+      "action": 3,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 3,
+      "action": 2,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 3,
+      "action": 0,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 3,
+      "action": 1,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 3,
+      "action": 3,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 0,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 2,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 0,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 2,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 3,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 4,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 5,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 6,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 7,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 8,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 9,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 10,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 11,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 12,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 13,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 14,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 0,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 2,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 0,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 2,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 3,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 4,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 5,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 6,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 7,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 8,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 9,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 10,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 11,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 12,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 13,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 14,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 8,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 0,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 1,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 2,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 3,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 4,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 5,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 6,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 7,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 9,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 10,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 11,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 12,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 13,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 6,
+      "action": 14,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 8,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 0,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 1,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 2,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 3,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 4,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 5,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 6,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 7,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 9,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 10,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 7,
+      "action": 11,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 1,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 0,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 2,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 3,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 4,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 5,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 7,
+      "secondary": -1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 0,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 1,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 2,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 3,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 4,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 5,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 6,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 7,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 8,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 9,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 10,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 11,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 12,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 13,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 14,
+      "captureWorlds": [
+        0,
+        1,
+        2
+      ],
+      "invariant01": true,
+      "poisonMatch": true,
+      "knownHiddenUnchanged01": true
+    }
+  ],
+  "distribution": [
+    {
+      "type": "CardReward",
+      "forced": false,
+      "count": 35,
+      "meanPWin": 0.09460077811428572,
+      "minPWin": 0.00303813,
+      "maxPWin": 0.30585563,
+      "meanTokens": 34.94285714285714,
+      "actionCounts": [
+        4
+      ]
+    },
+    {
+      "type": "CardSelect",
+      "forced": false,
+      "count": 60,
+      "meanPWin": 0.09762487118116667,
+      "minPWin": 0.00040817287,
+      "maxPWin": 0.2969719,
+      "meanTokens": 61.266666666666666,
+      "actionCounts": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        20,
+        24,
+        27
+      ]
+    },
+    {
+      "type": "Event",
+      "forced": false,
+      "count": 30,
+      "meanPWin": 0.08870385101333333,
+      "minPWin": 0.0027746444,
+      "maxPWin": 0.25938904,
+      "meanTokens": 32.833333333333336,
+      "actionCounts": [
+        2,
+        3
+      ]
+    },
+    {
+      "type": "Event",
+      "forced": true,
+      "count": 2,
+      "meanPWin": 0.08159944,
+      "minPWin": 0.06420167,
+      "maxPWin": 0.09899721,
+      "meanTokens": 40.5,
+      "actionCounts": [
+        1
+      ]
+    },
+    {
+      "type": "Map",
+      "forced": false,
+      "count": 21,
+      "meanPWin": 0.10179320707142857,
+      "minPWin": 0.0106235035,
+      "maxPWin": 0.2945593,
+      "meanTokens": 36.42857142857143,
+      "actionCounts": [
+        2,
+        3
+      ]
+    },
+    {
+      "type": "Map",
+      "forced": true,
+      "count": 63,
+      "meanPWin": 0.09703243836269841,
+      "minPWin": 0.00081518845,
+      "maxPWin": 0.28446048,
+      "meanTokens": 33.507936507936506,
+      "actionCounts": [
+        1
+      ]
+    },
+    {
+      "type": "Rest",
+      "forced": false,
+      "count": 14,
+      "meanPWin": 0.08972568014285714,
+      "minPWin": 0.02015575,
+      "maxPWin": 0.19701181,
+      "meanTokens": 33.857142857142854,
+      "actionCounts": [
+        3,
+        4
+      ]
+    },
+    {
+      "type": "Rewards",
+      "forced": false,
+      "count": 60,
+      "meanPWin": 0.10015978149666667,
+      "minPWin": 0.0025299883,
+      "maxPWin": 0.30617052,
+      "meanTokens": 35.95,
+      "actionCounts": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "type": "Shop",
+      "forced": false,
+      "count": 12,
+      "meanPWin": 0.14024420933333334,
+      "minPWin": 0.021916443,
+      "maxPWin": 0.22182454,
+      "meanTokens": 52.083333333333336,
+      "actionCounts": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "type": "Shop",
+      "forced": true,
+      "count": 4,
+      "meanPWin": 0.1223867975,
+      "minPWin": 0.046285555,
+      "maxPWin": 0.18936808,
+      "meanTokens": 48.75,
+      "actionCounts": [
+        1
+      ]
+    },
+    {
+      "type": "Treasure",
+      "forced": false,
+      "count": 6,
+      "meanPWin": 0.113877504,
+      "minPWin": 0.078149244,
+      "maxPWin": 0.21218285,
+      "meanTokens": 35.166666666666664,
+      "actionCounts": [
+        2
+      ]
+    }
+  ],
+  "regression": [
+    {
+      "seed": "AX67DW3X0K",
+      "actions": 417,
+      "expected": 417,
+      "equal": true
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "actions": 599,
+      "expected": 599,
+      "equal": true
+    }
+  ],
+  "exceptions": {},
+  "neighborComparisons": [
+    {
+      "seed": "AX67DW3X0K",
+      "step": 26,
+      "forcedPWin": 0.09040426,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 25,
+        "type": "CardReward",
+        "floor": 2,
+        "PWin": 0.08715005,
+        "numTokens": 16,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 27,
+        "type": "Event",
+        "floor": 3,
+        "PWin": 0.10294448,
+        "numTokens": 18,
+        "numActions": 3
+      },
+      "deltaPrevious": 0.0032542099999999935,
+      "deltaNext": -0.012540220000000005
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 28,
+      "forcedPWin": 0.09448099,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 27,
+        "type": "Event",
+        "floor": 3,
+        "PWin": 0.10294448,
+        "numTokens": 18,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 29,
+        "type": "Combat",
+        "floor": 4,
+        "PWin": 0.07827543,
+        "numTokens": 26,
+        "numActions": 8
+      },
+      "deltaPrevious": -0.008463490000000004,
+      "deltaNext": 0.016205560000000008
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 45,
+      "forcedPWin": 0.068153515,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 44,
+        "type": "CardReward",
+        "floor": 4,
+        "PWin": 0.07761448,
+        "numTokens": 20,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 46,
+        "type": "Combat",
+        "floor": 5,
+        "PWin": 0.05992049,
+        "numTokens": 29,
+        "numActions": 10
+      },
+      "deltaPrevious": -0.009460965000000002,
+      "deltaNext": 0.008233024999999998
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 55,
+      "forcedPWin": 0.04990453,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 54,
+        "type": "CardReward",
+        "floor": 5,
+        "PWin": 0.049175248,
+        "numTokens": 22,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 56,
+        "type": "Event",
+        "floor": 6,
+        "PWin": 0.05012173,
+        "numTokens": 23,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.0007292820000000047,
+      "deltaNext": -0.00021720000000000073
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 57,
+      "forcedPWin": 0.056190427,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 56,
+        "type": "Event",
+        "floor": 6,
+        "PWin": 0.05012173,
+        "numTokens": 23,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 58,
+        "type": "Combat",
+        "floor": 7,
+        "PWin": 0.035525557,
+        "numTokens": 33,
+        "numActions": 9
+      },
+      "deltaPrevious": 0.006068696999999998,
+      "deltaNext": 0.020664870000000002
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 77,
+      "forcedPWin": 0.10911713,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 76,
+        "type": "CardReward",
+        "floor": 7,
+        "PWin": 0.11418344,
+        "numTokens": 24,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 78,
+        "type": "Combat",
+        "floor": 8,
+        "PWin": 0.063514024,
+        "numTokens": 40,
+        "numActions": 9
+      },
+      "deltaPrevious": -0.0050663099999999905,
+      "deltaNext": 0.045603106000000004
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 103,
+      "forcedPWin": 0.033030633,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 102,
+        "type": "CardReward",
+        "floor": 8,
+        "PWin": 0.039441593,
+        "numTokens": 25,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 104,
+        "type": "Rest",
+        "floor": 9,
+        "PWin": 0.04105147,
+        "numTokens": 24,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.00641096,
+      "deltaNext": -0.008020837000000003
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 105,
+      "forcedPWin": 0.054201752,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 104,
+        "type": "Rest",
+        "floor": 9,
+        "PWin": 0.04105147,
+        "numTokens": 24,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 106,
+        "type": "Treasure",
+        "floor": 10,
+        "PWin": 0.08506358,
+        "numTokens": 23,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.013150282,
+      "deltaNext": -0.030861828
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 107,
+      "forcedPWin": 0.08693275,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 106,
+        "type": "Treasure",
+        "floor": 10,
+        "PWin": 0.08506358,
+        "numTokens": 23,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 108,
+        "type": "Rest",
+        "floor": 11,
+        "PWin": 0.080152586,
+        "numTokens": 25,
+        "numActions": 3
+      },
+      "deltaPrevious": 0.0018691700000000033,
+      "deltaNext": 0.006780164000000005
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 109,
+      "forcedPWin": 0.09445147,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 108,
+        "type": "Rest",
+        "floor": 11,
+        "PWin": 0.080152586,
+        "numTokens": 25,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 110,
+        "type": "Event",
+        "floor": 12,
+        "PWin": 0.07815955,
+        "numTokens": 25,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.014298883999999998,
+      "deltaNext": 0.01629192
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 123,
+      "forcedPWin": 0.07745688,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 122,
+        "type": "Rest",
+        "floor": 13,
+        "PWin": 0.083413646,
+        "numTokens": 29,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 124,
+        "type": "Combat",
+        "floor": 14,
+        "PWin": 0.06563039,
+        "numTokens": 44,
+        "numActions": 8
+      },
+      "deltaPrevious": -0.005956765999999988,
+      "deltaNext": 0.011826490000000009
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 133,
+      "forcedPWin": 0.049178828,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 131,
+        "type": "Map",
+        "floor": 14,
+        "PWin": 0.06023946,
+        "numTokens": 30,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 134,
+        "type": "Rest",
+        "floor": 16,
+        "PWin": 0.04719535,
+        "numTokens": 30,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.011060632,
+      "deltaNext": 0.001983478000000004
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 136,
+      "forcedPWin": 0.04914547,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 135,
+        "type": "CardSelect",
+        "floor": 16,
+        "PWin": 0.04387383,
+        "numTokens": 33,
+        "numActions": 15
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 137,
+        "type": "Combat",
+        "floor": 17,
+        "PWin": 0.036342,
+        "numTokens": 48,
+        "numActions": 8
+      },
+      "deltaPrevious": 0.005271639999999994,
+      "deltaNext": 0.012803469999999997
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 172,
+      "forcedPWin": 0.09733661,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 171,
+        "type": "CardReward",
+        "floor": 17,
+        "PWin": 0.08059464,
+        "numTokens": 31,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 174,
+        "type": "Event",
+        "floor": 18,
+        "PWin": 0.044218756,
+        "numTokens": 36,
+        "numActions": 3
+      },
+      "deltaPrevious": 0.01674197000000001,
+      "deltaNext": 0.053117854000000006
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 173,
+      "forcedPWin": 0.07698897,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 171,
+        "type": "CardReward",
+        "floor": 17,
+        "PWin": 0.08059464,
+        "numTokens": 31,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 174,
+        "type": "Event",
+        "floor": 18,
+        "PWin": 0.044218756,
+        "numTokens": 36,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.0036056699999999914,
+      "deltaNext": 0.032770214000000006
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 193,
+      "forcedPWin": 0.07108072,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 192,
+        "type": "CardReward",
+        "floor": 19,
+        "PWin": 0.063885026,
+        "numTokens": 34,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 194,
+        "type": "Event",
+        "floor": 20,
+        "PWin": 0.064600594,
+        "numTokens": 33,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.0071956940000000025,
+      "deltaNext": 0.006480126000000003
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 212,
+      "forcedPWin": 0.10799868,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 211,
+        "type": "CardReward",
+        "floor": 21,
+        "PWin": 0.08930652,
+        "numTokens": 36,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 213,
+        "type": "Combat",
+        "floor": 22,
+        "PWin": 0.060201515,
+        "numTokens": 61,
+        "numActions": 15
+      },
+      "deltaPrevious": 0.01869216,
+      "deltaNext": 0.047797165
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 247,
+      "forcedPWin": 0.062734455,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 246,
+        "type": "CardReward",
+        "floor": 22,
+        "PWin": 0.0565663,
+        "numTokens": 36,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 248,
+        "type": "Event",
+        "floor": 23,
+        "PWin": 0.0658508,
+        "numTokens": 36,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.006168154999999995,
+      "deltaNext": -0.0031163450000000065
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 250,
+      "forcedPWin": 0.061084867,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 249,
+        "type": "CardSelect",
+        "floor": 23,
+        "PWin": 0.06833643,
+        "numTokens": 36,
+        "numActions": 13
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 251,
+        "type": "Rest",
+        "floor": 24,
+        "PWin": 0.07372813,
+        "numTokens": 36,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.0072515630000000025,
+      "deltaNext": -0.012643263000000002
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 252,
+      "forcedPWin": 0.08472407,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 251,
+        "type": "Rest",
+        "floor": 24,
+        "PWin": 0.07372813,
+        "numTokens": 36,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 253,
+        "type": "Treasure",
+        "floor": 25,
+        "PWin": 0.11048359,
+        "numTokens": 35,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.010995939999999996,
+      "deltaNext": -0.025759520000000008
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 254,
+      "forcedPWin": 0.12091268,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 253,
+        "type": "Treasure",
+        "floor": 25,
+        "PWin": 0.11048359,
+        "numTokens": 35,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 255,
+        "type": "Treasure",
+        "floor": 26,
+        "PWin": 0.078149244,
+        "numTokens": 35,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.010429089999999988,
+      "deltaNext": 0.04276343599999999
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 259,
+      "forcedPWin": 0.077005915,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 258,
+        "type": "CardSelect",
+        "floor": 27,
+        "PWin": 0.06606125,
+        "numTokens": 36,
+        "numActions": 12
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 260,
+        "type": "Event",
+        "floor": 28,
+        "PWin": 0.06587014,
+        "numTokens": 37,
+        "numActions": 3
+      },
+      "deltaPrevious": 0.010944664999999992,
+      "deltaNext": 0.011135775
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 265,
+      "forcedPWin": 0.056248266,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 264,
+        "type": "Event",
+        "floor": 30,
+        "PWin": 0.0460688,
+        "numTokens": 38,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 266,
+        "type": "Combat",
+        "floor": 31,
+        "PWin": 0.037186697,
+        "numTokens": 57,
+        "numActions": 7
+      },
+      "deltaPrevious": 0.010179465999999998,
+      "deltaNext": 0.019061569
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 299,
+      "forcedPWin": 0.034688357,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 298,
+        "type": "Rewards",
+        "floor": 31,
+        "PWin": 0.026508715,
+        "numTokens": 38,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 300,
+        "type": "Rest",
+        "floor": 32,
+        "PWin": 0.022608317,
+        "numTokens": 40,
+        "numActions": 4
+      },
+      "deltaPrevious": 0.008179642000000004,
+      "deltaNext": 0.012080040000000004
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 301,
+      "forcedPWin": 0.028836874,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 300,
+        "type": "Rest",
+        "floor": 32,
+        "PWin": 0.022608317,
+        "numTokens": 40,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 302,
+        "type": "Combat",
+        "floor": 33,
+        "PWin": 0.015902055,
+        "numTokens": 59,
+        "numActions": 8
+      },
+      "deltaPrevious": 0.006228556999999999,
+      "deltaNext": 0.012934819
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 364,
+      "forcedPWin": 0.013127206,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 363,
+        "type": "CardReward",
+        "floor": 33,
+        "PWin": 0.011430667,
+        "numTokens": 39,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 366,
+        "type": "Event",
+        "floor": 34,
+        "PWin": 0.01669674,
+        "numTokens": 45,
+        "numActions": 3
+      },
+      "deltaPrevious": 0.0016965390000000004,
+      "deltaNext": -0.003569534000000001
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 365,
+      "forcedPWin": 0.00081518845,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 363,
+        "type": "CardReward",
+        "floor": 33,
+        "PWin": 0.011430667,
+        "numTokens": 39,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 366,
+        "type": "Event",
+        "floor": 34,
+        "PWin": 0.01669674,
+        "numTokens": 45,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.01061547855,
+      "deltaNext": -0.01588155155
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 387,
+      "forcedPWin": 0.014455099,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 386,
+        "type": "CardReward",
+        "floor": 35,
+        "PWin": 0.015511975,
+        "numTokens": 44,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 388,
+        "type": "Combat",
+        "floor": 36,
+        "PWin": 0.008926102,
+        "numTokens": 69,
+        "numActions": 13
+      },
+      "deltaPrevious": -0.001056876,
+      "deltaNext": 0.005528997000000001
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 428,
+      "forcedPWin": 0.0024256157,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 427,
+        "type": "CardReward",
+        "floor": 37,
+        "PWin": 0.00303813,
+        "numTokens": 44,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 429,
+        "type": "Event",
+        "floor": 38,
+        "PWin": 0.0027746444,
+        "numTokens": 44,
+        "numActions": 2
+      },
+      "deltaPrevious": -0.0006125142999999999,
+      "deltaNext": -0.00034902869999999973
+    },
+    {
+      "seed": "AX67DW3X0K",
+      "step": 431,
+      "forcedPWin": 0.0028384267,
+      "previous": {
+        "seed": "AX67DW3X0K",
+        "step": 430,
+        "type": "CardSelect",
+        "floor": 38,
+        "PWin": 0.004440297,
+        "numTokens": 50,
+        "numActions": 27
+      },
+      "next": {
+        "seed": "AX67DW3X0K",
+        "step": 432,
+        "type": "Combat",
+        "floor": 39,
+        "PWin": 0.00067916,
+        "numTokens": 72,
+        "numActions": 8
+      },
+      "deltaPrevious": -0.0016018703000000001,
+      "deltaNext": 0.0021592666999999998
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 28,
+      "forcedPWin": 0.027657129,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 27,
+        "type": "CardReward",
+        "floor": 2,
+        "PWin": 0.042533066,
+        "numTokens": 16,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 29,
+        "type": "Event",
+        "floor": 3,
+        "PWin": 0.031223893,
+        "numTokens": 17,
+        "numActions": 2
+      },
+      "deltaPrevious": -0.014875937000000002,
+      "deltaNext": -0.003566764
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 32,
+      "forcedPWin": 0.035119314,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 31,
+        "type": "CardReward",
+        "floor": 3,
+        "PWin": 0.035179157,
+        "numTokens": 18,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 33,
+        "type": "Combat",
+        "floor": 4,
+        "PWin": 0.03617652,
+        "numTokens": 29,
+        "numActions": 6
+      },
+      "deltaPrevious": -5.9843000000003865e-05,
+      "deltaNext": -0.001057205999999998
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 51,
+      "forcedPWin": 0.033605877,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 50,
+        "type": "CardReward",
+        "floor": 4,
+        "PWin": 0.033656564,
+        "numTokens": 21,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 52,
+        "type": "Combat",
+        "floor": 5,
+        "PWin": 0.029379426,
+        "numTokens": 33,
+        "numActions": 8
+      },
+      "deltaPrevious": -5.068700000000065e-05,
+      "deltaNext": 0.004226450999999999
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 64,
+      "forcedPWin": 0.02407596,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 63,
+        "type": "CardReward",
+        "floor": 5,
+        "PWin": 0.024736397,
+        "numTokens": 24,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 65,
+        "type": "Shop",
+        "floor": 6,
+        "PWin": 0.022112269,
+        "numTokens": 37,
+        "numActions": 8
+      },
+      "deltaPrevious": -0.0006604369999999998,
+      "deltaNext": 0.001963691
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 69,
+      "forcedPWin": 0.021401705,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 68,
+        "type": "Rest",
+        "floor": 7,
+        "PWin": 0.02015575,
+        "numTokens": 26,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 70,
+        "type": "Combat",
+        "floor": 8,
+        "PWin": 0.025599565,
+        "numTokens": 46,
+        "numActions": 25
+      },
+      "deltaPrevious": 0.001245955,
+      "deltaNext": -0.004197860000000001
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 93,
+      "forcedPWin": 0.061205253,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 92,
+        "type": "CardReward",
+        "floor": 8,
+        "PWin": 0.05451666,
+        "numTokens": 28,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 94,
+        "type": "Event",
+        "floor": 9,
+        "PWin": 0.0526065,
+        "numTokens": 28,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.006688593,
+      "deltaNext": 0.008598753
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 95,
+      "forcedPWin": 0.06336163,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 94,
+        "type": "Event",
+        "floor": 9,
+        "PWin": 0.0526065,
+        "numTokens": 28,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 96,
+        "type": "Treasure",
+        "floor": 10,
+        "PWin": 0.1052981,
+        "numTokens": 28,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.010755130000000002,
+      "deltaNext": -0.04193647
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 97,
+      "forcedPWin": 0.14448026,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 96,
+        "type": "Treasure",
+        "floor": 10,
+        "PWin": 0.1052981,
+        "numTokens": 28,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 98,
+        "type": "Shop",
+        "floor": 11,
+        "PWin": 0.12725021,
+        "numTokens": 42,
+        "numActions": 8
+      },
+      "deltaPrevious": 0.039182159999999994,
+      "deltaNext": 0.017230049999999997
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 101,
+      "forcedPWin": 0.14362605,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 99,
+        "type": "Shop",
+        "floor": 11,
+        "PWin": 0.12940353,
+        "numTokens": 42,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 102,
+        "type": "Combat",
+        "floor": 12,
+        "PWin": 0.12466876,
+        "numTokens": 51,
+        "numActions": 10
+      },
+      "deltaPrevious": 0.014222520000000016,
+      "deltaNext": 0.01895729
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 120,
+      "forcedPWin": 0.09850353,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 119,
+        "type": "CardReward",
+        "floor": 12,
+        "PWin": 0.10769567,
+        "numTokens": 33,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 121,
+        "type": "Rest",
+        "floor": 13,
+        "PWin": 0.10152105,
+        "numTokens": 33,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.009192139999999988,
+      "deltaNext": -0.0030175199999999958
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 122,
+      "forcedPWin": 0.11126124,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 121,
+        "type": "Rest",
+        "floor": 13,
+        "PWin": 0.10152105,
+        "numTokens": 33,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 123,
+        "type": "Combat",
+        "floor": 14,
+        "PWin": 0.098580286,
+        "numTokens": 50,
+        "numActions": 10
+      },
+      "deltaPrevious": 0.009740189999999996,
+      "deltaNext": 0.012680953999999994
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 144,
+      "forcedPWin": 0.10718966,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 143,
+        "type": "CardReward",
+        "floor": 14,
+        "PWin": 0.10650581,
+        "numTokens": 34,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 145,
+        "type": "Combat",
+        "floor": 15,
+        "PWin": 0.10932056,
+        "numTokens": 52,
+        "numActions": 9
+      },
+      "deltaPrevious": 0.0006838499999999997,
+      "deltaNext": -0.002130899999999991
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 174,
+      "forcedPWin": 0.1366708,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 173,
+        "type": "CardReward",
+        "floor": 15,
+        "PWin": 0.15323775,
+        "numTokens": 35,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 175,
+        "type": "Rest",
+        "floor": 16,
+        "PWin": 0.13037112,
+        "numTokens": 35,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.016566949999999997,
+      "deltaNext": 0.006299680000000002
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 176,
+      "forcedPWin": 0.16097143,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 175,
+        "type": "Rest",
+        "floor": 16,
+        "PWin": 0.13037112,
+        "numTokens": 35,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 177,
+        "type": "Combat",
+        "floor": 17,
+        "PWin": 0.14474636,
+        "numTokens": 56,
+        "numActions": 10
+      },
+      "deltaPrevious": 0.03060030999999999,
+      "deltaNext": 0.016225070000000008
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 214,
+      "forcedPWin": 0.19723986,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 213,
+        "type": "CardReward",
+        "floor": 17,
+        "PWin": 0.16511382,
+        "numTokens": 34,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 216,
+        "type": "Event",
+        "floor": 18,
+        "PWin": 0.15307106,
+        "numTokens": 39,
+        "numActions": 3
+      },
+      "deltaPrevious": 0.032126039999999995,
+      "deltaNext": 0.04416879999999998
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 215,
+      "forcedPWin": 0.11010755,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 213,
+        "type": "CardReward",
+        "floor": 17,
+        "PWin": 0.16511382,
+        "numTokens": 34,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 216,
+        "type": "Event",
+        "floor": 18,
+        "PWin": 0.15307106,
+        "numTokens": 39,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.055006269999999996,
+      "deltaNext": -0.04296351000000001
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 237,
+      "forcedPWin": 0.17856689,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 236,
+        "type": "CardReward",
+        "floor": 19,
+        "PWin": 0.19042046,
+        "numTokens": 37,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 238,
+        "type": "Combat",
+        "floor": 20,
+        "PWin": 0.16665484,
+        "numTokens": 59,
+        "numActions": 8
+      },
+      "deltaPrevious": -0.011853570000000008,
+      "deltaNext": 0.011912050000000007
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 256,
+      "forcedPWin": 0.13135318,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 254,
+        "type": "Shop",
+        "floor": 22,
+        "PWin": 0.13395502,
+        "numTokens": 48,
+        "numActions": 7
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 257,
+        "type": "Event",
+        "floor": 23,
+        "PWin": 0.12233168,
+        "numTokens": 37,
+        "numActions": 2
+      },
+      "deltaPrevious": -0.002601839999999994,
+      "deltaNext": 0.009021500000000016
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 259,
+      "forcedPWin": 0.12775773,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 258,
+        "type": "Rewards",
+        "floor": 23,
+        "PWin": 0.13260172,
+        "numTokens": 36,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 260,
+        "type": "Rest",
+        "floor": 24,
+        "PWin": 0.15436521,
+        "numTokens": 38,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.0048439899999999925,
+      "deltaNext": -0.02660747999999999
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 262,
+      "forcedPWin": 0.1734546,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 261,
+        "type": "CardSelect",
+        "floor": 24,
+        "PWin": 0.13860159,
+        "numTokens": 45,
+        "numActions": 24
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 263,
+        "type": "Event",
+        "floor": 25,
+        "PWin": 0.15953304,
+        "numTokens": 38,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.03485300999999999,
+      "deltaNext": 0.01392156
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 264,
+      "forcedPWin": 0.16587368,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 263,
+        "type": "Event",
+        "floor": 25,
+        "PWin": 0.15953304,
+        "numTokens": 38,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 265,
+        "type": "Treasure",
+        "floor": 26,
+        "PWin": 0.21218285,
+        "numTokens": 37,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.0063406400000000085,
+      "deltaNext": -0.04630917000000001
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 300,
+      "forcedPWin": 0.22326067,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 299,
+        "type": "Rest",
+        "floor": 28,
+        "PWin": 0.19701181,
+        "numTokens": 40,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 301,
+        "type": "Combat",
+        "floor": 29,
+        "PWin": 0.201672,
+        "numTokens": 63,
+        "numActions": 8
+      },
+      "deltaPrevious": 0.026248859999999985,
+      "deltaNext": 0.021588670000000004
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 342,
+      "forcedPWin": 0.28446048,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 341,
+        "type": "CardSelect",
+        "floor": 30,
+        "PWin": 0.2969719,
+        "numTokens": 50,
+        "numActions": 27
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 343,
+        "type": "Combat",
+        "floor": 31,
+        "PWin": 0.21333602,
+        "numTokens": 66,
+        "numActions": 10
+      },
+      "deltaPrevious": -0.012511419999999995,
+      "deltaNext": 0.07112446000000003
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 377,
+      "forcedPWin": 0.20038801,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 376,
+        "type": "Rewards",
+        "floor": 31,
+        "PWin": 0.18531898,
+        "numTokens": 42,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 378,
+        "type": "Rest",
+        "floor": 32,
+        "PWin": 0.191286,
+        "numTokens": 44,
+        "numActions": 3
+      },
+      "deltaPrevious": 0.015069030000000011,
+      "deltaNext": 0.009102009999999994
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 379,
+      "forcedPWin": 0.2394408,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 378,
+        "type": "Rest",
+        "floor": 32,
+        "PWin": 0.191286,
+        "numTokens": 44,
+        "numActions": 3
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 380,
+        "type": "Combat",
+        "floor": 33,
+        "PWin": 0.16165417,
+        "numTokens": 66,
+        "numActions": 8
+      },
+      "deltaPrevious": 0.0481548,
+      "deltaNext": 0.07778663
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 450,
+      "forcedPWin": 0.20841047,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 449,
+        "type": "CardReward",
+        "floor": 33,
+        "PWin": 0.25566685,
+        "numTokens": 46,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 452,
+        "type": "Event",
+        "floor": 34,
+        "PWin": 0.11522261,
+        "numTokens": 51,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.047256380000000014,
+      "deltaNext": 0.09318785999999998
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 451,
+      "forcedPWin": 0.09820077,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 449,
+        "type": "CardReward",
+        "floor": 33,
+        "PWin": 0.25566685,
+        "numTokens": 46,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 452,
+        "type": "Event",
+        "floor": 34,
+        "PWin": 0.11522261,
+        "numTokens": 51,
+        "numActions": 3
+      },
+      "deltaPrevious": -0.15746608,
+      "deltaNext": -0.017021839999999996
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 485,
+      "forcedPWin": 0.12560146,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 484,
+        "type": "CardReward",
+        "floor": 35,
+        "PWin": 0.11587369,
+        "numTokens": 49,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 486,
+        "type": "Shop",
+        "floor": 36,
+        "PWin": 0.15510781,
+        "numTokens": 61,
+        "numActions": 12
+      },
+      "deltaPrevious": 0.009727769999999997,
+      "deltaNext": -0.029506350000000015
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 490,
+      "forcedPWin": 0.17011665,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 489,
+        "type": "Shop",
+        "floor": 36,
+        "PWin": 0.17329878,
+        "numTokens": 60,
+        "numActions": 9
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 491,
+        "type": "Combat",
+        "floor": 37,
+        "PWin": 0.13581368,
+        "numTokens": 80,
+        "numActions": 8
+      },
+      "deltaPrevious": -0.0031821300000000052,
+      "deltaNext": 0.034302970000000016
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 533,
+      "forcedPWin": 0.20320761,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 531,
+        "type": "Shop",
+        "floor": 38,
+        "PWin": 0.22182454,
+        "numTokens": 64,
+        "numActions": 11
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 534,
+        "type": "Combat",
+        "floor": 39,
+        "PWin": 0.16082172,
+        "numTokens": 90,
+        "numActions": 14
+      },
+      "deltaPrevious": -0.018616929999999976,
+      "deltaNext": 0.04238589000000001
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 562,
+      "forcedPWin": 0.075624265,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 561,
+        "type": "CardReward",
+        "floor": 39,
+        "PWin": 0.08155435,
+        "numTokens": 53,
+        "numActions": 4
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 564,
+        "type": "Event",
+        "floor": 40,
+        "PWin": 0.09087501,
+        "numTokens": 53,
+        "numActions": 2
+      },
+      "deltaPrevious": -0.005930085000000002,
+      "deltaNext": -0.01525074500000001
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 566,
+      "forcedPWin": 0.103655025,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 565,
+        "type": "Event",
+        "floor": 40,
+        "PWin": 0.08468575,
+        "numTokens": 53,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 567,
+        "type": "Treasure",
+        "floor": 41,
+        "PWin": 0.09208766,
+        "numTokens": 53,
+        "numActions": 2
+      },
+      "deltaPrevious": 0.018969274999999994,
+      "deltaNext": 0.011567364999999996
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "step": 568,
+      "forcedPWin": 0.101243444,
+      "previous": {
+        "seed": "WLHSV4VHNZ",
+        "step": 567,
+        "type": "Treasure",
+        "floor": 41,
+        "PWin": 0.09208766,
+        "numTokens": 53,
+        "numActions": 2
+      },
+      "next": {
+        "seed": "WLHSV4VHNZ",
+        "step": 569,
+        "type": "Combat",
+        "floor": 42,
+        "PWin": 0.05763887,
+        "numTokens": 85,
+        "numActions": 4
+      },
+      "deltaPrevious": 0.009155784,
+      "deltaNext": 0.043604574
+    }
+  ],
+  "neighborSummary": {
+    "forcedMaps": 63,
+    "meanDeltaPrevious": 0.000540002791269841,
+    "meanDeltaNext": 0.009675436197619049,
+    "caveat": "Different public states and decision contexts; NOT calibration or causal distribution-shift measurement"
+  }
+}

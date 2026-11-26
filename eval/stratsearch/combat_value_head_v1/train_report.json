@@ -1,0 +1,18 @@
+{
+  "rows": 66574,
+  "train": 53575,
+  "holdout": 12999,
+  "baseline": {
+    "logloss": 2.0910183016965367,
+    "auc": 0.5783965261041873
+  },
+  "final": {
+    "logloss": 0.09347906914913698,
+    "auc": 0.9785968927604234
+  },
+  "epochs": 3,
+  "lr": 3e-05,
+  "unfreeze_blocks": 0,
+  "target": "v_win <-> fightWon (post-action combat states, children walked greedy to fight end)",
+  "exported": "eval/stratsearch/combat_value_head_v1/combat_value.bin"
+}

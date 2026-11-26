@@ -1,0 +1,492 @@
+{
+  "preregistered_hkt": "2026-11-19T19:28:22.792408+08:00",
+  "hard_deadline_hkt": "2026-11-19T20:58:22.792408+08:00",
+  "n_paired_seeds": 64,
+  "sampler_seed": 202611192100,
+  "panel": [
+    {
+      "id": "gate_0",
+      "seed": "E346E4AXCE",
+      "numeric_seed": 873111298178836,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_1",
+      "seed": "0EMKXSMTZ3",
+      "numeric_seed": 242533972026552,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_2",
+      "seed": "KB2HDQA8DL",
+      "numeric_seed": 1237991919431657,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_3",
+      "seed": "S0341VU9JR",
+      "numeric_seed": 1550586393249014,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_4",
+      "seed": "0KAJF2JFY3",
+      "numeric_seed": 240112151623278,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_5",
+      "seed": "65YG6EUS2J",
+      "numeric_seed": 1097886964013520,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_6",
+      "seed": "SJF07WF16A",
+      "numeric_seed": 617961758945450,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_7",
+      "seed": "JW92J2WCRZ",
+      "numeric_seed": 2048982348264866,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_8",
+      "seed": "FZKHWL1GTW",
+      "numeric_seed": 1870569086322661,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_9",
+      "seed": "9Y7BWMMYR7",
+      "numeric_seed": 471377979760509,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_10",
+      "seed": "68EEPTUJ5Y",
+      "numeric_seed": 1952862670936462,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_11",
+      "seed": "39KGKG44EF",
+      "numeric_seed": 935973031792049,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_12",
+      "seed": "5UUJUSW7L5",
+      "numeric_seed": 339716068992957,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_13",
+      "seed": "ATE4L2M4QC",
+      "numeric_seed": 771705618980280,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_14",
+      "seed": "YDEZQMA9L2",
+      "numeric_seed": 157639009355962,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_15",
+      "seed": "5LX5SFNX7N",
+      "numeric_seed": 1349937324257233,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_16",
+      "seed": "TLK8UXKFXB",
+      "numeric_seed": 724065179271599,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_17",
+      "seed": "FVLMMS1DY3",
+      "numeric_seed": 239981941845937,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_18",
+      "seed": "PZYM2XQMLU",
+      "numeric_seed": 1736933153252257,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_19",
+      "seed": "S2WYQHH9BA",
+      "numeric_seed": 627313438211638,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_20",
+      "seed": "ZFW7DHZJHX",
+      "numeric_seed": 1913582461076863,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_21",
+      "seed": "AAQXDSX416",
+      "numeric_seed": 366346932781062,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_22",
+      "seed": "PT4L5V89M9",
+      "numeric_seed": 584441000588237,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_23",
+      "seed": "R61PDY6C9R",
+      "numeric_seed": 1534637985545201,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_24",
+      "seed": "TM7PDRQRZL",
+      "numeric_seed": 1274622367421225,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_25",
+      "seed": "LKUTTZVQT7",
+      "numeric_seed": 474542281073266,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_26",
+      "seed": "9XLMMVCBYF",
+      "numeric_seed": 968497937498127,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_27",
+      "seed": "YE9N8ZXJJ3",
+      "numeric_seed": 215290088762288,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_28",
+      "seed": "ZUBNCE3YZQ",
+      "numeric_seed": 1517825059884917,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_29",
+      "seed": "K1T6MCMQ9T",
+      "numeric_seed": 1656724524690017,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_30",
+      "seed": "ZJ8MJ8MUX0",
+      "numeric_seed": 56863094121261,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_31",
+      "seed": "ETT6PMKCZZ",
+      "numeric_seed": 2063252576788112,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_32",
+      "seed": "6US76JCW6M",
+      "numeric_seed": 1287366675844222,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_33",
+      "seed": "DDLP1RZ153",
+      "numeric_seed": 191184587869247,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_34",
+      "seed": "7F7D3SHRVY",
+      "numeric_seed": 1996072323047097,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_35",
+      "seed": "DURD8CD8F8",
+      "numeric_seed": 512963676420305,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_36",
+      "seed": "8X6NHMH8DA",
+      "numeric_seed": 630832674638814,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_37",
+      "seed": "8HYEDH4LMR",
+      "numeric_seed": 1556483927747370,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_38",
+      "seed": "KZY7WQMWK3",
+      "numeric_seed": 217690334742989,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_39",
+      "seed": "XJV1WU0A9C",
+      "numeric_seed": 745202604198495,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_40",
+      "seed": "KKDW9QFT6B",
+      "numeric_seed": 680044090052621,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_41",
+      "seed": "WF1AUCV34T",
+      "numeric_seed": 1646704932729840,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_42",
+      "seed": "UQ561VCZ8K",
+      "numeric_seed": 1169662341215808,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_43",
+      "seed": "JXVSR5ZEAP",
+      "numeric_seed": 1415135339767396,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_44",
+      "seed": "7TABG2D9BZ",
+      "numeric_seed": 2023797399552925,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_45",
+      "seed": "QY293LMKCV",
+      "numeric_seed": 1783253614706328,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_46",
+      "seed": "V34ADVNUXY",
+      "numeric_seed": 1999809354477267,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_47",
+      "seed": "0XU33QAMBV",
+      "numeric_seed": 1781556056189014,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_48",
+      "seed": "X107HVQA3W",
+      "numeric_seed": 1827430814136233,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_49",
+      "seed": "S0V3B7CK5P",
+      "numeric_seed": 1406436617358006,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_50",
+      "seed": "SB0E4TKM7A",
+      "numeric_seed": 620804059288288,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_51",
+      "seed": "0270KM3WCQ",
+      "numeric_seed": 1480218667713904,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_52",
+      "seed": "XEZGDKZ9P2",
+      "numeric_seed": 163031815355503,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_53",
+      "seed": "04E9GBAZGJ",
+      "numeric_seed": 1123227812414696,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_54",
+      "seed": "LZ6S8W8SGD",
+      "numeric_seed": 819272948764830,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_55",
+      "seed": "SYYG0Y2MDK",
+      "numeric_seed": 1177945717888858,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_56",
+      "seed": "6LKQAD9J2B",
+      "numeric_seed": 672418436773050,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_57",
+      "seed": "X4WG2KT429",
+      "numeric_seed": 550277192437215,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_58",
+      "seed": "L7RVR4S61K",
+      "numeric_seed": 1155764177802462,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_59",
+      "seed": "QXEHCAUED0",
+      "numeric_seed": 23994373265014,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_60",
+      "seed": "REM4HP4FLX",
+      "numeric_seed": 1918737751242585,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_61",
+      "seed": "3MMUEG2QLE",
+      "numeric_seed": 887018173641697,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_62",
+      "seed": "V9VZA0C7PH",
+      "numeric_seed": 1073648352640747,
+      "role": "gate",
+      "split": "gate"
+    },
+    {
+      "id": "gate_63",
+      "seed": "V3VHGH6ASC",
+      "numeric_seed": 775569851538207,
+      "role": "gate",
+      "split": "gate"
+    }
+  ],
+  "exclusion_union_count": 121232,
+  "arms": {
+    "official": {
+      "sim": "/home/shi/project/sts2ai/sim/bin/Release/net9.0/Sts2Sim.dll",
+      "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+      "policy": "official_play_greedy_all_decisions"
+    },
+    "mixed": {
+      "sim": "/home/shi/project/sts2ai/eval/stratsearch/mixed_play_decisions_v3/Sts2Sim.dll",
+      "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+      "student_model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train_v3/student/student.bin",
+      "student_decisions": [
+        "CardReward",
+        "Shop",
+        "Rest",
+        "Event",
+        "Map",
+        "Treasure",
+        "RelicSelect",
+        "BundleSelect",
+        "CardSelect"
+      ],
+      "policy": "wide student on nine out-of-combat types; combat always official"
+    }
+  },
+  "hashes": {
+    "official_play_dll": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63",
+    "official_weights": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17",
+    "student": "505c0cb1ebbced3c80ad2d0614399a90d88450ab20a4bb5525fbd6200858b4a2",
+    "mixed_dll": "9fe057661a3122aa2aec636c7576737304fd85fc48a8d137acecd0adaba0a296"
+  },
+  "decision_rule": "signal iff b>c and two-sided exact McNemar p<0.05 on discordant pairs; errors excluded from pairs and counted separately; neutral/negative is a valid result; this panel is never re-rolled",
+  "alpha": 0.05,
+  "search": false,
+  "not_a_deployable_winrate": true,
+  "smoke_seed_diagnostic_only": "5YWR1B6J6Y"
+}

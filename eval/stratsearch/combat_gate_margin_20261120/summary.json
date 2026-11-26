@@ -1,0 +1,501 @@
+{
+  "hkt": "2026-11-21T00:35:03.037093+08:00",
+  "n_seeds": 32,
+  "combat_wins": 4,
+  "combat_errors": 0,
+  "official_wins": 1,
+  "official_errors": 0,
+  "discordant": {
+    "b_combat_only": 3,
+    "c_official_only": 0
+  },
+  "mcnemar_exact_two_sided_p": 0.25,
+  "mean_floor": {
+    "combat": 37.4,
+    "official": 35.8
+  },
+  "paired": [
+    {
+      "seed": "TZKX7M80X9",
+      "combat": {
+        "seed": "TZKX7M80X9",
+        "won": false,
+        "floor": 48,
+        "seconds": 1052.4480854
+      },
+      "official": {
+        "seed": "TZKX7M80X9",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "0E0E2KKFEE",
+      "combat": {
+        "seed": "0E0E2KKFEE",
+        "won": false,
+        "floor": 33,
+        "seconds": 397.4412914
+      },
+      "official": {
+        "seed": "0E0E2KKFEE",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "DJAXR2YJQB",
+      "combat": {
+        "seed": "DJAXR2YJQB",
+        "won": false,
+        "floor": 33,
+        "seconds": 372.1155458
+      },
+      "official": {
+        "seed": "DJAXR2YJQB",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "F2E1XCE5EV",
+      "combat": {
+        "seed": "F2E1XCE5EV",
+        "won": false,
+        "floor": 17,
+        "seconds": 139.9565498
+      },
+      "official": {
+        "seed": "F2E1XCE5EV",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "N8M7PAA0TZ",
+      "combat": {
+        "seed": "N8M7PAA0TZ",
+        "won": false,
+        "floor": 17,
+        "seconds": 195.4911458
+      },
+      "official": {
+        "seed": "N8M7PAA0TZ",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "YYNC0LGF1P",
+      "combat": {
+        "seed": "YYNC0LGF1P",
+        "won": false,
+        "floor": 33,
+        "seconds": 280.6400375
+      },
+      "official": {
+        "seed": "YYNC0LGF1P",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "X7VUSTAB4D",
+      "combat": {
+        "seed": "X7VUSTAB4D",
+        "won": false,
+        "floor": 49,
+        "seconds": 869.1402833
+      },
+      "official": {
+        "seed": "X7VUSTAB4D",
+        "rc": 0,
+        "won": false,
+        "floor": 31
+      }
+    },
+    {
+      "seed": "59GAWK185N",
+      "combat": {
+        "seed": "59GAWK185N",
+        "won": false,
+        "floor": 48,
+        "seconds": 860.4425902
+      },
+      "official": {
+        "seed": "59GAWK185N",
+        "rc": 0,
+        "won": false,
+        "floor": 7
+      }
+    },
+    {
+      "seed": "LB1CSJWMSS",
+      "combat": {
+        "seed": "LB1CSJWMSS",
+        "won": true,
+        "floor": 49,
+        "seconds": 1073.6522306
+      },
+      "official": {
+        "seed": "LB1CSJWMSS",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "U4L0M02CUW",
+      "combat": {
+        "seed": "U4L0M02CUW",
+        "won": false,
+        "floor": 24,
+        "seconds": 298.3242803
+      },
+      "official": {
+        "seed": "U4L0M02CUW",
+        "rc": 0,
+        "won": false,
+        "floor": 24
+      }
+    },
+    {
+      "seed": "A34DAGN26Y",
+      "combat": {
+        "seed": "A34DAGN26Y",
+        "won": false,
+        "floor": 33,
+        "seconds": 295.2757725
+      },
+      "official": {
+        "seed": "A34DAGN26Y",
+        "rc": 0,
+        "won": false,
+        "floor": 11
+      }
+    },
+    {
+      "seed": "79F32S35C3",
+      "combat": {
+        "seed": "79F32S35C3",
+        "won": false,
+        "floor": 48,
+        "seconds": 736.3156942
+      },
+      "official": {
+        "seed": "79F32S35C3",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "BCN50YHPSY",
+      "combat": {
+        "seed": "BCN50YHPSY",
+        "won": false,
+        "floor": 49,
+        "seconds": 1128.4528279
+      },
+      "official": {
+        "seed": "BCN50YHPSY",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "E13RD0V6S6",
+      "combat": {
+        "seed": "E13RD0V6S6",
+        "won": false,
+        "floor": 48,
+        "seconds": 1467.8488443
+      },
+      "official": {
+        "seed": "E13RD0V6S6",
+        "rc": 0,
+        "won": false,
+        "floor": 24
+      }
+    },
+    {
+      "seed": "868BP4THH9",
+      "combat": {
+        "seed": "868BP4THH9",
+        "won": false,
+        "floor": 49,
+        "seconds": 731.670099
+      },
+      "official": {
+        "seed": "868BP4THH9",
+        "rc": 0,
+        "won": false,
+        "floor": 21
+      }
+    },
+    {
+      "seed": "EVP20HL70A",
+      "combat": {
+        "seed": "EVP20HL70A",
+        "won": false,
+        "floor": 17,
+        "seconds": 180.9791101
+      },
+      "official": {
+        "seed": "EVP20HL70A",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "Q3EW6T8Q01",
+      "combat": {
+        "seed": "Q3EW6T8Q01",
+        "won": false,
+        "floor": 25,
+        "seconds": 355.4319882
+      },
+      "official": {
+        "seed": "Q3EW6T8Q01",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "16CHBMBK5H",
+      "combat": {
+        "seed": "16CHBMBK5H",
+        "won": false,
+        "floor": 33,
+        "seconds": 340.91207
+      },
+      "official": {
+        "seed": "16CHBMBK5H",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "HQ5TG3X896",
+      "combat": {
+        "seed": "HQ5TG3X896",
+        "won": false,
+        "floor": 48,
+        "seconds": 908.6576509
+      },
+      "official": {
+        "seed": "HQ5TG3X896",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "8ACNHJ2H3Z",
+      "combat": {
+        "seed": "8ACNHJ2H3Z",
+        "won": false,
+        "floor": 33,
+        "seconds": 481.1222001
+      },
+      "official": {
+        "seed": "8ACNHJ2H3Z",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "PATFFNEQUK",
+      "combat": {
+        "seed": "PATFFNEQUK",
+        "won": true,
+        "floor": 49,
+        "seconds": 1395.6204214
+      },
+      "official": {
+        "seed": "PATFFNEQUK",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "5ZBMJZ2TQR",
+      "combat": {
+        "seed": "5ZBMJZ2TQR",
+        "won": true,
+        "floor": 49,
+        "seconds": 1306.2346835
+      },
+      "official": {
+        "seed": "5ZBMJZ2TQR",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "09L5CBJK2P",
+      "combat": {
+        "seed": "09L5CBJK2P",
+        "won": true,
+        "floor": 49,
+        "seconds": 945.4481735
+      },
+      "official": {
+        "seed": "09L5CBJK2P",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "MWLL13XTVC",
+      "combat": {
+        "seed": "MWLL13XTVC",
+        "won": false,
+        "floor": 48,
+        "seconds": 615.9060257
+      },
+      "official": {
+        "seed": "MWLL13XTVC",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "K2DL90SZ29",
+      "combat": {
+        "seed": "K2DL90SZ29",
+        "won": false,
+        "floor": 31,
+        "seconds": 258.4662029
+      },
+      "official": {
+        "seed": "K2DL90SZ29",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "W9Q7QZ6DEQ",
+      "combat": {
+        "seed": "W9Q7QZ6DEQ",
+        "won": false,
+        "floor": 48,
+        "seconds": 652.8043792
+      },
+      "official": {
+        "seed": "W9Q7QZ6DEQ",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "Z2CYG03NT4",
+      "combat": {
+        "seed": "Z2CYG03NT4",
+        "won": false,
+        "floor": 17,
+        "seconds": 176.489391
+      },
+      "official": {
+        "seed": "Z2CYG03NT4",
+        "rc": 0,
+        "won": false,
+        "floor": 14
+      }
+    },
+    {
+      "seed": "2J7D1D390G",
+      "combat": {
+        "seed": "2J7D1D390G",
+        "won": false,
+        "floor": 48,
+        "seconds": 1122.9367175
+      },
+      "official": {
+        "seed": "2J7D1D390G",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "8PX5FNG3BY",
+      "combat": {
+        "seed": "8PX5FNG3BY",
+        "won": false,
+        "floor": 9,
+        "seconds": 77.833245
+      },
+      "official": {
+        "seed": "8PX5FNG3BY",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "SK6BGMNPTU",
+      "combat": {
+        "seed": "SK6BGMNPTU",
+        "won": false,
+        "floor": 49,
+        "seconds": 1094.284558
+      },
+      "official": {
+        "seed": "SK6BGMNPTU",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "45QLKCGHBA",
+      "combat": {
+        "seed": "45QLKCGHBA",
+        "won": false,
+        "floor": 33,
+        "seconds": 457.3525695
+      },
+      "official": {
+        "seed": "45QLKCGHBA",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "V5CWNT5NCV",
+      "combat": {
+        "seed": "V5CWNT5NCV",
+        "won": false,
+        "floor": 33,
+        "seconds": 371.8103374
+      },
+      "official": {
+        "seed": "V5CWNT5NCV",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    }
+  ],
+  "two_stage_rule": "pilot n=32: b>c and McNemar exact two-sided p<0.05 -> confirmatory fresh n=128; otherwise result stands as recorded; panels never re-rolled or merged",
+  "next_action_if_signal": "confirmatory fresh n=128 panel"
+}

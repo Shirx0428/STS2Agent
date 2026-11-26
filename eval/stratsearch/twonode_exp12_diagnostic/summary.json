@@ -1,0 +1,604 @@
+{
+  "hkt": "2026-11-17T19:21:18.164778+08:00",
+  "purpose": "diagnostic_privileged_oracle_not_training",
+  "merge_with_pilot4": false,
+  "planned_worlds": 12,
+  "completed_worlds": 12,
+  "worlds": [
+    {
+      "root1_observed_floor": 2,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 1,
+          "floor": 7,
+          "act_raw": 0
+        },
+        {
+          "a1": 3,
+          "floor": 7,
+          "act_raw": 0
+        },
+        {
+          "a1": 0,
+          "floor": 7,
+          "act_raw": 0
+        },
+        {
+          "a1": 2,
+          "floor": 7,
+          "act_raw": 0
+        }
+      ],
+      "id": "world_0",
+      "split": "describe",
+      "k1": 1,
+      "k2": 4,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 1,
+      "best_two_node": 1,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 20
+    },
+    {
+      "root1_observed_floor": 4,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 0,
+          "floor": 13,
+          "act_raw": 0
+        },
+        {
+          "a1": 3,
+          "floor": 13,
+          "act_raw": 0
+        },
+        {
+          "a1": 2,
+          "floor": 13,
+          "act_raw": 0
+        },
+        {
+          "a1": 1,
+          "floor": 13,
+          "act_raw": 0
+        }
+      ],
+      "id": "world_1",
+      "split": "describe",
+      "k1": 2,
+      "k2": 6,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 0,
+      "best_two_node": 0,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 6,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 2,
+          "floor": 12,
+          "act_raw": 0
+        },
+        {
+          "a1": 3,
+          "floor": 11,
+          "act_raw": 0
+        },
+        {
+          "a1": 1,
+          "floor": 13,
+          "act_raw": 0
+        },
+        {
+          "a1": 0,
+          "floor": 13,
+          "act_raw": 0
+        }
+      ],
+      "id": "world_2",
+      "split": "describe",
+      "k1": 3,
+      "k2": 7,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 0,
+      "best_two_node": 0,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 9,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 1,
+          "floor": 15,
+          "act_raw": 0
+        },
+        {
+          "a1": 3,
+          "floor": 15,
+          "act_raw": 0
+        },
+        {
+          "a1": 0,
+          "floor": 15,
+          "act_raw": 0
+        },
+        {
+          "a1": 2,
+          "floor": 15,
+          "act_raw": 0
+        }
+      ],
+      "id": "world_3",
+      "split": "confirm",
+      "k1": 4,
+      "k2": 8,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 0,
+      "best_two_node": 1,
+      "additional_win_requiring_two_changes": 1,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 11,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 1,
+          "floor": 17,
+          "act_raw": 0
+        },
+        {
+          "a1": 3,
+          "floor": 17,
+          "act_raw": 0
+        },
+        {
+          "a1": 2,
+          "floor": 17,
+          "act_raw": 0
+        },
+        {
+          "a1": 0,
+          "floor": 17,
+          "act_raw": 0
+        }
+      ],
+      "id": "world_4",
+      "split": "describe",
+      "k1": 5,
+      "k2": 8,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 0,
+      "best_two_node": 0,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 11,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 2,
+          "floor": 15,
+          "act_raw": 0
+        },
+        {
+          "a1": 3,
+          "floor": 15,
+          "act_raw": 0
+        },
+        {
+          "a1": 0,
+          "floor": 15,
+          "act_raw": 0
+        },
+        {
+          "a1": 1,
+          "floor": 15,
+          "act_raw": 0
+        }
+      ],
+      "id": "world_5",
+      "split": "describe",
+      "k1": 6,
+      "k2": 9,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 1,
+      "best_at_most_one": 1,
+      "best_two_node": 1,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 12,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 1,
+          "floor": 20,
+          "act_raw": 1
+        },
+        {
+          "a1": 3,
+          "floor": 20,
+          "act_raw": 1
+        },
+        {
+          "a1": 0,
+          "floor": 20,
+          "act_raw": 1
+        },
+        {
+          "a1": 2,
+          "floor": 20,
+          "act_raw": 1
+        }
+      ],
+      "id": "world_6",
+      "split": "describe",
+      "k1": 7,
+      "k2": 11,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 0,
+      "best_two_node": 0,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 17,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 2,
+          "floor": 28,
+          "act_raw": 1
+        },
+        {
+          "a1": 3,
+          "floor": 28,
+          "act_raw": 1
+        },
+        {
+          "a1": 0,
+          "floor": 28,
+          "act_raw": 1
+        },
+        {
+          "a1": 1,
+          "floor": 28,
+          "act_raw": 1
+        }
+      ],
+      "id": "world_7",
+      "split": "confirm",
+      "k1": 8,
+      "k2": 12,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 1,
+      "best_at_most_one": 1,
+      "best_two_node": 1,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 17,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 3,
+          "floor": 23,
+          "act_raw": 1
+        },
+        {
+          "a1": 1,
+          "floor": 23,
+          "act_raw": 1
+        },
+        {
+          "a1": 2,
+          "floor": 23,
+          "act_raw": 1
+        },
+        {
+          "a1": 0,
+          "floor": 23,
+          "act_raw": 1
+        }
+      ],
+      "id": "world_8",
+      "split": "describe",
+      "k1": 9,
+      "k2": 11,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 1,
+      "best_at_most_one": 1,
+      "best_two_node": 1,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 23,
+      "root1_observed_act_raw": 1,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 3,
+          "floor": 30,
+          "act_raw": 1
+        },
+        {
+          "a1": 0,
+          "floor": 30,
+          "act_raw": 1
+        },
+        {
+          "a1": 1,
+          "floor": 30,
+          "act_raw": 1
+        },
+        {
+          "a1": 2,
+          "floor": 30,
+          "act_raw": 1
+        }
+      ],
+      "id": "world_9",
+      "split": "describe",
+      "k1": 10,
+      "k2": 12,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 1,
+      "best_two_node": 1,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 19,
+      "root1_observed_act_raw": 1,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 3,
+          "floor": 20,
+          "act_raw": 1
+        },
+        {
+          "a1": 0,
+          "floor": 20,
+          "act_raw": 1
+        },
+        {
+          "a1": 1,
+          "floor": 20,
+          "act_raw": 1
+        },
+        {
+          "a1": 2,
+          "floor": 20,
+          "act_raw": 1
+        }
+      ],
+      "id": "world_10",
+      "split": "describe",
+      "k1": 11,
+      "k2": 12,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 1,
+      "best_two_node": 1,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    },
+    {
+      "root1_observed_floor": 15,
+      "root1_observed_act_raw": 0,
+      "root2_observed_per_first_action": [
+        {
+          "a1": 1,
+          "floor": 24,
+          "act_raw": 1
+        },
+        {
+          "a1": 3,
+          "floor": 24,
+          "act_raw": 1
+        },
+        {
+          "a1": 0,
+          "floor": 24,
+          "act_raw": 1
+        },
+        {
+          "a1": 2,
+          "floor": 24,
+          "act_raw": 1
+        }
+      ],
+      "id": "world_11",
+      "split": "confirm",
+      "k1": 9,
+      "k2": 12,
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "best_at_most_one": 0,
+      "best_two_node": 0,
+      "additional_win_requiring_two_changes": 0,
+      "valid_grid_cells": 16,
+      "unreached_first_node": false,
+      "calls": 19
+    }
+  ],
+  "root_floor_coverage": {
+    "definition": "Observed PUBLIC candidate metadata, NOT inferred from CardReward ordinal. Node2 entries are branch-prefix dependent, not independent worlds. Missing floor is unknown/unreached, never imputed.",
+    "root1_floors": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      11,
+      12,
+      17,
+      17,
+      23,
+      19,
+      15
+    ],
+    "root2_floors_by_prefix": [
+      7,
+      7,
+      7,
+      7,
+      13,
+      13,
+      13,
+      13,
+      12,
+      11,
+      13,
+      13,
+      15,
+      15,
+      15,
+      15,
+      17,
+      17,
+      17,
+      17,
+      15,
+      15,
+      15,
+      15,
+      20,
+      20,
+      20,
+      20,
+      28,
+      28,
+      28,
+      28,
+      23,
+      23,
+      23,
+      23,
+      30,
+      30,
+      30,
+      30,
+      20,
+      20,
+      20,
+      20,
+      24,
+      24,
+      24,
+      24
+    ]
+  },
+  "all_pre_registered_worlds": {
+    "n_worlds": 12,
+    "completed": 12,
+    "unreached_first_node": 0,
+    "greedy_wins": 3,
+    "best_at_most_one_wins": 6,
+    "best_two_node_wins": 7,
+    "wins_requiring_two_changes": 1
+  },
+  "describe_split": {
+    "n_worlds": 9,
+    "completed": 9,
+    "unreached_first_node": 0,
+    "greedy_wins": 2,
+    "best_at_most_one_wins": 5,
+    "best_two_node_wins": 5,
+    "wins_requiring_two_changes": 0
+  },
+  "confirm_split": {
+    "n_worlds": 3,
+    "completed": 3,
+    "unreached_first_node": 0,
+    "greedy_wins": 1,
+    "best_at_most_one_wins": 1,
+    "best_two_node_wins": 2,
+    "wins_requiring_two_changes": 1
+  },
+  "by_k1_reward_ordinal_band": {
+    "reward_1_4": {
+      "n_worlds": 4,
+      "completed": 4,
+      "unreached_first_node": 0,
+      "greedy_wins": 0,
+      "best_at_most_one_wins": 1,
+      "best_two_node_wins": 2,
+      "wins_requiring_two_changes": 1
+    },
+    "reward_5_8": {
+      "n_worlds": 4,
+      "completed": 4,
+      "unreached_first_node": 0,
+      "greedy_wins": 2,
+      "best_at_most_one_wins": 2,
+      "best_two_node_wins": 2,
+      "wins_requiring_two_changes": 0
+    },
+    "reward_9_12": {
+      "n_worlds": 4,
+      "completed": 4,
+      "unreached_first_node": 0,
+      "greedy_wins": 1,
+      "best_at_most_one_wins": 3,
+      "best_two_node_wins": 3,
+      "wins_requiring_two_changes": 0
+    }
+  },
+  "canary_validation_scope": "terminal_summary_only",
+  "full_trajectory_verified": false,
+  "interpretation": "Privileged hindsight over at most two predetermined CardReward nodes, then frozen greedy. Unreached predetermined worlds stay in the 12-world denominator and are not replaced. This is not an online policy win rate, not a legal student performance claim, and not evidence of card-synergy. Changed actions consume RNG and routes differently, so a win/loss gap is not a direct semantic interaction effect. Do not merge these rates with the earlier 4-world pilot. Do not treat 3/12 or similar figures as 25% deployable win rate.",
+  "training": false
+}

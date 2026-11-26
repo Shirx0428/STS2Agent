@@ -1,0 +1,1811 @@
+{
+  "hkt": "2026-11-21T21:23:33.564128+08:00",
+  "n_seeds": 128,
+  "combat_wins": 10,
+  "combat_errors": 65,
+  "official_wins": 19,
+  "official_errors": 0,
+  "discordant": {
+    "b_combat_only": 5,
+    "c_official_only": 4
+  },
+  "mcnemar_exact_two_sided_p": 1.0,
+  "mean_floor": {
+    "combat": 40.0,
+    "official": 40.0
+  },
+  "paired": [
+    {
+      "seed": "UF1BDQ9ZL0",
+      "combat": {
+        "seed": "UF1BDQ9ZL0",
+        "won": false,
+        "floor": 49,
+        "seconds": 1618.0193534
+      },
+      "official": {
+        "seed": "UF1BDQ9ZL0",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "Y3UBWNDZDY",
+      "combat": {
+        "seed": "Y3UBWNDZDY",
+        "won": false,
+        "floor": 49,
+        "seconds": 1053.3076791
+      },
+      "official": {
+        "seed": "Y3UBWNDZDY",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "BMWMSYL90R",
+      "combat": {
+        "seed": "BMWMSYL90R",
+        "won": false,
+        "floor": 7,
+        "seconds": 54.5505692
+      },
+      "official": {
+        "seed": "BMWMSYL90R",
+        "rc": 0,
+        "won": false,
+        "floor": 27
+      }
+    },
+    {
+      "seed": "48XD5HQ6RU",
+      "combat": {
+        "seed": "48XD5HQ6RU",
+        "won": false,
+        "floor": 31,
+        "seconds": 586.4662563
+      },
+      "official": {
+        "seed": "48XD5HQ6RU",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "KD4ZTXFA9G",
+      "combat": {
+        "seed": "KD4ZTXFA9G",
+        "won": false,
+        "floor": 17,
+        "seconds": 172.4353014
+      },
+      "official": {
+        "seed": "KD4ZTXFA9G",
+        "rc": 0,
+        "won": false,
+        "floor": 40
+      }
+    },
+    {
+      "seed": "W9ZF9P364E",
+      "combat": {
+        "seed": "W9ZF9P364E",
+        "won": false,
+        "floor": 49,
+        "seconds": 999.4215495
+      },
+      "official": {
+        "seed": "W9ZF9P364E",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "T67XK8W9SM",
+      "combat": {
+        "seed": "T67XK8W9SM",
+        "won": false,
+        "floor": 49,
+        "seconds": 958.0266261
+      },
+      "official": {
+        "seed": "T67XK8W9SM",
+        "rc": 0,
+        "won": false,
+        "floor": 24
+      }
+    },
+    {
+      "seed": "1Y96R8JA3L",
+      "combat": {
+        "seed": "1Y96R8JA3L",
+        "won": false,
+        "floor": 24,
+        "seconds": 299.7838652
+      },
+      "official": {
+        "seed": "1Y96R8JA3L",
+        "rc": 0,
+        "won": false,
+        "floor": 24
+      }
+    },
+    {
+      "seed": "DZU58MT9ZQ",
+      "combat": {
+        "seed": "DZU58MT9ZQ",
+        "won": false,
+        "floor": 17,
+        "seconds": 168.3868415
+      },
+      "official": {
+        "seed": "DZU58MT9ZQ",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "UGSXGG7THX",
+      "combat": {
+        "seed": "UGSXGG7THX",
+        "won": false,
+        "floor": 17,
+        "seconds": 142.9126041
+      },
+      "official": {
+        "seed": "UGSXGG7THX",
+        "rc": 0,
+        "won": false,
+        "floor": 42
+      }
+    },
+    {
+      "seed": "7MPGV36BLP",
+      "combat": {
+        "seed": "7MPGV36BLP",
+        "won": false,
+        "floor": 49,
+        "seconds": 1420.2533818
+      },
+      "official": {
+        "seed": "7MPGV36BLP",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "7L7A7D0Y88",
+      "combat": {
+        "seed": "7L7A7D0Y88",
+        "won": true,
+        "floor": 49,
+        "seconds": 1749.6632332
+      },
+      "official": {
+        "seed": "7L7A7D0Y88",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "ZZQT7QU3V8",
+      "combat": {
+        "seed": "ZZQT7QU3V8",
+        "won": false,
+        "floor": 48,
+        "seconds": 861.1343547
+      },
+      "official": {
+        "seed": "ZZQT7QU3V8",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "2JXTZQCF26",
+      "combat": {
+        "seed": "2JXTZQCF26",
+        "won": true,
+        "floor": 49,
+        "seconds": 1710.4624411
+      },
+      "official": {
+        "seed": "2JXTZQCF26",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "N0SY5EUK4D",
+      "combat": {
+        "seed": "N0SY5EUK4D",
+        "won": false,
+        "floor": 48,
+        "seconds": 2002.4325691
+      },
+      "official": {
+        "seed": "N0SY5EUK4D",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "EVJ3P1M6BR",
+      "combat": {
+        "seed": "EVJ3P1M6BR",
+        "won": true,
+        "floor": 49,
+        "seconds": 1238.474721
+      },
+      "official": {
+        "seed": "EVJ3P1M6BR",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "J1CFP78A5E",
+      "combat": {
+        "seed": "J1CFP78A5E",
+        "won": true,
+        "floor": 51,
+        "seconds": 2456.0900704
+      },
+      "official": {
+        "seed": "J1CFP78A5E",
+        "rc": 0,
+        "won": true,
+        "floor": 51
+      }
+    },
+    {
+      "seed": "AJSZ96SW2Z",
+      "combat": {
+        "seed": "AJSZ96SW2Z",
+        "won": false,
+        "floor": 49,
+        "seconds": 1610.339775
+      },
+      "official": {
+        "seed": "AJSZ96SW2Z",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "M9TU3W8YW4",
+      "combat": {
+        "seed": "M9TU3W8YW4",
+        "won": false,
+        "floor": 33,
+        "seconds": 514.0879834
+      },
+      "official": {
+        "seed": "M9TU3W8YW4",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "RVA9FRG9GX",
+      "combat": {
+        "seed": "RVA9FRG9GX",
+        "won": true,
+        "floor": 49,
+        "seconds": 716.3806096
+      },
+      "official": {
+        "seed": "RVA9FRG9GX",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "CM2WH82SAY",
+      "combat": {
+        "seed": "CM2WH82SAY",
+        "won": false,
+        "floor": 33,
+        "seconds": 655.7740306
+      },
+      "official": {
+        "seed": "CM2WH82SAY",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "CS6YS2V49V",
+      "combat": {
+        "seed": "CS6YS2V49V",
+        "won": false,
+        "floor": 7,
+        "seconds": 46.2771094
+      },
+      "official": {
+        "seed": "CS6YS2V49V",
+        "rc": 0,
+        "won": false,
+        "floor": 7
+      }
+    },
+    {
+      "seed": "10UFSMN7EY",
+      "combat": {
+        "seed": "10UFSMN7EY",
+        "won": false,
+        "floor": 49,
+        "seconds": 1024.246408
+      },
+      "official": {
+        "seed": "10UFSMN7EY",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "NKWP71HTSG",
+      "combat": {
+        "seed": "NKWP71HTSG",
+        "won": true,
+        "floor": 49,
+        "seconds": 1347.6409455
+      },
+      "official": {
+        "seed": "NKWP71HTSG",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "6LMVWY2S19",
+      "combat": {
+        "seed": "6LMVWY2S19",
+        "won": true,
+        "floor": 49,
+        "seconds": 1179.4172441
+      },
+      "official": {
+        "seed": "6LMVWY2S19",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "8ETFPRB88X",
+      "combat": {
+        "seed": "8ETFPRB88X",
+        "won": false,
+        "floor": 48,
+        "seconds": 700.656833
+      },
+      "official": {
+        "seed": "8ETFPRB88X",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "A3Z071P284",
+      "combat": {
+        "seed": "A3Z071P284",
+        "won": false,
+        "floor": 49,
+        "seconds": 1260.6836495
+      },
+      "official": {
+        "seed": "A3Z071P284",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "UJU6UZ17QR",
+      "combat": {
+        "seed": "UJU6UZ17QR",
+        "won": false,
+        "floor": 49,
+        "seconds": 744.2835019
+      },
+      "official": {
+        "seed": "UJU6UZ17QR",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "T96ZT8DHDF",
+      "combat": {
+        "seed": "T96ZT8DHDF",
+        "won": false,
+        "floor": 49,
+        "seconds": 957.8005637
+      },
+      "official": {
+        "seed": "T96ZT8DHDF",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "LV1L1M29K4",
+      "combat": {
+        "seed": "LV1L1M29K4",
+        "won": false,
+        "floor": 49,
+        "seconds": 1136.5062649
+      },
+      "official": {
+        "seed": "LV1L1M29K4",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "TUCTJF14NE",
+      "combat": {
+        "seed": "TUCTJF14NE",
+        "won": false,
+        "floor": 45,
+        "seconds": 859.8539585
+      },
+      "official": {
+        "seed": "TUCTJF14NE",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "E4SQP3U9S7",
+      "combat": {
+        "seed": "E4SQP3U9S7",
+        "won": false,
+        "floor": 49,
+        "seconds": 1014.738218
+      },
+      "official": {
+        "seed": "E4SQP3U9S7",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "KNND3QUVAF",
+      "combat": {
+        "seed": "KNND3QUVAF",
+        "won": false,
+        "floor": 40,
+        "seconds": 599.3129809
+      },
+      "official": {
+        "seed": "KNND3QUVAF",
+        "rc": 0,
+        "won": false,
+        "floor": 30
+      }
+    },
+    {
+      "seed": "Q5T5E662FV",
+      "combat": {
+        "seed": "Q5T5E662FV",
+        "won": false,
+        "floor": 49,
+        "seconds": 1514.7624359
+      },
+      "official": {
+        "seed": "Q5T5E662FV",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "GMYJX6RCSK",
+      "combat": {
+        "seed": "GMYJX6RCSK",
+        "won": false,
+        "floor": 49,
+        "seconds": 940.3433706
+      },
+      "official": {
+        "seed": "GMYJX6RCSK",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "5NK49DVBXU",
+      "combat": {
+        "seed": "5NK49DVBXU",
+        "won": false,
+        "floor": 48,
+        "seconds": 1178.6234701
+      },
+      "official": {
+        "seed": "5NK49DVBXU",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "7YLT1N9CBS",
+      "combat": {
+        "seed": "7YLT1N9CBS",
+        "won": false,
+        "floor": 33,
+        "seconds": 404.8318571
+      },
+      "official": {
+        "seed": "7YLT1N9CBS",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "BDYT7A2Z33",
+      "combat": {
+        "seed": "BDYT7A2Z33",
+        "won": false,
+        "floor": 17,
+        "seconds": 150.4034391
+      },
+      "official": {
+        "seed": "BDYT7A2Z33",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "B74TARU0E3",
+      "combat": {
+        "seed": "B74TARU0E3",
+        "won": false,
+        "floor": 49,
+        "seconds": 636.9980135
+      },
+      "official": {
+        "seed": "B74TARU0E3",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "6K53ZBFVVW",
+      "combat": {
+        "seed": "6K53ZBFVVW",
+        "won": false,
+        "floor": 48,
+        "seconds": 960.8915657
+      },
+      "official": {
+        "seed": "6K53ZBFVVW",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "7L3HCW6YRA",
+      "combat": {
+        "seed": "7L3HCW6YRA",
+        "won": false,
+        "floor": 7,
+        "seconds": 63.2330513
+      },
+      "official": {
+        "seed": "7L3HCW6YRA",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "UP8WWTQ3H9",
+      "combat": {
+        "seed": "UP8WWTQ3H9",
+        "won": false,
+        "floor": 17,
+        "seconds": 159.9548888
+      },
+      "official": {
+        "seed": "UP8WWTQ3H9",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "0AXKU83YEE",
+      "combat": {
+        "seed": "0AXKU83YEE",
+        "won": true,
+        "floor": 49,
+        "seconds": 1342.0103738
+      },
+      "official": {
+        "seed": "0AXKU83YEE",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "QYMDANP1QV",
+      "combat": {
+        "seed": "QYMDANP1QV",
+        "won": false,
+        "floor": 48,
+        "seconds": 1070.0257736
+      },
+      "official": {
+        "seed": "QYMDANP1QV",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "LYL36PXN2D",
+      "combat": {
+        "seed": "LYL36PXN2D",
+        "won": true,
+        "floor": 49,
+        "seconds": 1574.31138
+      },
+      "official": {
+        "seed": "LYL36PXN2D",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "CXG07Z6RFP",
+      "combat": {
+        "seed": "CXG07Z6RFP",
+        "won": false,
+        "floor": 14,
+        "seconds": 70.9698825
+      },
+      "official": {
+        "seed": "CXG07Z6RFP",
+        "rc": 0,
+        "won": false,
+        "floor": 14
+      }
+    },
+    {
+      "seed": "XNHPMGMLVL",
+      "combat": {
+        "seed": "XNHPMGMLVL",
+        "won": false,
+        "floor": 43,
+        "seconds": 791.8699283
+      },
+      "official": {
+        "seed": "XNHPMGMLVL",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "AXPY7NK3K5",
+      "combat": {
+        "seed": "AXPY7NK3K5",
+        "won": false,
+        "floor": 49,
+        "seconds": 1938.2584313
+      },
+      "official": {
+        "seed": "AXPY7NK3K5",
+        "rc": 0,
+        "won": false,
+        "floor": 44
+      }
+    },
+    {
+      "seed": "C81C002XF5",
+      "combat": {
+        "seed": "C81C002XF5",
+        "won": false,
+        "floor": 39,
+        "seconds": 614.0921801
+      },
+      "official": {
+        "seed": "C81C002XF5",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "W9ZBYX28XK",
+      "combat": {
+        "seed": "W9ZBYX28XK",
+        "won": false,
+        "floor": 49,
+        "seconds": 1062.5426893
+      },
+      "official": {
+        "seed": "W9ZBYX28XK",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "SQABC9N8E3",
+      "combat": {
+        "seed": "SQABC9N8E3",
+        "won": false,
+        "floor": 49,
+        "seconds": 1109.2585143
+      },
+      "official": {
+        "seed": "SQABC9N8E3",
+        "rc": 0,
+        "won": false,
+        "floor": 37
+      }
+    },
+    {
+      "seed": "ZCYG6DAEWQ",
+      "combat": {
+        "seed": "ZCYG6DAEWQ",
+        "won": false,
+        "floor": 48,
+        "seconds": 675.9061241
+      },
+      "official": {
+        "seed": "ZCYG6DAEWQ",
+        "rc": 0,
+        "won": false,
+        "floor": 31
+      }
+    },
+    {
+      "seed": "40YX3JR967",
+      "combat": {
+        "seed": "40YX3JR967",
+        "won": false,
+        "floor": 27,
+        "seconds": 317.0249926
+      },
+      "official": {
+        "seed": "40YX3JR967",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "H8070BZWVE",
+      "combat": {
+        "seed": "H8070BZWVE",
+        "won": false,
+        "floor": 17,
+        "seconds": 114.3398489
+      },
+      "official": {
+        "seed": "H8070BZWVE",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "DWU8N62PL4",
+      "combat": {
+        "seed": "DWU8N62PL4",
+        "won": false,
+        "floor": 49,
+        "seconds": 660.7967389
+      },
+      "official": {
+        "seed": "DWU8N62PL4",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "9783EEBLW4",
+      "combat": {
+        "seed": "9783EEBLW4",
+        "won": true,
+        "floor": 49,
+        "seconds": 747.1983971
+      },
+      "official": {
+        "seed": "9783EEBLW4",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "47K9QS6MSL",
+      "combat": {
+        "seed": "47K9QS6MSL",
+        "won": false,
+        "floor": 48,
+        "seconds": 971.9007283
+      },
+      "official": {
+        "seed": "47K9QS6MSL",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "8764FL9K8G",
+      "combat": {
+        "seed": "8764FL9K8G",
+        "won": false,
+        "floor": 48,
+        "seconds": 1647.5368744
+      },
+      "official": {
+        "seed": "8764FL9K8G",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "S5WB9ZBNAN",
+      "combat": {
+        "seed": "S5WB9ZBNAN",
+        "won": false,
+        "floor": 49,
+        "seconds": 1126.5062311
+      },
+      "official": {
+        "seed": "S5WB9ZBNAN",
+        "rc": 0,
+        "won": false,
+        "floor": 14
+      }
+    },
+    {
+      "seed": "UTHYND5LQ2",
+      "combat": {
+        "seed": "UTHYND5LQ2",
+        "won": false,
+        "floor": 49,
+        "seconds": 997.5906637
+      },
+      "official": {
+        "seed": "UTHYND5LQ2",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "U4YVMC9BZA",
+      "combat": {
+        "seed": "U4YVMC9BZA",
+        "won": false,
+        "floor": 35,
+        "seconds": 857.9785043
+      },
+      "official": {
+        "seed": "U4YVMC9BZA",
+        "rc": 0,
+        "won": false,
+        "floor": 24
+      }
+    },
+    {
+      "seed": "3CM015ZJD9",
+      "combat": {
+        "seed": "3CM015ZJD9",
+        "won": false,
+        "floor": 33,
+        "seconds": 449.5452937
+      },
+      "official": {
+        "seed": "3CM015ZJD9",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "6M3URQ1JS4",
+      "combat": {
+        "seed": "6M3URQ1JS4",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "6M3URQ1JS4",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "5U6YEVPXH2",
+      "combat": {
+        "seed": "5U6YEVPXH2",
+        "won": false,
+        "floor": 17,
+        "seconds": 243.7758084
+      },
+      "official": {
+        "seed": "5U6YEVPXH2",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "Y7YU8A92X4",
+      "combat": {
+        "seed": "Y7YU8A92X4",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "Y7YU8A92X4",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "UZVB5W256P",
+      "combat": {
+        "seed": "UZVB5W256P",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "UZVB5W256P",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "AAP9GC55LS",
+      "combat": {
+        "seed": "AAP9GC55LS",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "AAP9GC55LS",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "VSDT6P8YHG",
+      "combat": {
+        "seed": "VSDT6P8YHG",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "VSDT6P8YHG",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "R9JA6ZDT5W",
+      "combat": {
+        "seed": "R9JA6ZDT5W",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "R9JA6ZDT5W",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "3ZWNJ47LKH",
+      "combat": {
+        "seed": "3ZWNJ47LKH",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "3ZWNJ47LKH",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "VNDJHTB3WD",
+      "combat": {
+        "seed": "VNDJHTB3WD",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "VNDJHTB3WD",
+        "rc": 0,
+        "won": false,
+        "floor": 7
+      }
+    },
+    {
+      "seed": "6T5FYRM6N7",
+      "combat": {
+        "seed": "6T5FYRM6N7",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "6T5FYRM6N7",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "M8YX0ELGML",
+      "combat": {
+        "seed": "M8YX0ELGML",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "M8YX0ELGML",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "AXZQXX7BGP",
+      "combat": {
+        "seed": "AXZQXX7BGP",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "AXZQXX7BGP",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "QXQF2AJ88X",
+      "combat": {
+        "seed": "QXQF2AJ88X",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "QXQF2AJ88X",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "CV3T60KU5C",
+      "combat": {
+        "seed": "CV3T60KU5C",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "CV3T60KU5C",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "639LBM4NP9",
+      "combat": {
+        "seed": "639LBM4NP9",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "639LBM4NP9",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "E5T196BQQT",
+      "combat": {
+        "seed": "E5T196BQQT",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "E5T196BQQT",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "6UQXD9CUKJ",
+      "combat": {
+        "seed": "6UQXD9CUKJ",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "6UQXD9CUKJ",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "BV2BYVDGL6",
+      "combat": {
+        "seed": "BV2BYVDGL6",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "BV2BYVDGL6",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "R4TRN47SGZ",
+      "combat": {
+        "seed": "R4TRN47SGZ",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "R4TRN47SGZ",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "6RKPYRJAXL",
+      "combat": {
+        "seed": "6RKPYRJAXL",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "6RKPYRJAXL",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "RX0PGHGGWD",
+      "combat": {
+        "seed": "RX0PGHGGWD",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "RX0PGHGGWD",
+        "rc": 0,
+        "won": false,
+        "floor": 8
+      }
+    },
+    {
+      "seed": "8FFUMELBHG",
+      "combat": {
+        "seed": "8FFUMELBHG",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "8FFUMELBHG",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "6Z5SC3K6T8",
+      "combat": {
+        "seed": "6Z5SC3K6T8",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "6Z5SC3K6T8",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "KC6HE6FU6X",
+      "combat": {
+        "seed": "KC6HE6FU6X",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "KC6HE6FU6X",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "XHL7JCYUVN",
+      "combat": {
+        "seed": "XHL7JCYUVN",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "XHL7JCYUVN",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "H33A44C7D8",
+      "combat": {
+        "seed": "H33A44C7D8",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "H33A44C7D8",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "NN293CQLL1",
+      "combat": {
+        "seed": "NN293CQLL1",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "NN293CQLL1",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "VVGQUNP0A3",
+      "combat": {
+        "seed": "VVGQUNP0A3",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "VVGQUNP0A3",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "7ZD0K5L9AM",
+      "combat": {
+        "seed": "7ZD0K5L9AM",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "7ZD0K5L9AM",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "ZW20BEKDJ5",
+      "combat": {
+        "seed": "ZW20BEKDJ5",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "ZW20BEKDJ5",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "BGUYHGPVPD",
+      "combat": {
+        "seed": "BGUYHGPVPD",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "BGUYHGPVPD",
+        "rc": 0,
+        "won": false,
+        "floor": 25
+      }
+    },
+    {
+      "seed": "DLTL0HFQ1X",
+      "combat": {
+        "seed": "DLTL0HFQ1X",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "DLTL0HFQ1X",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "4H3XYST7M9",
+      "combat": {
+        "seed": "4H3XYST7M9",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "4H3XYST7M9",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "ESNFJGHTHT",
+      "combat": {
+        "seed": "ESNFJGHTHT",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "ESNFJGHTHT",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "9JZYNL7BHJ",
+      "combat": {
+        "seed": "9JZYNL7BHJ",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "9JZYNL7BHJ",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "91UF7ZK3P7",
+      "combat": {
+        "seed": "91UF7ZK3P7",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "91UF7ZK3P7",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "R9QEP36MKE",
+      "combat": {
+        "seed": "R9QEP36MKE",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "R9QEP36MKE",
+        "rc": 0,
+        "won": false,
+        "floor": 25
+      }
+    },
+    {
+      "seed": "KG3EE16TSG",
+      "combat": {
+        "seed": "KG3EE16TSG",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "KG3EE16TSG",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "47UHLSQNDU",
+      "combat": {
+        "seed": "47UHLSQNDU",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "47UHLSQNDU",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "D0WBEKXWSZ",
+      "combat": {
+        "seed": "D0WBEKXWSZ",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "D0WBEKXWSZ",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "CC46T115NH",
+      "combat": {
+        "seed": "CC46T115NH",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "CC46T115NH",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "GWUTVKY4S1",
+      "combat": {
+        "seed": "GWUTVKY4S1",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "GWUTVKY4S1",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "CXMDBQYMW5",
+      "combat": {
+        "seed": "CXMDBQYMW5",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "CXMDBQYMW5",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "C3LC7AP5T9",
+      "combat": {
+        "seed": "C3LC7AP5T9",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "C3LC7AP5T9",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "YEJR45VLTM",
+      "combat": {
+        "seed": "YEJR45VLTM",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "YEJR45VLTM",
+        "rc": 0,
+        "won": false,
+        "floor": 25
+      }
+    },
+    {
+      "seed": "89JXACGDSZ",
+      "combat": {
+        "seed": "89JXACGDSZ",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "89JXACGDSZ",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "B99YNXCPY9",
+      "combat": {
+        "seed": "B99YNXCPY9",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "B99YNXCPY9",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "W9JP6T4GKN",
+      "combat": {
+        "seed": "W9JP6T4GKN",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "W9JP6T4GKN",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "PW6VBLUFA9",
+      "combat": {
+        "seed": "PW6VBLUFA9",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "PW6VBLUFA9",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "NTRFANTT7U",
+      "combat": {
+        "seed": "NTRFANTT7U",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "NTRFANTT7U",
+        "rc": 0,
+        "won": false,
+        "floor": 24
+      }
+    },
+    {
+      "seed": "X9XKN4JR68",
+      "combat": {
+        "seed": "X9XKN4JR68",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "X9XKN4JR68",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "0QF4LDAA1M",
+      "combat": {
+        "seed": "0QF4LDAA1M",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "0QF4LDAA1M",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "3ZCXZ1XMCA",
+      "combat": {
+        "seed": "3ZCXZ1XMCA",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "3ZCXZ1XMCA",
+        "rc": 0,
+        "won": false,
+        "floor": 24
+      }
+    },
+    {
+      "seed": "8URWW73HMK",
+      "combat": {
+        "seed": "8URWW73HMK",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "8URWW73HMK",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "NXL1E01JKQ",
+      "combat": {
+        "seed": "NXL1E01JKQ",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "NXL1E01JKQ",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "RNHNKBH0P2",
+      "combat": {
+        "seed": "RNHNKBH0P2",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "RNHNKBH0P2",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "7Y6CCDMLTE",
+      "combat": {
+        "seed": "7Y6CCDMLTE",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "7Y6CCDMLTE",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "SCS28B8XT7",
+      "combat": {
+        "seed": "SCS28B8XT7",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "SCS28B8XT7",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "9NRXZ427XX",
+      "combat": {
+        "seed": "9NRXZ427XX",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "9NRXZ427XX",
+        "rc": 0,
+        "won": false,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "QG7DWCULHB",
+      "combat": {
+        "seed": "QG7DWCULHB",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "QG7DWCULHB",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "Q8CKS9M6QZ",
+      "combat": {
+        "seed": "Q8CKS9M6QZ",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "Q8CKS9M6QZ",
+        "rc": 0,
+        "won": false,
+        "floor": 17
+      }
+    },
+    {
+      "seed": "WAUJRLA4XW",
+      "combat": {
+        "seed": "WAUJRLA4XW",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "WAUJRLA4XW",
+        "rc": 0,
+        "won": true,
+        "floor": 49
+      }
+    },
+    {
+      "seed": "VXX8ALES1E",
+      "combat": {
+        "seed": "VXX8ALES1E",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "VXX8ALES1E",
+        "rc": 0,
+        "won": false,
+        "floor": 31
+      }
+    },
+    {
+      "seed": "DVEWMQ4MNY",
+      "combat": {
+        "seed": "DVEWMQ4MNY",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "DVEWMQ4MNY",
+        "rc": 0,
+        "won": false,
+        "floor": 48
+      }
+    },
+    {
+      "seed": "FWU0NH3C3P",
+      "combat": {
+        "seed": "FWU0NH3C3P",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "FWU0NH3C3P",
+        "rc": 0,
+        "won": false,
+        "floor": 33
+      }
+    },
+    {
+      "seed": "PGJYQ2UWP7",
+      "combat": {
+        "seed": "PGJYQ2UWP7",
+        "error": "deadline"
+      },
+      "official": {
+        "seed": "PGJYQ2UWP7",
+        "rc": 0,
+        "won": false,
+        "floor": 43
+      }
+    }
+  ],
+  "two_stage_rule": "pilot n=32: b>c and McNemar exact two-sided p<0.05 -> confirmatory fresh n=128; otherwise result stands as recorded; panels never re-rolled or merged",
+  "next_action_if_signal": "confirmatory fresh n=128 panel"
+}

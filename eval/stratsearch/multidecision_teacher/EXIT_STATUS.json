@@ -1,0 +1,33 @@
+{
+  "status": "SUCCEEDED",
+  "success": true,
+  "worlds": {
+    "world_0": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 1
+    },
+    "world_1": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_2": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_3": {
+      "status": "complete",
+      "grid_cells": 7,
+      "baseline_win": 0
+    }
+  },
+  "hkt": "2026-11-17T17:04:48.441071+08:00",
+  "ended_by_absolute_budget": false,
+  "error": null,
+  "skipped_canary": true,
+  "canary_validation_scope": "terminal_summary_only",
+  "full_trajectory_verified": false,
+  "cumulative_world2_calls": 20
+}

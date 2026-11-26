@@ -1,0 +1,135 @@
+{
+  "status": "COMPLETE",
+  "hkt": "2026-11-17T06:46:17.257364+08:00",
+  "seconds": 1805.8456604480743,
+  "planned_roots": 32,
+  "attempted_three_arm_prefix": 32,
+  "valid_three_arm_prefix_roots": 32,
+  "valid_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "invalid_error_indices": [],
+  "table": {
+    "official": {
+      "wins": 7,
+      "n": 32,
+      "win_rate": 0.21875,
+      "win_wilson95": [
+        0.11023836192799005,
+        0.38754993793964265
+      ],
+      "mean_floor": 42.875,
+      "errors_among_attempted": 0
+    },
+    "control": {
+      "wins": 4,
+      "n": 32,
+      "win_rate": 0.125,
+      "win_wilson95": [
+        0.04970134352905961,
+        0.2806830562944507
+      ],
+      "mean_floor": 39.46875,
+      "errors_among_attempted": 0
+    },
+    "higher": {
+      "wins": 5,
+      "n": 32,
+      "win_rate": 0.15625,
+      "win_wilson95": [
+        0.06864420239074723,
+        0.3175414974474705
+      ],
+      "mean_floor": 39.71875,
+      "errors_among_attempted": 0
+    }
+  },
+  "pairs": {
+    "control_vs_higher": {
+      "only_first_won": 1,
+      "only_second_won": 2,
+      "exact_McNemar_p": 1.0,
+      "second_minus_first_win_rate": 0.03125,
+      "paired_root_bootstrap95": [
+        -0.0625,
+        0.125
+      ],
+      "conservative95_difference_interval": [
+        -0.17814350082207153,
+        0.2303145815772173
+      ],
+      "n": 32
+    },
+    "official_vs_control": {
+      "only_first_won": 5,
+      "only_second_won": 2,
+      "exact_McNemar_p": 0.453125,
+      "second_minus_first_win_rate": -0.09375,
+      "paired_root_bootstrap95": [
+        -0.25,
+        0.0625
+      ],
+      "conservative95_difference_interval": [
+        -0.34730195832206817,
+        0.18653126442419588
+      ],
+      "n": 32
+    },
+    "official_vs_higher": {
+      "only_first_won": 4,
+      "only_second_won": 2,
+      "exact_McNemar_p": 0.6875,
+      "second_minus_first_win_rate": -0.0625,
+      "paired_root_bootstrap95": [
+        -0.21875,
+        0.09375
+      ],
+      "conservative95_difference_interval": [
+        -0.30891535151340904,
+        0.20224093936777954
+      ],
+      "n": 32
+    }
+  },
+  "selected_update_prefix": 32,
+  "outside_prefix_completed_rows": 0,
+  "caveats": [
+    "small exploratory sample, no50%claim",
+    "primarypaircontrol_vs_higher; official comparisons secondary, raw exploratory pvalues",
+    "bootstrap can degenerate with no discordants; conservative difference interval projects Bonferroni97.5% marginal Clopper-Pearson bounds",
+    "errors/timeouts not deaths; valid common three-arm prefix only",
+    "new seeds fixed before training, no bestcheckpoint selection, no confirm8",
+    "bootstrapCI describes empirical small paired sample, not guarantee"
+  ]
+}

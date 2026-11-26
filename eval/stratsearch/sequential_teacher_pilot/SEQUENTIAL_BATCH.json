@@ -1,0 +1,339 @@
+{
+  "status": "STARTING",
+  "hkt": "2026-11-17T21:52:24.570314+08:00",
+  "teacher_dir": "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher",
+  "repo_root": "/home/shi/project/sts2ai",
+  "output_dir": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_pilot",
+  "driver_sha256": {
+    "run_experiment.py": "ef0d3d258be56136826f3b93c1166c6c03625e4219fba9829272de170b4dd7c4",
+    "canary_checks.py": "eb81b19aa5a4031ff0727ca93954f11a7b4995f631b65e159f71217eceaf5019"
+  },
+  "teacher_source": {
+    "files": [
+      {
+        "path": "sim/Engine/MultiDecisionTeacher.cs",
+        "exists": true,
+        "sha256": "cb9b852e75442f1399e5024cabe1da73894801f5314e7e527195a923c917830d",
+        "matches_original": false,
+        "matches_patched": true
+      },
+      {
+        "path": "eval/stratsearch/multidecision_teacher/source_teacher/MultiDecisionTeacher.cs",
+        "exists": true,
+        "sha256": "cb9b852e75442f1399e5024cabe1da73894801f5314e7e527195a923c917830d",
+        "matches_original": false,
+        "matches_patched": true
+      }
+    ],
+    "simmain": [
+      {
+        "path": "sim/Engine/SimMain.cs",
+        "exists": true,
+        "sha256": "967d3f4bf413447fb6079dd884f03b4528ffb95d67f7feb27afd6f62f2dba409",
+        "matches_copied_teacher_simmain": true
+      },
+      {
+        "path": "eval/stratsearch/multidecision_teacher/source_teacher/SimMain.cs",
+        "exists": true,
+        "sha256": "967d3f4bf413447fb6079dd884f03b4528ffb95d67f7feb27afd6f62f2dba409",
+        "matches_copied_teacher_simmain": true
+      }
+    ],
+    "simmain_not_modified_by_this_patch": true,
+    "all_teacher_cs_patched": true,
+    "rebuild_required": false,
+    "binary_teacher_dll_not_verified": false,
+    "dlls": {
+      "isolated": {
+        "path": "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/binary_teacher_prefix_20261117/Sts2Sim.dll",
+        "exists": true,
+        "sha256": "785c6f7b8b2a7e7499c79dcc250d93749f765a4e72b2ce1e7df7e6b02c930155",
+        "matches_expected": true
+      },
+      "historical": {
+        "path": "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/binary_teacher/Sts2Sim.dll",
+        "exists": true,
+        "sha256": "a1d91654f50bd04360816c34e218b17410d27ac6597f7cff05c9b498ce63b069",
+        "matches_expected": true
+      },
+      "official": {
+        "path": "/home/shi/project/sts2ai/sim/bin/Release/net9.0/Sts2Sim.dll",
+        "exists": true,
+        "sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63",
+        "matches_expected": true
+      },
+      "paths_are_distinct": true
+    },
+    "isolated_teacher_dll_matches": true,
+    "historical_teacher_dll_unchanged": true,
+    "official_play_dll_unchanged": true,
+    "note": "Source SHA is not enough. --start also requires the isolated prefix rebuild at binary_teacher_prefix_20261117/Sts2Sim.dll, and that historical binary_teacher/ and official sim/bin DLLs still match their pre-rebuild SHAs."
+  },
+  "config_sha_restore": {
+    "checked": true,
+    "current_sha256": "b96f3078b1e2b0867a34ca07ea3f075bd0ebbe22d1bd4462603ab300a8ddf271",
+    "sidecar_matches_current": true,
+    "restored_original_times_sha256": "8844d6135f21c69ef7789d2d05df13a3bed96052f96f97213d2f05f0f5588ab0",
+    "matches_original_freeze": true,
+    "note": "A match supports that non-time fields, including the original 6 seeds, are unchanged. It does not reconstruct the full historical exclusion union by itself."
+  },
+  "exclusion": {
+    "sources": [
+      {
+        "path": "eval/records/reserved_seeds.json",
+        "required": true,
+        "count": 13632,
+        "sha256": "f7fc28757d85abc0c72815bbd7bda6d7744e28e89fdc44e49847404508b01615",
+        "reason": "official/local reserved panel"
+      },
+      {
+        "path": "eval/stratsearch/credit_assignment/training_ablation/excluded.numeric.json",
+        "required": true,
+        "count": 117066,
+        "sha256": "03686c7024ebd27cf804a2e6dfc4778760c2ee83d80d4581996dce0a82268751",
+        "reason": "PPO ablation excluded numerics"
+      },
+      {
+        "path": "eval/stratsearch/credit_assignment/training_ablation/train_seed_schedule.json",
+        "required": true,
+        "count": 4096,
+        "sha256": "7e208e367c1aab3801a7173c7bac52e3e9f0ed6702cf5ed8fbf2652ee353a8d0",
+        "reason": "4096 preregistered PPO training seeds, including unused suffix"
+      },
+      {
+        "path": "eval/stratsearch/credit_assignment/training_ablation/eval32.seeds.json",
+        "required": true,
+        "count": 32,
+        "sha256": "1d8f8456e2a2d51b08e4f19923ca592602542a7f889d8b700a47c8682a985411",
+        "reason": "32 preregistered PPO eval seeds"
+      },
+      {
+        "path": "eval/stratsearch/critic_paired/manifest.json",
+        "required": true,
+        "count": 8,
+        "sha256": "8fdb9e70b36f33f99a06f5ce3d97a1d0caf681c9d514dfcb578d7d592e69beaf",
+        "reason": "offline paired-root manifest"
+      },
+      {
+        "path": "eval/stratsearch/critic_paired/expansion64/manifest.json",
+        "required": true,
+        "count": 64,
+        "sha256": "79092c96e06d211e9c5a8832b218395a338813917232e87e7b415e1de210b3c8",
+        "reason": "64-root paired expansion manifest"
+      },
+      {
+        "path": "eval/stratsearch/credit_assignment/collection_summary.json",
+        "required": false,
+        "count": 68,
+        "sha256": "83d48de883926c9c6fcb4aacd6f7f0c651a960997e3e2fa820a232a63c69881f",
+        "reason": "credit-assignment collection actual seeds, if the file still exists"
+      },
+      {
+        "path": "eval/stratsearch/ppo_hp_ablation/summary.json",
+        "required": false,
+        "count": 72,
+        "sha256": "7ad20dc40786783d37c3f0b5d0090cc848ed3a69c3a2af3cd4da14b370f436cd",
+        "reason": "HP-ablation actual seeds, if the file still exists"
+      },
+      {
+        "path": "eval/stratsearch/critic_intervention/attempt2/manifest.json",
+        "required": true,
+        "count": 8,
+        "sha256": "4cb465eaa1093c128139377e784adabb7824191f317213bed294853ba1c19a97",
+        "reason": "original sealed confirm8, SHA-pinned historical phase selector"
+      },
+      {
+        "path": "hardcoded:original_teacher_pilot_seeds",
+        "required": true,
+        "count": 6,
+        "sha256": null,
+        "reason": "exact 2 canary + 4 world seeds from the 2026-11-17T07:25:37+08:00 freeze printout"
+      },
+      {
+        "path": "hardcoded:exp12_diagnostic_14",
+        "required": true,
+        "count": 14,
+        "sha256": null,
+        "reason": "exact 2 canary + 12 world seeds frozen at the exp12 2026-11-17T17:39:38+08:00 check"
+      }
+    ],
+    "confirm8_audit": {
+      "path": "eval/stratsearch/critic_intervention/attempt2/manifest.json",
+      "manifest_sha256": "4cb465eaa1093c128139377e784adabb7824191f317213bed294853ba1c19a97",
+      "expected_manifest_sha256": "4cb465eaa1093c128139377e784adabb7824191f317213bed294853ba1c19a97",
+      "sha256_matched": true,
+      "selector": "seed_rows[phase == confirmation_sealed]",
+      "count": 8,
+      "unique_seeds": 8,
+      "unique_run_ids": 8,
+      "seeds": [
+        "6SALE031MQ",
+        "7WJKQ6F7G2",
+        "83T81EPEGB",
+        "96UV01PZTG",
+        "DC6FU94WKK",
+        "PQCXSFNQ0G",
+        "WDND1SMAZL",
+        "XMLD74F5WE"
+      ],
+      "rows": [
+        {
+          "run_id": "ci_076",
+          "seed": "PQCXSFNQ0G",
+          "numeric_seed": 972767147873263
+        },
+        {
+          "run_id": "ci_077",
+          "seed": "96UV01PZTG",
+          "numeric_seed": 1021457167359757
+        },
+        {
+          "run_id": "ci_078",
+          "seed": "DC6FU94WKK",
+          "numeric_seed": 1189135273410965
+        },
+        {
+          "run_id": "ci_079",
+          "seed": "7WJKQ6F7G2",
+          "numeric_seed": 150397828981731
+        },
+        {
+          "run_id": "ci_080",
+          "seed": "83T81EPEGB",
+          "numeric_seed": 697231118091050
+        },
+        {
+          "run_id": "ci_081",
+          "seed": "WDND1SMAZL",
+          "numeric_seed": 1273829911779240
+        },
+        {
+          "run_id": "ci_082",
+          "seed": "XMLD74F5WE",
+          "numeric_seed": 903897696325201
+        },
+        {
+          "run_id": "ci_083",
+          "seed": "6SALE031MQ",
+          "numeric_seed": 1494766675668578
+        }
+      ],
+      "already_in_prior_union": 8,
+      "all_in_prior_union": true,
+      "historical_run_paths_checked": "critic_intervention/attempt2/runs/<run_id>",
+      "historical_run_paths_currently_absent": true,
+      "evidence_limit": "Current manifest SHA and current run-directory absence only. This does not prove the file was never replaced with the same bytes after a historical run, or that no execution was later deleted."
+    },
+    "optional_missing": [],
+    "union_count": 121182,
+    "honesty": "New seeds are disjoint from every registry this check actually loaded, the SHA-pinned confirm8 eight, the hardcoded original pilot 6, and the hardcoded exp12 14. That is not proof of disjointness from unrecorded released pretraining seeds or later local files, or any optional registry that was missing."
+  },
+  "sampler_seed": 202611172120,
+  "panel_frozen_at_successful_check": true,
+  "panel_resampling_permitted": false,
+  "canaries": [
+    {
+      "id": "canary_0",
+      "seed": "5YWR1B6J6Y",
+      "numeric_seed": 1954613723229685,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary",
+      "split": "canary",
+      "purpose": "diagnostic_full_sequential_teacher_not_training",
+      "k_policy": "discover actually reached CardReward ordinals on the path; do not pre-register K; do not invent unreached nodes"
+    },
+    {
+      "id": "canary_1",
+      "seed": "SCHU43LUL6",
+      "numeric_seed": 401519527361270,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary",
+      "split": "canary",
+      "purpose": "diagnostic_full_sequential_teacher_not_training",
+      "k_policy": "discover actually reached CardReward ordinals on the path; do not pre-register K; do not invent unreached nodes"
+    }
+  ],
+  "main_worlds": [
+    {
+      "id": "world_0",
+      "seed": "1N2TEDZDL3",
+      "numeric_seed": 218601248928397,
+      "k1": 1,
+      "k2": 2,
+      "role": "dev_label_only",
+      "split": "describe",
+      "purpose": "diagnostic_full_sequential_teacher_not_training",
+      "k_policy": "discover actually reached CardReward ordinals on the path; do not pre-register K; do not invent unreached nodes"
+    },
+    {
+      "id": "world_1",
+      "seed": "P765WUKJ20",
+      "numeric_seed": 4547671881957,
+      "k1": 1,
+      "k2": 2,
+      "role": "dev_label_only",
+      "split": "describe",
+      "purpose": "diagnostic_full_sequential_teacher_not_training",
+      "k_policy": "discover actually reached CardReward ordinals on the path; do not pre-register K; do not invent unreached nodes"
+    }
+  ],
+  "planned_worlds": 2,
+  "canaries_configured": 2,
+  "canary_execution_note": "Two canaries are configured; the imported canary() returns after the first that reaches node1 and passes terminal_summary_only. Do not describe a successful canary as having executed both seeds.",
+  "max_prefix_ordinals": 32,
+  "tie_break": "lexicographic: higher y_win, then higher floor, then keep the official greedy action if still tied, then smaller stable action index",
+  "myopic_not_globally_optimal": true,
+  "shop_remove_upgrade_included": false,
+  "purpose": "diagnostic_full_sequential_teacher_not_training",
+  "merge_with_exp12": false,
+  "merge_with_teacher_pilot": false,
+  "unreached_policy": "keep the predetermined world; do not replace the seed; do not fabricate a Q/win label",
+  "canary_validation_scope": "terminal_summary_only",
+  "full_trajectory_verified": false,
+  "feasibility": {
+    "budget_seconds": 3600,
+    "max_game_parents": 2,
+    "planned_worlds": 2,
+    "canaries_configured": 2,
+    "canary_execution_note": "The imported old canary() iterates C['canaries'] but returns after the first canary that reaches node1 and passes terminal_summary_only checks. A successful canary therefore executes one of two configured seeds; the second is only used if the first does not reach node1.",
+    "max_prefix_ordinals": 32,
+    "expected_calls_per_complete_world": "1 baseline + up to 3 extra evals per reached CardReward \u2248 1+3K if width 4 and greedy/committed prefixes are reused",
+    "historical_basis": "exp12 12 worlds + canaries, about 20 calls/world, 2 parents, ~91 minutes (17:49:35-19:21:18 HKT). Mean full teacher rollouts previously ~40-60s.",
+    "projection_minutes": "For K=12 and width 4, about 20-25 minutes per world if both parents evaluate the same node, or about 30 minutes wall if two worlds run in parallel with one parent each. Two worlds plus one executed canary are estimated at 30-45 minutes. Worlds with many CardRewards may hit the 60-minute cap and must be left incomplete.",
+    "verdict": "2 worlds are inside a new independent 60-minute cap at typical K, but a long CardReward run can exhaust the budget. Timeout/unreached/incomplete are unknown, never fabricated wins/losses, and never written as success DONE.",
+    "shop_remove_upgrade_included": false,
+    "shop_reason": "This teacher still only intervenes on legal CardReward callbacks. Shop remove/upgrade is not added.",
+    "not_a_joint_two_node_grid": true,
+    "not_an_n2_substitute": true
+  },
+  "budget_seconds": 3600,
+  "independent_new_batch": true,
+  "training": false,
+  "online_search": false,
+  "not_an_n2_substitute": true,
+  "limits": {
+    "not_globally_optimal": true,
+    "not_joint_two_node_grid": true,
+    "not_deployable_policy_winrate": true,
+    "binary_rebuild_not_verified": true
+  },
+  "sources_verified": {
+    "contract_keys": [
+      "num_tokens",
+      "num_actions",
+      "tok_cat",
+      "tok_num_f32_le_b64",
+      "act_cat",
+      "act_ref",
+      "act_num_f32_le_b64"
+    ],
+    "protected_ok": true,
+    "isolated_teacher_dll_sha256": "785c6f7b8b2a7e7499c79dcc250d93749f765a4e72b2ce1e7df7e6b02c930155"
+  },
+  "started_hkt": "2026-11-17T21:52:24.571020+08:00",
+  "config_sha256": "7a7b18c0347ea997585e7553509d8a5ff2db2e935b1917f4970ad3a2f77f3c9a",
+  "hard_game_deadline_hkt": "2026-11-17T22:52:19.571020+08:00",
+  "hard_overall_deadline_hkt": "2026-11-17T22:52:24.571020+08:00"
+}

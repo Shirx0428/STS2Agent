@@ -1,0 +1,45 @@
+CANARY {"hkt": "2026-11-17T23:24:20.841714+08:00", "passed": true, "validation_scope": "terminal_summary_only", "full_trajectory_verified": false, "act_mapping_source": "ab06220cd7409e35e242113533a9b51448cc6303 SimMain.cs:201; teacher v1 CurrentActIndex", "canary": "canary_0", "normal_play_vs_offline_greedy": {"won": false, "floor": 33, "act": 2, "steps": 324, "error": "-"}, "normalized_terminal": {"canonical": {"won": false, "floor": 33, "act_index": 1, "steps": 324, "error": null}, "play_act_ordinal_raw": 2, "teacher_act_index_raw": 1, "act_index": 1, "teacher_dead_fact": true, "mapping": "play ordinal minus one vs teacher CurrentActIndex", "full_parity_verified": false}, "complete_parity": {"full_parity_verified": false, "explicit_standard_death_verified": false, "scope": "terminal_summary_only"}, "teacher_reference_seconds": 33.505811227005324, "normal_reference_seconds": 18.883225222001784, "current_public_observation_invariant_to_future_forcing": true, "public_serialization_roundtrip": "C# forward/hash equality enforced for both nodes", "model_feature_keys_exact_allowlist": true, "attempts": []}
+MAIN_START 2026-11-17T23:24:20.841900+08:00 collection_deadline 2026-11-18T01:33:23.003421+08:00
+WORLD world_1 complete sequential_win 1 nodes 23 calls 70
+WORLD world_0 complete sequential_win 1 nodes 17 calls 52
+WORLD world_2 complete sequential_win 1 nodes 22 calls 67
+Traceback (most recent call last):
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/prepare_sequential_teacher.py", line 608, in study_world
+    q = teacher_prefix(E, row, f"eval_o{ordinal}_a{a}", filled_prefix(overrides, max_ordinals), expected=expected)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/prepare_sequential_teacher.py", line 521, in teacher_prefix
+    rec = E.run_cli(row, name, cmd, out)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 46, in run_cli
+    if timed or p.returncode!=0 or (is_teacher and 'terminal' not in rec):raise RuntimeError('unlabeled failed/timeout process '+name+'; NOT a death0')
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unlabeled failed/timeout process eval_o22_a1; NOT a death0
+WORLD_INCOMPLETE world_3 eval_ord22 RuntimeError('unlabeled failed/timeout process eval_o22_a1; NOT a death0')
+WORLD world_3 incomplete_or_error sequential_win None nodes None calls 66
+{"collection": {"n_examples": 83, "n_complete_worlds": 3, "n_worlds": 4}}
+{"train": {"epoch": 1, "ce": 0.804399681692741, "kl": 0.0016931403204862754, "loss": 0.806092814822872}}
+{"train": {"epoch": 2, "ce": 0.7418343087276781, "kl": 0.014792410516725708, "loss": 0.7566267115524016}}
+{"train": {"epoch": 3, "ce": 0.7069096681495346, "kl": 0.011338227953920836, "loss": 0.718247897091079}}
+{"train": {"epoch": 4, "ce": 0.6640979187024465, "kl": 0.009711005520198724, "loss": 0.6738089074616331}}
+{"train": {"epoch": 5, "ce": 0.6250499820851224, "kl": 0.011992727587800022, "loss": 0.6370427194798655}}
+{"train": {"epoch": 6, "ce": 0.5857074938936114, "kl": 0.015216147854976974, "loss": 0.600923632682022}}
+{"train": {"epoch": 7, "ce": 0.5543406226669427, "kl": 0.019076003744238876, "loss": 0.5734166221451912}}
+{"train": {"epoch": 8, "ce": 0.5285447750644512, "kl": 0.017297236675239473, "loss": 0.5458420252045953}}
+{"train": {"epoch": 9, "ce": 0.5096299805375303, "kl": 0.017003836520225465, "loss": 0.5266338184491297}}
+{"train": {"epoch": 10, "ce": 0.4891992263406156, "kl": 0.0193616856473038, "loss": 0.5085609034601465}}
+{"train": {"epoch": 11, "ce": 0.4700059209591204, "kl": 0.02324735184749925, "loss": 0.4932532841003085}}
+{"train": {"epoch": 12, "ce": 0.44886177638869984, "kl": 0.020323101185721202, "loss": 0.46918487892078}}
+{"train": {"epoch": 13, "ce": 0.43606127739087286, "kl": 0.017346344448497003, "loss": 0.453407634049654}}
+{"train": {"epoch": 14, "ce": 0.4061234925076904, "kl": 0.019914097141429603, "loss": 0.4260375786976642}}
+{"train": {"epoch": 15, "ce": 0.3781510745848428, "kl": 0.022910264180412133, "loss": 0.40106133589274195}}
+{"train": {"epoch": 16, "ce": 0.35610770247876644, "kl": 0.0229499073480312, "loss": 0.3790576060566243}}
+{"train": {"epoch": 17, "ce": 0.3320670276117604, "kl": 0.024216822919741563, "loss": 0.3562838464022645}}
+{"train": {"epoch": 18, "ce": 0.3054234641435814, "kl": 0.025956622305247617, "loss": 0.33138009309993094}}
+{"train": {"epoch": 19, "ce": 0.2735240795167096, "kl": 0.028487970315464156, "loss": 0.3020120514444558}}
+{"train": {"epoch": 20, "ce": 0.2635366601689932, "kl": 0.029317664543548262, "loss": 0.2928543292345053}}
+{"train": {"epoch": 21, "ce": 0.24337507892085844, "kl": 0.03369905377726957, "loss": 0.2770741335957883}}
+{"train": {"epoch": 22, "ce": 0.22933026928319988, "kl": 0.03340657829890499, "loss": 0.26273684507707157}}
+{"train": {"epoch": 23, "ce": 0.2168954935384015, "kl": 0.03393764620004841, "loss": 0.25083313919975514}}
+{"train": {"epoch": 24, "ce": 0.20351717939757438, "kl": 0.037564049555467466, "loss": 0.24108122839558735}}
+{"train": {"epoch": 25, "ce": 0.19170253088694986, "kl": 0.03778962267237345, "loss": 0.22949215104377055}}
+DONE 2026-11-18T01:34:52.362840+08:00

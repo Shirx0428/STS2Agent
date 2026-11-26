@@ -1,0 +1,5 @@
+{
+  "status": "FAILED",
+  "error": "Seed must be between 0 and 2**32 - 1",
+  "hkt": "2026-11-20T06:19:19.740052+08:00"
+}

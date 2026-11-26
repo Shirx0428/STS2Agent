@@ -1,0 +1,59 @@
+{
+  "status": "STOPPED_IMPLEMENTATION_BUG",
+  "planned_nodes": 6,
+  "collected_nodes": 1,
+  "valid_nodes": 0,
+  "results": [
+    {
+      "case": "01_rejected_select",
+      "candidate": 0,
+      "label": "select ANGER",
+      "n_common": 8,
+      "short_mean": 8.777080196887255,
+      "paired_diff": 0.0,
+      "paired_se": 0.0,
+      "act_survived": 8,
+      "terminal_wins": 1,
+      "mean_floor": 40.375,
+      "mean_terminal_hp": 0.0,
+      "short_endpoints": {
+        "Rewards:False": 8
+      },
+      "valid_for_no_hidden_future": false
+    },
+    {
+      "case": "01_rejected_select",
+      "candidate": 1,
+      "label": "select DEFEND_IRONCLAD",
+      "n_common": 8,
+      "short_mean": 9.374012099578977,
+      "paired_diff": 0.5969319026917219,
+      "paired_se": 0.6364138288162662,
+      "act_survived": 8,
+      "terminal_wins": 2,
+      "mean_floor": 42.0,
+      "mean_terminal_hp": 0.0,
+      "short_endpoints": {
+        "Rewards:False": 8
+      },
+      "valid_for_no_hidden_future": false
+    },
+    {
+      "case": "01_rejected_select",
+      "candidate": 2,
+      "label": "select STRIKE_IRONCLAD",
+      "n_common": 8,
+      "short_mean": 8.35489802993834,
+      "paired_diff": -0.42218216694891453,
+      "paired_se": 0.45117211468717205,
+      "act_survived": 8,
+      "terminal_wins": 1,
+      "mean_floor": 40.25,
+      "mean_terminal_hp": 0.0,
+      "short_endpoints": {
+        "Rewards:False": 8
+      },
+      "valid_for_no_hidden_future": false
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "hkt": "2026-11-19T18:49:54.994853+08:00",
+  "purpose": "wide_decision_collection_v3",
+  "canary_passed": true,
+  "collection": {
+    "n_groups": 256,
+    "n_outcome_pairs": 298,
+    "n_worlds": 8,
+    "n_complete_worlds": 8,
+    "worlds": [
+      {
+        "world_id": "world_0",
+        "seed": "KZQ0UDDYG7",
+        "complete": true,
+        "n_groups": 32,
+        "n_outcome_pairs": 45
+      },
+      {
+        "world_id": "world_1",
+        "seed": "051U05B4ZG",
+        "complete": true,
+        "n_groups": 32,
+        "n_outcome_pairs": 62
+      },
+      {
+        "world_id": "world_2",
+        "seed": "XEB97T7UPV",
+        "complete": true,
+        "n_groups": 32,
+        "n_outcome_pairs": 56
+      },
+      {
+        "world_id": "world_3",
+        "seed": "46Q4C57SPQ",
+        "complete": true,
+        "n_groups": 32,
+        "n_outcome_pairs": 0
+      },
+      {
+        "world_id": "world_4",
+        "seed": "2SGJMWV3KG",
+        "complete": true,
+        "n_groups": 32,
+        "n_outcome_pairs": 62
+      },
+      {
+        "world_id": "world_5",
+        "seed": "PDAUENGP3D",
+        "complete": true,
+        "n_groups": 32,
+        "n_outcome_pairs": 0
+      },
+      {
+        "world_id": "world_6",
+        "seed": "KVEX9H3G92",
+        "complete": true,
+        "n_groups": 32,
+        "n_outcome_pairs": 0
+      },
+      {
+        "world_id": "world_7",
+        "seed": "7EHZM17TBW",
+        "complete": true,
+        "n_groups": 32,
+        "n_outcome_pairs": 73
+      }
+    ]
+  },
+  "train": {
+    "n_groups": 256,
+    "n_candidates": 807,
+    "hyper": {
+      "lr": 3e-05,
+      "kl_coef": 1.0,
+      "ce_weight": 1.0,
+      "pair_weight": 1.0,
+      "tie_weight": 0.1,
+      "tau": 1.0,
+      "epochs": 25,
+      "batch_size": 16,
+      "weight_decay": 0.01,
+      "seed": 20261119
+    },
+    "device": "cuda:0",
+    "encode_allies": false,
+    "model_config": {
+      "vocab_size": 2650,
+      "d_model": 256,
+      "n_layers": 6,
+      "n_heads": 8,
+      "d_ff": 1024,
+      "n_memory": 8,
+      "recurrent": false,
+      "dropout": 0.0,
+      "moe_layers": 0,
+      "expert_ids": []
+    },
+    "exported_epoch": 25,
+    "export_policy": "final epoch; v2 exported a NaN-frozen epoch-1 checkpoint, fixed here",
+    "student_pt": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train_v3/student/student.pt",
+    "student_bin": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train_v3/student/student.bin",
+    "init": "official STS2NET1 weights only",
+    "loss": "ce_weight*CE(committed) + pair_weight*outcome-pair ranking + kl_coef*zero-safe KL(official||student)",
+    "combat_protection": "no combat rows; official net frozen; mixed play routes combat to official"
+  },
+  "online_eval": "deferred_to_preregistered_gate",
+  "student_controls": [
+    "CardReward",
+    "Shop",
+    "Rest",
+    "Event",
+    "Map",
+    "Treasure",
+    "RelicSelect",
+    "BundleSelect",
+    "CardSelect"
+  ],
+  "init_from_official_weights": true,
+  "not_using_round1_or_v2_students": true,
+  "merge_with_exp12": false,
+  "merge_with_v2": false,
+  "not_a_deployable_winrate": true,
+  "not_a_performance_promise": true,
+  "ended_by_absolute_budget": false
+}

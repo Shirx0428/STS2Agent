@@ -1,0 +1,357 @@
+{
+  "status": "COMPLETE",
+  "start_unix": 1794861785.4283855,
+  "end_hkt": "2026-11-17T04:46:46.412357+08:00",
+  "elapsed_seconds": 220.98400974273682,
+  "blocks": [
+    {
+      "block": 0,
+      "rows": 4097,
+      "labeled_rows": 3241,
+      "changed_rows": 19,
+      "finished_combats": 161,
+      "changed_combats": 1,
+      "label_delta_sum": 8.3125,
+      "max_label_delta": 0.4375,
+      "advantages_returns_win_floor_identical": true,
+      "seconds": 33.86540865898132
+    },
+    {
+      "block": 1,
+      "rows": 4097,
+      "labeled_rows": 3291,
+      "changed_rows": 60,
+      "finished_combats": 157,
+      "changed_combats": 1,
+      "label_delta_sum": 28.965518951416016,
+      "max_label_delta": 0.48275861144065857,
+      "advantages_returns_win_floor_identical": true,
+      "seconds": 30.297955751419067
+    },
+    {
+      "block": 2,
+      "rows": 4097,
+      "labeled_rows": 3296,
+      "changed_rows": 67,
+      "finished_combats": 159,
+      "changed_combats": 2,
+      "label_delta_sum": 29.249996185302734,
+      "max_label_delta": 0.6499999761581421,
+      "advantages_returns_win_floor_identical": true,
+      "seconds": 30.603802919387817
+    },
+    {
+      "block": 3,
+      "rows": 4097,
+      "labeled_rows": 3259,
+      "changed_rows": 0,
+      "finished_combats": 159,
+      "changed_combats": 0,
+      "label_delta_sum": 0.0,
+      "max_label_delta": 0.0,
+      "advantages_returns_win_floor_identical": true,
+      "seconds": 28.347145080566406
+    },
+    {
+      "block": 4,
+      "rows": 4097,
+      "labeled_rows": 3272,
+      "changed_rows": 93,
+      "finished_combats": 149,
+      "changed_combats": 2,
+      "label_delta_sum": 45.24705123901367,
+      "max_label_delta": 0.5764706134796143,
+      "advantages_returns_win_floor_identical": true,
+      "seconds": 25.822984218597412
+    },
+    {
+      "block": 5,
+      "rows": 4097,
+      "labeled_rows": 3243,
+      "changed_rows": 60,
+      "finished_combats": 156,
+      "changed_combats": 1,
+      "label_delta_sum": 13.500001907348633,
+      "max_label_delta": 0.22499999403953552,
+      "advantages_returns_win_floor_identical": true,
+      "seconds": 25.346370220184326
+    },
+    {
+      "block": 6,
+      "rows": 4097,
+      "labeled_rows": 3297,
+      "changed_rows": 93,
+      "finished_combats": 153,
+      "changed_combats": 2,
+      "label_delta_sum": 29.98987579345703,
+      "max_label_delta": 0.48275861144065857,
+      "advantages_returns_win_floor_identical": true,
+      "seconds": 23.41535210609436
+    },
+    {
+      "block": 7,
+      "rows": 4097,
+      "labeled_rows": 3302,
+      "changed_rows": 124,
+      "finished_combats": 148,
+      "changed_combats": 3,
+      "label_delta_sum": 71.72422790527344,
+      "max_label_delta": 0.6842105388641357,
+      "advantages_returns_win_floor_identical": true,
+      "seconds": 22.273056745529175
+    }
+  ],
+  "totals": {
+    "rows": 32776,
+    "labeled_rows": 26201,
+    "changed_rows": 516,
+    "finished_combats": 1242,
+    "changed_combats": 12,
+    "label_delta_sum": 226.98917198181152,
+    "changed_all_rows_fraction": 0.015743226751281425,
+    "changed_labeled_rows_fraction": 0.019693904812793404,
+    "changed_combat_fraction": 0.00966183574879227
+  },
+  "terminal_counts": {
+    "terminal_headers": 70,
+    "engine_errors": 0,
+    "won_headers": 12,
+    "won_zero_terminal_hp": 12,
+    "terminal_practice": 0
+  },
+  "ascensions": {
+    "10": 32776
+  },
+  "actual_numeric_seeds": [
+    67292066183172,
+    153474224137614,
+    6550811239781,
+    211349402098954,
+    213338490292137,
+    189407683401687,
+    153375519928957,
+    277027415978949,
+    59938910122613,
+    106203254597951,
+    107206949620853,
+    187763642378935,
+    16381177780606,
+    158836716142497,
+    226175830566579,
+    197717030651431,
+    7352329691090,
+    123288283351064,
+    261011951598008,
+    72465525844259,
+    151961482794213,
+    132859954863858,
+    262296041990698,
+    9206624840837,
+    120428222441922,
+    220378092953230,
+    244735653414115,
+    168491376317366,
+    77269750571726,
+    116068626615837,
+    139122046849743,
+    186675870580903,
+    8157755152230,
+    234919162011795,
+    25735875017446,
+    24463943526684,
+    58403153644473,
+    246502681295828,
+    233049194223934,
+    134216653745902,
+    50967977585961,
+    205604714988330,
+    3065597384254,
+    69147149935397,
+    253647485394807,
+    62785253671983,
+    177176412574054,
+    114310375535328,
+    162272360000381,
+    73364329016498,
+    68498232383426,
+    105418605288706,
+    223145765143458,
+    39598902215725,
+    138125754326369,
+    253390145120466,
+    216293062726473,
+    33390860490132,
+    239656266763147,
+    236724179927437,
+    185715117225276,
+    102527268960846,
+    187175358946552,
+    159965634857431,
+    219312370755735,
+    121888363391949,
+    264743460112588,
+    244855407613408,
+    130402703079772,
+    146695546681303,
+    169579952459470,
+    109513868461636
+  ],
+  "seed_exclusion_intersection": [],
+  "reward_differences": 0,
+  "gradient": {
+    "block": 0,
+    "rows": 64,
+    "changed_rows": 16,
+    "selection": "first up to16 changed + first48 unchanged finite-HP rows; deliberately enriched, not whole-rollout gradient estimate",
+    "precision": "FP32 HP-only auxiliary loss, coefficient0.2; all other component values/targets invariant on same fixed batch",
+    "loss0": 0.00010563167597865686,
+    "loss1": 0.009928037412464619,
+    "gradient_groups": {
+      "memory": {
+        "norm_hp0": 7.56573996987325e-05,
+        "norm_hp1": 0.00028572483544963623,
+        "norm_delta": 0.00026654072202102023,
+        "parameters_unused_by_hp": 0
+      },
+      "mem_type": {
+        "norm_hp0": 0.00019607978654330417,
+        "norm_hp1": 0.000702469382209861,
+        "norm_delta": 0.0006548854735958335,
+        "parameters_unused_by_hp": 0
+      },
+      "pool_q": {
+        "norm_hp0": 1.9883784951815453e-06,
+        "norm_hp1": 2.9078491684240667e-05,
+        "norm_delta": 2.9524474684346345e-05,
+        "parameters_unused_by_hp": 0
+      },
+      "tok_type": {
+        "norm_hp0": 0.0016087031397638088,
+        "norm_hp1": 0.010963332760365914,
+        "norm_delta": 0.010355015577436734,
+        "parameters_unused_by_hp": 0
+      },
+      "vocab": {
+        "norm_hp0": 0.001510652854232366,
+        "norm_hp1": 0.007960560304741397,
+        "norm_delta": 0.007325828146940134,
+        "parameters_unused_by_hp": 0
+      },
+      "vocab2": {
+        "norm_hp0": 0.0008432834135542645,
+        "norm_hp1": 0.004635307305852287,
+        "norm_delta": 0.004484864964586086,
+        "parameters_unused_by_hp": 0
+      },
+      "vocab2_proj": {
+        "norm_hp0": 0.00048788804444842147,
+        "norm_hp1": 0.004472193248258543,
+        "norm_delta": 0.004422750780649708,
+        "parameters_unused_by_hp": 0
+      },
+      "aux1": {
+        "norm_hp0": 0.0016663140502713796,
+        "norm_hp1": 0.010645169547393005,
+        "norm_delta": 0.00999734743533404,
+        "parameters_unused_by_hp": 0
+      },
+      "aux2": {
+        "norm_hp0": 0.001510829095281224,
+        "norm_hp1": 0.008499649724608592,
+        "norm_delta": 0.0077710668826976225,
+        "parameters_unused_by_hp": 0
+      },
+      "tok_num": {
+        "norm_hp0": 0.005532191993588619,
+        "norm_hp1": 0.041594707687936903,
+        "norm_delta": 0.03914344640968608,
+        "parameters_unused_by_hp": 0
+      },
+      "blocks": {
+        "norm_hp0": 0.0032770220449274572,
+        "norm_hp1": 0.04001382756164271,
+        "norm_delta": 0.03892382126489029,
+        "parameters_unused_by_hp": 0
+      },
+      "final_norm": {
+        "norm_hp0": 0.003245685702214462,
+        "norm_hp1": 0.05175857723318908,
+        "norm_delta": 0.050862953820788544,
+        "parameters_unused_by_hp": 0
+      },
+      "act_type": {
+        "norm_hp0": 0.0,
+        "norm_hp1": 0.0,
+        "norm_delta": 0.0,
+        "parameters_unused_by_hp": 1
+      },
+      "act_aux": {
+        "norm_hp0": 0.0,
+        "norm_hp1": 0.0,
+        "norm_delta": 0.0,
+        "parameters_unused_by_hp": 1
+      },
+      "act_num": {
+        "norm_hp0": 0.0,
+        "norm_hp1": 0.0,
+        "norm_delta": 0.0,
+        "parameters_unused_by_hp": 4
+      },
+      "ref_proj": {
+        "norm_hp0": 0.0,
+        "norm_hp1": 0.0,
+        "norm_delta": 0.0,
+        "parameters_unused_by_hp": 2
+      },
+      "policy_mlp": {
+        "norm_hp0": 0.0,
+        "norm_hp1": 0.0,
+        "norm_delta": 0.0,
+        "parameters_unused_by_hp": 6
+      },
+      "value_trunk": {
+        "norm_hp0": 0.0016515873123282051,
+        "norm_hp1": 0.03643562278864898,
+        "norm_delta": 0.035928270695826436,
+        "parameters_unused_by_hp": 0
+      },
+      "v_return": {
+        "norm_hp0": 0.0,
+        "norm_hp1": 0.0,
+        "norm_delta": 0.0,
+        "parameters_unused_by_hp": 2
+      },
+      "v_win": {
+        "norm_hp0": 0.0,
+        "norm_hp1": 0.0,
+        "norm_delta": 0.0,
+        "parameters_unused_by_hp": 2
+      },
+      "v_floor": {
+        "norm_hp0": 0.0,
+        "norm_hp1": 0.0,
+        "norm_delta": 0.0,
+        "parameters_unused_by_hp": 2
+      },
+      "v_hp": {
+        "norm_hp0": 0.007395574277525289,
+        "norm_hp1": 0.14411182697393596,
+        "norm_delta": 0.14273877067079568,
+        "parameters_unused_by_hp": 0
+      }
+    },
+    "model_tensor_sha_before": "dfd85ff0f15e4cbdbc58f4c74b0724b771e0131aac78cb75572af644b7004803",
+    "model_tensor_sha_after": "dfd85ff0f15e4cbdbc58f4c74b0724b771e0131aac78cb75572af644b7004803",
+    "optimizer_updates": 0
+  },
+  "initial_model_sha": "dfd85ff0f15e4cbdbc58f4c74b0724b771e0131aac78cb75572af644b7004803",
+  "final_model_sha": "dfd85ff0f15e4cbdbc58f4c74b0724b771e0131aac78cb75572af644b7004803",
+  "optimizer_updates": 0,
+  "engine_errors": 0,
+  "limitations": [
+    "fixed official stochastic training-policy collection, not greedy evaluation",
+    "restart/failure focus enabled; finite cold pool may not use requested practice",
+    "one small sample; shared-gradient difference is not proof HPfix improves win rate",
+    "terminal fixed target is last decision HP, not exact post-final-attack actual HP"
+  ]
+}

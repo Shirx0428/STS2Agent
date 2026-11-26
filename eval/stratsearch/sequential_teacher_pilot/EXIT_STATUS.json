@@ -1,0 +1,40 @@
+{
+  "status": "FAILED",
+  "success": false,
+  "canary_passed": true,
+  "merge_with_exp12": false,
+  "max_prefix_ordinals": 32,
+  "canary_validation_scope": "terminal_summary_only",
+  "full_trajectory_verified": false,
+  "canary_id": "canary_0",
+  "canary_execution_note": "canary() returns after the first configured canary that reaches node1",
+  "error_type": "RuntimeError",
+  "error": "not all preregistered worlds complete; no success DONE",
+  "hkt": "2026-11-17T22:52:19.681327+08:00",
+  "worlds": {
+    "world_0": {
+      "status": "incomplete_or_error",
+      "complete": false,
+      "greedy_win": 1,
+      "sequential_win": null,
+      "nodes_changed_from_greedy": null,
+      "intervened_nodes": null,
+      "calls": 63,
+      "unreached_first_cardreward": false,
+      "recording_capped": false
+    },
+    "world_1": {
+      "status": "incomplete_or_error",
+      "complete": false,
+      "greedy_win": 0,
+      "sequential_win": null,
+      "nodes_changed_from_greedy": null,
+      "intervened_nodes": null,
+      "calls": 57,
+      "unreached_first_cardreward": false,
+      "recording_capped": false
+    }
+  },
+  "ended_by_absolute_budget": true,
+  "purpose": "diagnostic_full_sequential_teacher_not_training"
+}

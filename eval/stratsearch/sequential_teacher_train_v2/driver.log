@@ -1,0 +1,37 @@
+CANARY {"hkt": "2026-11-18T20:15:45.660022+08:00", "passed": true, "validation_scope": "terminal_summary_only", "full_trajectory_verified": false, "act_mapping_source": "ab06220cd7409e35e242113533a9b51448cc6303 SimMain.cs:201; teacher v1 CurrentActIndex", "canary": "canary_0", "normal_play_vs_offline_greedy": {"won": false, "floor": 48, "act": 3, "steps": 628, "error": "-"}, "normalized_terminal": {"canonical": {"won": false, "floor": 48, "act_index": 2, "steps": 628, "error": null}, "play_act_ordinal_raw": 3, "teacher_act_index_raw": 2, "act_index": 2, "teacher_dead_fact": true, "mapping": "play ordinal minus one vs teacher CurrentActIndex", "full_parity_verified": false}, "complete_parity": {"full_parity_verified": false, "explicit_standard_death_verified": false, "scope": "terminal_summary_only"}, "teacher_reference_seconds": 61.3114672100055, "normal_reference_seconds": 42.90523118097917, "current_public_observation_invariant_to_future_forcing": true, "public_serialization_roundtrip": "C# forward/hash equality enforced for both nodes", "model_feature_keys_exact_allowlist": true, "attempts": []}
+MAIN_START 2026-11-18T20:15:45.660212+08:00 collection_deadline 2026-11-19T01:43:55.196472+08:00
+WORLD world_1 complete sequential_win 1 nodes 26 calls 79
+WORLD world_0 complete sequential_win 1 nodes 26 calls 79
+WORLD world_3 complete sequential_win 1 nodes 20 calls 61
+WORLD world_2 complete sequential_win 1 nodes 22 calls 67
+WORLD world_4 complete sequential_win 1 nodes 24 calls 73
+WORLD world_5 complete sequential_win 0 nodes 22 calls 67
+WORLD world_6 complete sequential_win 1 nodes 28 calls 85
+WORLD world_7 complete sequential_win 1 nodes 26 calls 79
+{"collection": {"n_examples": 194, "n_complete_worlds": 8, "n_worlds": 8}}
+{"train": {"epoch": 1, "ce": 1.0241672411253466, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 2, "ce": 0.9152610247436258, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 3, "ce": 0.8185953027064691, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 4, "ce": 0.7439286561356377, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 5, "ce": 0.6902469178450477, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 6, "ce": 0.639670105324578, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 7, "ce": 0.5963375165307091, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 8, "ce": 0.5644555644890696, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 9, "ce": 0.5464522656408551, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 10, "ce": 0.516534406808205, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 11, "ce": 0.48137843082706955, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 12, "ce": 0.448247636447555, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 13, "ce": 0.41295958041530295, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 14, "ce": 0.3925453866111864, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 15, "ce": 0.36883883429787206, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 16, "ce": 0.3582482038680272, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 17, "ce": 0.3432817583634835, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 18, "ce": 0.31919552278272884, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 19, "ce": 0.2964893727222477, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 20, "ce": 0.27714326970048786, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 21, "ce": 0.25554135725977495, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 22, "ce": 0.2532380842363712, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 23, "ce": 0.23769342372333152, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 24, "ce": 0.22033427844841763, "kl": NaN, "loss": NaN}}
+{"train": {"epoch": 25, "ce": 0.20382681258560456, "kl": NaN, "loss": NaN}}
+DONE 2026-11-19T01:14:33.767355+08:00

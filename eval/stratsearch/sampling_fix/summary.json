@@ -1,0 +1,168 @@
+{
+  "status": "STAGE1_COMPONENT_TESTS_COMPLETED_FULL_CONDITIONAL_SAMPLER_NOT_PASSED",
+  "finished_hkt": "2026-11-16T21:44:09.499545+08:00",
+  "started_hkt": "2026-11-16T21:20:00+08:00",
+  "unitPassed": 8,
+  "unitTotal": 8,
+  "oracle": 5,
+  "coupled": {
+    "status": "COMPONENT_TESTS_ONLY_FULL_SAMPLER_NOT_PASSED",
+    "completed": 18,
+    "nodes": 3,
+    "visibleUnchanged": 18,
+    "aliasPass": 18,
+    "officialSeedCoupling": 18,
+    "oddsPreserved": 18,
+    "legalHistoryPass": 18,
+    "crossedAct": 10,
+    "multiCombat": 17,
+    "engineErrors": 0,
+    "parentUnchanged": true,
+    "crn": [
+      {
+        "node": 0,
+        "j": 0,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 0,
+        "j": 1,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 0,
+        "j": 2,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 1,
+        "j": 0,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 1,
+        "j": 1,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 1,
+        "j": 2,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 2,
+        "j": 0,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 2,
+        "j": 1,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 2,
+        "j": 2,
+        "n": 2,
+        "same": true
+      }
+    ],
+    "perNodeDistinctKeys": {
+      "0": 3,
+      "1": 3,
+      "2": 3
+    }
+  },
+  "prefixchecked": {
+    "status": "COMPONENT_TESTS_ONLY_FULL_SAMPLER_NOT_PASSED",
+    "completed": 6,
+    "nodes": 3,
+    "visibleUnchanged": 6,
+    "aliasPass": 6,
+    "officialSeedCoupling": 6,
+    "oddsPreserved": 6,
+    "legalHistoryPass": 6,
+    "crossedAct": 4,
+    "multiCombat": 6,
+    "engineErrors": 0,
+    "parentUnchanged": true,
+    "crn": [
+      {
+        "node": 0,
+        "j": 0,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 1,
+        "j": 0,
+        "n": 2,
+        "same": true
+      },
+      {
+        "node": 2,
+        "j": 0,
+        "n": 2,
+        "same": true
+      }
+    ],
+    "perNodeDistinctKeys": {
+      "0": 1,
+      "1": 1,
+      "2": 1
+    }
+  },
+  "publicPrefixVerified": true,
+  "search0": {
+    "equal": true,
+    "compared": 3,
+    "results": [
+      {
+        "won": "False",
+        "floor": "49",
+        "act": "3",
+        "steps": "655",
+        "err": "-",
+        "seed_string": "234ARH80P0"
+      },
+      {
+        "won": "False",
+        "floor": "39",
+        "act": "3",
+        "steps": "449",
+        "err": "-",
+        "seed_string": "AX67DW3X0K"
+      },
+      {
+        "won": "False",
+        "floor": "43",
+        "act": "3",
+        "steps": "636",
+        "err": "-",
+        "seed_string": "WLHSV4VHNZ"
+      }
+    ],
+    "scope": "won/floor/act/steps/error equality; not full action-by-action hash trace"
+  },
+  "safetyGuard": "expected disabled exception exit134; not a rollout engine failure",
+  "activeProcesses": [],
+  "fullSamplerBlockers": [
+    "event skipped-eligibility history",
+    "relic filtered/front/back/prune/refresh and cross-bag posterior",
+    "joint ancient/boss/map constraints",
+    "existing event/minigame hidden caches",
+    "full PRNG seed posterior not reconstructed"
+  ],
+  "currentSourceSha256": {
+    "sim/Engine/StratSearch.cs": "6ac024caf9c0d91a7d04240e4871da3a8b0e7d5bb975805ffefe002b0e57af43",
+    "sim/Engine/FutureSampling.cs": "ab8d016ac076a632d22a288dfc00f26e939d9fcab152ff94289a61567a59a441",
+    "sim/Engine/SamplingUnitChecks.cs": "e2e18da01389a9061f629fbdfe474f25a48f5e1f4aa610850f5a91b699067982"
+  }
+}

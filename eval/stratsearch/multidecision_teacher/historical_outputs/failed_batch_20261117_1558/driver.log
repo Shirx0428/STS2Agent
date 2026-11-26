@@ -1,0 +1,36 @@
+CANARY {"hkt": "2026-11-17T15:28:52.572517+08:00", "passed": true, "validation_scope": "terminal_summary_only", "full_trajectory_verified": false, "act_mapping_source": "ab06220cd7409e35e242113533a9b51448cc6303 SimMain.cs:201; teacher v1 CurrentActIndex", "canary": "canary_0", "normal_play_vs_offline_greedy": {"won": false, "floor": 48, "act": 3, "steps": 587, "error": "-"}, "normalized_terminal": {"canonical": {"won": false, "floor": 48, "act_index": 2, "steps": 587, "error": null}, "play_act_ordinal_raw": 3, "teacher_act_index_raw": 2, "act_index": 2, "teacher_dead_fact": true, "mapping": "play ordinal minus one vs teacher CurrentActIndex", "full_parity_verified": false}, "complete_parity": {"full_parity_verified": false, "explicit_standard_death_verified": false, "scope": "terminal_summary_only"}, "teacher_reference_seconds": 60.09436015300162, "normal_reference_seconds": 42.01756623600522, "current_public_observation_invariant_to_future_forcing": true, "public_serialization_roundtrip": "C# forward/hash equality enforced for both nodes", "model_feature_keys_exact_allowlist": true, "attempts": []}
+MAIN_START 2026-11-17T15:28:52.572622+08:00
+SUMMARY 2026-11-17T15:45:09.421662+08:00 completed 1 of4 {'n': 1, 'greedy_wins': 0, 'best_at_most_one_wins': 0, 'best_two_node_wins': 0, 'wins_requiring_two_changes': 0, 'all_lose_worlds': 1}
+WORLD world_1 complete cells 16
+SUMMARY 2026-11-17T15:50:41.607219+08:00 completed 2 of4 {'n': 2, 'greedy_wins': 1, 'best_at_most_one_wins': 1, 'best_two_node_wins': 1, 'wins_requiring_two_changes': 0, 'all_lose_worlds': 1}
+WORLD world_0 complete cells 16
+SUMMARY 2026-11-17T15:58:32.921067+08:00 completed 3 of4 {'n': 3, 'greedy_wins': 1, 'best_at_most_one_wins': 1, 'best_two_node_wins': 2, 'wins_requiring_two_changes': 1, 'all_lose_worlds': 1}
+WORLD world_3 complete cells 7
+Traceback (most recent call last):
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 119, in study
+    else:q=teacher(row,f'branch_{a1}_{a2}',a1=a1,a2=a2,e1=expected1,e2=expected2)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 53, in teacher
+    q=run_cli(row,name,cmd,out);validate_public(out);return q
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 46, in run_cli
+    if timed or p.returncode!=0 or (is_teacher and 'terminal' not in rec):raise RuntimeError('unlabeled failed/timeout process '+name+'; NOT a death0')
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unlabeled failed/timeout process branch_2_0; NOT a death0
+WORLD_INCOMPLETE world_2 row_a1_2 RuntimeError('unlabeled failed/timeout process branch_2_0; NOT a death0')
+SUMMARY 2026-11-17T15:58:57.296538+08:00 completed 3 of4 {'n': 3, 'greedy_wins': 1, 'best_at_most_one_wins': 1, 'best_two_node_wins': 2, 'wins_requiring_two_changes': 1, 'all_lose_worlds': 1}
+WORLD world_2 incomplete_or_error cells 11
+SUMMARY 2026-11-17T15:58:57.449169+08:00 completed 3 of4 {'n': 3, 'greedy_wins': 1, 'best_at_most_one_wins': 1, 'best_two_node_wins': 2, 'wins_requiring_two_changes': 1, 'all_lose_worlds': 1}
+FAILED 2026-11-17T15:58:57.468996+08:00
+Traceback (most recent call last):
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 166, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 165, in main
+    guarded_execution(body,[('kill_owned',kill_owned),('progress',progress),('summarize',summarize)],emit,state)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/canary_checks.py", line 113, in guarded_execution
+    body()
+    ~~~~^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 159, in body
+    raise RuntimeError('not all preregistered worlds complete; no success DONE')
+RuntimeError: not all preregistered worlds complete; no success DONE

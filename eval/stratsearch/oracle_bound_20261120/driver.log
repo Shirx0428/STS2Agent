@@ -1,0 +1,18 @@
+MAIN_START 2026-11-20T12:02:49.509849+08:00 deadline 2026-11-20T19:02:49.509082+08:00
+ORACLE_DONE oracle_2 won=0 floor=17 nodes=23 sec=1101
+ORACLE_DONE oracle_0 won=0 floor=22 nodes=28 sec=1786
+ORACLE_DONE oracle_3 won=0 floor=28 nodes=42 sec=3346
+ORACLE_DONE oracle_1 won=0 floor=33 nodes=52 sec=3876
+ORACLE_DONE oracle_5 won=0 floor=48 nodes=69 sec=3869
+ORACLE_DONE oracle_4 won=1 floor=49 nodes=76 sec=5478
+ORACLE_DONE oracle_6 won=0 floor=49 nodes=69 sec=3867
+ORACLE_DONE oracle_9 won=0 floor=15 nodes=19 sec=1326
+ORACLE_DONE oracle_8 won=0 floor=21 nodes=29 sec=2427
+ORACLE_DONE oracle_10 won=0 floor=17 nodes=25 sec=1330
+ORACLE_DONE oracle_7 won=0 floor=48 nodes=70 sec=5121
+ORACLE_DONE oracle_14 won=0 floor=17 nodes=29 sec=1608
+ORACLE_DONE oracle_12 won=0 floor=25 nodes=34 sec=2795
+ORACLE_DONE oracle_13 won=0 floor=33 nodes=58 sec=3591
+ORACLE_DONE oracle_11 won=0 floor=49 nodes=70 sec=4463
+ORACLE_DONE oracle_15 won=0 floor=49 nodes=85 sec=3745
+FAILED FileNotFoundError(2, 'No such file or directory')

@@ -1,0 +1,321 @@
+{
+  "hkt": "2026-11-17T00:18:28.026359+08:00",
+  "status": "RESEARCH_SMALL_SAMPLE",
+  "independent_roots": 76,
+  "support": {
+    "train_roots": 56,
+    "train_positive": 10,
+    "train_negative": 46,
+    "val_roots": 20,
+    "val_positive": 5,
+    "val_negative": 15
+  },
+  "support_threshold_passed": true,
+  "model_count_trained": 1,
+  "supervised_parameters": 3,
+  "latent_dimension": 256,
+  "pca_rank": 2,
+  "metrics": {
+    "constant_train_Jeffreys": {
+      "validation": {
+        "logloss": 0.575618219098698,
+        "brier": 0.19182825484764537,
+        "mean_prediction": 0.18421052631578944,
+        "observed_win_fraction": 0.25,
+        "calibration_mean_gap": -0.06578947368421054,
+        "logloss_ci95": [
+          0.3524066607842228,
+          0.8732336301846644
+        ],
+        "brier_ci95": [
+          0.09709141274238227,
+          0.3181440443213296
+        ],
+        "calibration_bins": [
+          {
+            "bin": [
+              0,
+              0.1
+            ],
+            "n": 0,
+            "wins": 0,
+            "mean_prediction": null,
+            "observed_fraction": null,
+            "wilson95": null
+          },
+          {
+            "bin": [
+              0.1,
+              0.25
+            ],
+            "n": 20,
+            "wins": 5,
+            "mean_prediction": 0.18421052631578944,
+            "observed_fraction": 0.25,
+            "wilson95": [
+              0.11186170140766816,
+              0.4687008776187378
+            ]
+          },
+          {
+            "bin": [
+              0.25,
+              1.000001
+            ],
+            "n": 0,
+            "wins": 0,
+            "mean_prediction": null,
+            "observed_fraction": null,
+            "wilson95": null
+          }
+        ]
+      },
+      "train_DESCRIPTIVE_ONLY": {
+        "logloss": 0.4693270008537097,
+        "brier": 0.1467154728927582,
+        "mean_prediction": 0.18421052631578944,
+        "observed_win_fraction": 0.17857142857142858,
+        "calibration_mean_gap": 0.0056390977443609
+      }
+    },
+    "official_state_PWin_NOT_Q": {
+      "validation": {
+        "logloss": 0.5961442537172954,
+        "brier": 0.19896519015705263,
+        "mean_prediction": 0.11967113965000002,
+        "observed_win_fraction": 0.25,
+        "calibration_mean_gap": -0.13032886034999996,
+        "logloss_ci95": [
+          0.2726432802581649,
+          0.9780120465463927
+        ],
+        "brier_ci95": [
+          0.07854211700169782,
+          0.34655372711312404
+        ],
+        "calibration_bins": [
+          {
+            "bin": [
+              0,
+              0.1
+            ],
+            "n": 7,
+            "wins": 1,
+            "mean_prediction": 0.07980242714285714,
+            "observed_fraction": 0.14285714285714285,
+            "wilson95": [
+              0.025679624344744578,
+              0.5131278292743089
+            ]
+          },
+          {
+            "bin": [
+              0.1,
+              0.25
+            ],
+            "n": 12,
+            "wins": 4,
+            "mean_prediction": 0.12603124858333334,
+            "observed_fraction": 0.3333333333333333,
+            "wilson95": [
+              0.13812009109121645,
+              0.6093779111271937
+            ]
+          },
+          {
+            "bin": [
+              0.25,
+              1.000001
+            ],
+            "n": 1,
+            "wins": 0,
+            "mean_prediction": 0.32243082,
+            "observed_fraction": 0.0,
+            "wilson95": [
+              0,
+              0.7934506856227534
+            ]
+          }
+        ]
+      },
+      "train_DESCRIPTIVE_ONLY": {
+        "logloss": 0.4338964630559565,
+        "brier": 0.1374613848007028,
+        "mean_prediction": 0.1331671805,
+        "observed_win_fraction": 0.17857142857142858,
+        "calibration_mean_gap": -0.04540424807142857
+      }
+    },
+    "frozen_action_PCA2_Q_readout": {
+      "validation": {
+        "logloss": 0.5834354726867065,
+        "brier": 0.19546981339901098,
+        "mean_prediction": 0.15279147288862288,
+        "observed_win_fraction": 0.25,
+        "calibration_mean_gap": -0.09720852711137712,
+        "logloss_ci95": [
+          0.29084533917913125,
+          0.925406071448943
+        ],
+        "brier_ci95": [
+          0.07989600350011086,
+          0.3312931794783029
+        ],
+        "calibration_bins": [
+          {
+            "bin": [
+              0,
+              0.1
+            ],
+            "n": 4,
+            "wins": 1,
+            "mean_prediction": 0.093051970823484,
+            "observed_fraction": 0.25,
+            "wilson95": [
+              0.04558726080970238,
+              0.6993581574175893
+            ]
+          },
+          {
+            "bin": [
+              0.1,
+              0.25
+            ],
+            "n": 15,
+            "wins": 4,
+            "mean_prediction": 0.1514275898194011,
+            "observed_fraction": 0.26666666666666666,
+            "wilson95": [
+              0.10897453325692635,
+              0.5195043405597988
+            ]
+          },
+          {
+            "bin": [
+              0.25,
+              1.000001
+            ],
+            "n": 1,
+            "wins": 0,
+            "mean_prediction": 0.41220772718750515,
+            "observed_fraction": 0.0,
+            "wilson95": [
+              0,
+              0.7934506856227534
+            ]
+          }
+        ]
+      },
+      "train_DESCRIPTIVE_ONLY": {
+        "logloss": 0.4217989658259556,
+        "brier": 0.13270821989236542,
+        "mean_prediction": 0.15942514859157725,
+        "observed_win_fraction": 0.17857142857142858,
+        "calibration_mean_gap": -0.019146279979851293
+      }
+    }
+  },
+  "readout_minus_baselines": {
+    "constant_train_Jeffreys": {
+      "logloss": {
+        "point": 0.007817253588008444,
+        "paired_bootstrap95": [
+          -0.06470985701138643,
+          0.09885972194430445
+        ],
+        "interpretation": "negative favors readout; exploratory interval conditional on this training sample/projection; not online policy effect"
+      },
+      "brier": {
+        "point": 0.003641558551365609,
+        "paired_bootstrap95": [
+          -0.01743674774591156,
+          0.028822209331799967
+        ],
+        "interpretation": "negative favors readout; exploratory interval conditional on this training sample/projection; not online policy effect"
+      }
+    },
+    "official_state_PWin_NOT_Q": {
+      "logloss": {
+        "point": -0.012708781030588923,
+        "paired_bootstrap95": [
+          -0.07032792178898435,
+          0.03658550579138151
+        ],
+        "interpretation": "negative favors readout; exploratory interval conditional on this training sample/projection; not online policy effect"
+      },
+      "brier": {
+        "point": -0.0034953767580416517,
+        "paired_bootstrap95": [
+          -0.019892414406679007,
+          0.011082919584622245
+        ],
+        "interpretation": "negative favors readout; exploratory interval conditional on this training sample/projection; not online policy effect"
+      }
+    }
+  },
+  "validation_observed_win_fraction_wilson95": [
+    0.11186170140766816,
+    0.4687008776187378
+  ],
+  "bootstrap": {
+    "replicates": 5000,
+    "unit": "validation run",
+    "paired": true,
+    "limits": "Conditional on fitted training data/model; does not include training/PCA uncertainty. Small fixed validation set, no confirm used."
+  },
+  "public_only_inference_parity_checks": 76,
+  "checks_passed": 160,
+  "checks_total": 160,
+  "new_game_runs": 0,
+  "confirm_used": 0,
+  "deployed": false,
+  "data_audit": {
+    "hkt": "2026-11-17T00:18:22.197648+08:00",
+    "completed_runs": 76,
+    "valid_Q": 76,
+    "unintervened": [],
+    "censored_intervened": [],
+    "missing": [],
+    "splits": {
+      "train": {
+        "runs": 56,
+        "terminal_wins": 10,
+        "valid_Q": 56,
+        "positive_Q": 10,
+        "negative_Q": 46
+      },
+      "validation": {
+        "runs": 20,
+        "terminal_wins": 5,
+        "valid_Q": 20,
+        "positive_Q": 5,
+        "negative_Q": 15
+      }
+    },
+    "terminal_statuses": {
+      "terminal_win": 15,
+      "terminal_death": 61
+    },
+    "supported_option_slots": {
+      "card": 228,
+      "true_skip": 76
+    },
+    "chosen_options": {
+      "card": 55,
+      "true_skip": 21
+    },
+    "source_errors": 0,
+    "source_timeouts": 0,
+    "confirm_used": 0,
+    "checks_passed": 1077,
+    "checks_total": 1077,
+    "data_manifest_sha256": "a4cae8cc12818ecf4b31fc64cf9b88454efb534ecd369e43ee5286fd07121959",
+    "source_dll_sha256": "95853a55825c2ddae6232392faf73a767f16679de57c8fe28b31e89c23888e0b",
+    "model_sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17",
+    "scope": "first1-3 eligible public CardReward callbacks; not general deckbuilding Q; unseen/censored runs retained in audit, not silently labeled0"
+  },
+  "config_sha256": "7af36da0a93cd1127dc5a5c244ae767f7bb5c094e6fadb6abe634bf0f22e5e6a",
+  "data_manifest_sha256": "a4cae8cc12818ecf4b31fc64cf9b88454efb534ecd369e43ee5286fd07121959",
+  "frozen_features_sha256": "64198a329c42eb7712f3f32c6c920865659470c6598e3579af8bb787d31b4b55",
+  "note": "Only predictive Q_chosen_then_greedy validation on early CardReward roots. No accuracy-only claim, no policy win-rate experiment, no val tuning/model selection. Full raw public token/action inputs retained."
+}

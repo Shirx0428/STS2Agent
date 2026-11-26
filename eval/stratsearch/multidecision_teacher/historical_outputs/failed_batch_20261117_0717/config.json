@@ -1,0 +1,83 @@
+{
+  "version": "offline-two-cardreward-width4-dev4-v1",
+  "frozen_hkt": "2026-11-17T07:25:37.892380+08:00",
+  "budget_start_hkt": "2026-11-17T07:17:00+08:00",
+  "hard_game_deadline_hkt": "2026-11-17T08:01:55+08:00",
+  "hard_overall_deadline_hkt": "2026-11-17T08:02:00+08:00",
+  "main_worlds": [
+    {
+      "id": "world_0",
+      "seed": "8Y03TATG2C",
+      "numeric_seed": 733058074883216,
+      "k1": 1,
+      "k2": 7,
+      "role": "dev_label_only"
+    },
+    {
+      "id": "world_1",
+      "seed": "Q813ZJH15H",
+      "numeric_seed": 1041197493635668,
+      "k1": 1,
+      "k2": 7,
+      "role": "dev_label_only"
+    },
+    {
+      "id": "world_2",
+      "seed": "CCSRK1XFPZ",
+      "numeric_seed": 2045569832133860,
+      "k1": 2,
+      "k2": 8,
+      "role": "dev_label_only"
+    },
+    {
+      "id": "world_3",
+      "seed": "2E9UH70KBV",
+      "numeric_seed": 1781434808711122,
+      "k1": 3,
+      "k2": 9,
+      "role": "dev_label_only"
+    }
+  ],
+  "canaries": [
+    {
+      "id": "canary_0",
+      "seed": "NAG89EDU3A",
+      "numeric_seed": 614018694097018,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    },
+    {
+      "id": "canary_1",
+      "seed": "L8XKPMB1EH",
+      "numeric_seed": 1057260493559688,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    }
+  ],
+  "seed_exclusion_count": 121162,
+  "reserved_overlap": 0,
+  "all_prior_local_registered_training4096_including_unused_excluded": true,
+  "unknown_released_pretraining_seed_overlap": "not provable for unrecorded released training",
+  "target_nodes": "K1 in1..3, K2=K1+6; eligible public normal CardReward ordinals count rerendered legal callbacks; branch-dependent public history, no selection by future reward",
+  "width": 4,
+  "width_rule": "public signature representatives; always frozen-policy greedy and true Skip, then descending policy probability, stable index ties; full candidates when <=4",
+  "max_game_parents": 2,
+  "max_process_calls_per_world": 24,
+  "max_full_rollouts_per_world": 24,
+  "planned_full_rollouts_per_complete_width4_world": 16,
+  "per_process_timeout_seconds": 180,
+  "total_canary_game_calls_cap": 8,
+  "retries": 0,
+  "primary": "per world: legal greedy baseline; hindsight best first-node-only; hindsight best second-node-only on greedy first prefix; best at most one change; best within two-node bounded tree; extra wins that REQUIRE two changes",
+  "branch_semantics": "same actual canonical starting world and frozen combat/other decisions; path-dependent RNG consumption is real, not forcibly recoupled",
+  "selection": "ALL legal width-capped branches predetermined from public policy/Skip before reading outcomes. Hindsight winners selected OFFLINE only after labels. Never passed to play/worker.",
+  "label_isolation": "PUBLIC raw PublicCriticRecord arrays and public-derived candidates only; seed, assignment, outcomes, events, cost metadata in PRIVATE_LABELS; student whitelist excludes row_id/path/hash and any label metadata",
+  "interpretation": "bounded hindsight maximum is an upper envelope ONLY within the enumerated two-node width-capped tree, not a global upper bound and not fair policy performance. With clipping or incomplete branches it is only a best-found lower bound on a wider privileged oracle.",
+  "training": false,
+  "online_search": false,
+  "confirm8_used": false,
+  "distribution": false,
+  "push": false
+}

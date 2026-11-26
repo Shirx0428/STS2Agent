@@ -1,0 +1,13 @@
+SUMMARY 2026-11-17T07:30:02.666472+08:00 completed 0 of4 {'n': 0, 'greedy_wins': 0, 'best_at_most_one_wins': 0, 'best_two_node_wins': 0, 'wins_requiring_two_changes': 0, 'all_lose_worlds': 0}
+DONE 2026-11-17T07:30:02.691017+08:00
+Traceback (most recent call last):
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 137, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 131, in main
+    canary();print('MAIN_START',now(),flush=True)
+    ^^^^^^^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 74, in canary
+    standard=dict(won=m[1]=='True',floor=int(m[2]),act=int(m[3]),steps=int(m[4]),error=m[5]);assert standard==dict(won=t['won_fact'],floor=t['floor'],act=t['act'],steps=t['steps'],error='-'),(standard,t)
+                                                                                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'won': False, 'floor': 48, 'act': 3, 'steps': 587, 'error': '-'}, {'schema': 'privileged-two-card-node-LABEL-only-v1', 'seed': 'NAG89EDU3A', 'actual_canonical_seed': 'NAG89EDU3A', 'k1': 1, 'k2': 2, 'a1': -1, 'a2': -1, 'stop': 0, 'visited': 2, 'eligible': 21, 'changed': 0, 'status': 'terminal_death', 'valid_terminal': True, 'y_win': 0, 'won_fact': False, 'dead_fact': True, 'floor': 48, 'act': 2, 'steps': 587, 'error': None, 'capped': False, 'seconds': 58.2031855, 'policy': 'official frozen greedy except at up to two prespecified CardReward ordinals; offline forced actions only', 'no_online_teacher': True})

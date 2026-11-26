@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "finished_hkt": "2026-11-17T01:31:53.438822+08:00",
+  "attempts_finished": 256,
+  "planned256": 256,
+  "stop_reason": null,
+  "failures": 0,
+  "wall_seconds": 3423.9289809000006,
+  "hard_deadline_hkt": "2026-11-17T02:33:24.399231+08:00",
+  "unstarted_ids": [],
+  "training_started": false
+}

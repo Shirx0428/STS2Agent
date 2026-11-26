@@ -1,0 +1,149 @@
+{
+  "version": "twonode-exp12-diagnostic-v1",
+  "frozen_hkt": "2026-11-17T17:49:35.427354+08:00",
+  "budget_start_hkt": "2026-11-17T17:49:35.427354+08:00",
+  "hard_game_deadline_hkt": "2026-11-17T19:49:30.427354+08:00",
+  "hard_overall_deadline_hkt": "2026-11-17T19:49:35.427354+08:00",
+  "main_worlds": [
+    {
+      "id": "world_0",
+      "seed": "3UYDUPPEDY",
+      "numeric_seed": 1966931029675139,
+      "k1": 1,
+      "k2": 4,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_1",
+      "seed": "U9QNSRYCU3",
+      "numeric_seed": 232834093102622,
+      "k1": 2,
+      "k2": 6,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_2",
+      "seed": "JM8VR13THD",
+      "numeric_seed": 821102247208020,
+      "k1": 3,
+      "k2": 7,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_3",
+      "seed": "27N2VP7Q4T",
+      "numeric_seed": 1647774438221256,
+      "k1": 4,
+      "k2": 8,
+      "role": "dev_label_only",
+      "split": "confirm"
+    },
+    {
+      "id": "world_4",
+      "seed": "607KBMYYQA",
+      "numeric_seed": 651760131926538,
+      "k1": 5,
+      "k2": 8,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_5",
+      "seed": "B6W7QH2JT9",
+      "numeric_seed": 595618685026087,
+      "k1": 6,
+      "k2": 9,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_6",
+      "seed": "FDLG2G3SU3",
+      "numeric_seed": 233524179445369,
+      "k1": 7,
+      "k2": 11,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_7",
+      "seed": "AZR5LDW0L4",
+      "numeric_seed": 278630810910040,
+      "k1": 8,
+      "k2": 12,
+      "role": "dev_label_only",
+      "split": "confirm"
+    },
+    {
+      "id": "world_8",
+      "seed": "D6MJD2CG6D",
+      "numeric_seed": 800894689623885,
+      "k1": 9,
+      "k2": 11,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_9",
+      "seed": "BQJN23K5MX",
+      "numeric_seed": 1920020555663091,
+      "k1": 10,
+      "k2": 12,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_10",
+      "seed": "Z7KVNQRUEG",
+      "numeric_seed": 997983393858019,
+      "k1": 11,
+      "k2": 12,
+      "role": "dev_label_only",
+      "split": "describe"
+    },
+    {
+      "id": "world_11",
+      "seed": "M2WCV3TP6G",
+      "numeric_seed": 983436570031777,
+      "k1": 9,
+      "k2": 12,
+      "role": "dev_label_only",
+      "split": "confirm"
+    }
+  ],
+  "canaries": [
+    {
+      "id": "canary_0",
+      "seed": "YSFYTHCPCB",
+      "numeric_seed": 690543831755424,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    },
+    {
+      "id": "canary_1",
+      "seed": "K46N0MDEW4",
+      "numeric_seed": 297198152587843,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    }
+  ],
+  "max_game_parents": 2,
+  "max_process_calls_per_world": 24,
+  "max_full_rollouts_per_world": 24,
+  "planned_full_rollouts_per_complete_width4_world": 16,
+  "per_process_timeout_seconds": 180,
+  "total_canary_game_calls_cap": 8,
+  "width": 4,
+  "retries": 0,
+  "training": false,
+  "online_search": false,
+  "confirm8_used": false,
+  "distribution": false,
+  "push": false,
+  "merge_with_pilot4": false
+}

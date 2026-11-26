@@ -1,0 +1,27 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+/home/shi/project/sts2ai/sim/GodotShim/VirtualFs.cs(217,20): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/GodotShim/VirtualFs.cs(223,20): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/StratSearch.cs(211,19): warning CS0219: The variable 'pwin' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/StratSearch.cs(211,30): warning CS0219: The variable 'vret' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/FutureSampling.cs(139,45): warning CS8602: Dereference of a possibly null reference. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/PublicObservationLedger.cs(35,9): error CS0123: No overload for 'OnRoomEntered' matches delegate 'Action' [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/PublicObservationLedger.cs(115,9): error CS0123: No overload for 'OnRoomEntered' matches delegate 'Action' [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/PublicObservationLedger.cs(115,64): error CS1061: 'Harmony' does not contain a definition for 'UnpatchSelf' and no accessible extension method 'UnpatchSelf' accepting a first argument of type 'Harmony' could be found (are you missing a using directive or an assembly reference?) [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/RunDriver.cs(63,10): warning CS0414: The field 'RunDriver._pendingNextAct' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+
+Build FAILED.
+
+/home/shi/project/sts2ai/sim/GodotShim/VirtualFs.cs(217,20): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/GodotShim/VirtualFs.cs(223,20): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/StratSearch.cs(211,19): warning CS0219: The variable 'pwin' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/StratSearch.cs(211,30): warning CS0219: The variable 'vret' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/FutureSampling.cs(139,45): warning CS8602: Dereference of a possibly null reference. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/RunDriver.cs(63,10): warning CS0414: The field 'RunDriver._pendingNextAct' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/PublicObservationLedger.cs(35,9): error CS0123: No overload for 'OnRoomEntered' matches delegate 'Action' [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/PublicObservationLedger.cs(115,9): error CS0123: No overload for 'OnRoomEntered' matches delegate 'Action' [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/PublicObservationLedger.cs(115,64): error CS1061: 'Harmony' does not contain a definition for 'UnpatchSelf' and no accessible extension method 'UnpatchSelf' accepting a first argument of type 'Harmony' could be found (are you missing a using directive or an assembly reference?) [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+    6 Warning(s)
+    3 Error(s)
+
+Time Elapsed 00:00:03.06

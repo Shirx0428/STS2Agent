@@ -1,0 +1,5 @@
+SMOKE 2026-11-19T19:28:22.793234+08:00 diagnostic seed 5YWR1B6J6Y
+SMOKE_OK {"official_won": false, "mixed_won": false, "student_routed": 57}
+ARM official 2026-11-19T19:29:33.045907+08:00
+ARM mixed 2026-11-19T19:37:54.106380+08:00
+GATE_RESULT {"official": {"wins": 4, "errors": 0, "win_rate_excl_errors": 0.0625}, "mixed": {"wins": 13, "errors": 0, "win_rate_excl_errors": 0.203125}, "discordant": {"b_mixed_only_wins": 10, "c_official_only_wins": 1}, "mcnemar_exact_two_sided_p": 0.01171875, "signal": true}

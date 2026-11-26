@@ -1,0 +1,36 @@
+{
+  "hkt": "2026-11-17T22:52:19.644350+08:00",
+  "driver_pid": 122250,
+  "active": {},
+  "calls": {
+    "canary_ALL": 3,
+    "world_1": 57,
+    "world_0": 63
+  },
+  "worlds": {
+    "world_0": {
+      "status": "incomplete_or_error",
+      "complete": false,
+      "greedy_win": 1,
+      "sequential_win": null,
+      "nodes_changed_from_greedy": null,
+      "intervened_nodes": null,
+      "calls": 63,
+      "unreached_first_cardreward": false,
+      "recording_capped": false
+    },
+    "world_1": {
+      "status": "incomplete_or_error",
+      "complete": false,
+      "greedy_win": 0,
+      "sequential_win": null,
+      "nodes_changed_from_greedy": null,
+      "intervened_nodes": null,
+      "calls": 57,
+      "unreached_first_cardreward": false,
+      "recording_capped": false
+    }
+  },
+  "seconds_since_driver": 3595.0325496196747,
+  "hard_deadline": "2026-11-17T22:52:19.571020+08:00"
+}

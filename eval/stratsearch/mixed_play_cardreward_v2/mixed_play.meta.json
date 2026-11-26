@@ -1,0 +1,22 @@
+{
+  "mixed_play_dll": "/home/shi/project/sts2ai/eval/stratsearch/mixed_play_cardreward_v2/Sts2Sim.dll",
+  "mixed_play_dll_sha256": "34c08319ece7e5b56139eb8cb6cb353595d2d2169108be913906ebd8df7c91b3",
+  "simmain_sha256_original": "967d3f4bf413447fb6079dd884f03b4528ffb95d67f7feb27afd6f62f2dba409",
+  "isolated_output": "/home/shi/project/sts2ai/eval/stratsearch/mixed_play_cardreward_v2",
+  "official_play_dll_unchanged": true,
+  "historical_teacher_dll_unchanged": true,
+  "isolated_teacher_dll_unchanged": true,
+  "command": [
+    "/home/shi/.dotnet/dotnet",
+    "build",
+    "/home/shi/project/sts2ai/eval/stratsearch/mixed_play_cardreward_v2/Sts2Sim.csproj",
+    "-c",
+    "Release",
+    "-o",
+    "/home/shi/project/sts2ai/eval/stratsearch/mixed_play_cardreward_v2",
+    "-p:RepoRoot=/home/shi/project/sts2ai",
+    "-p:BaseIntermediateOutputPath=/home/shi/project/sts2ai/eval/stratsearch/mixed_play_cardreward_v2/obj/",
+    "-p:BaseOutputPath=/home/shi/project/sts2ai/eval/stratsearch/mixed_play_cardreward_v2/bin-build/",
+    "-p:CustomBeforeMicrosoftCommonTargets=/home/shi/project/sts2ai/eval/stratsearch/mixed_play_cardreward_v2/exclude-generated.compile.targets"
+  ]
+}

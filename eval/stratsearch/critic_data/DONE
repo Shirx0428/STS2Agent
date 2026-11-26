@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETE_AFTER_LABEL_CONTRACT_FIX",
+  "finalized_hkt": "2026-11-16T23:38:56.890837+08:00",
+  "label_schema": "terminal-label-v1.1",
+  "feature_rows": 315,
+  "independent_runs": 8,
+  "final_verification": true,
+  "no_active_research_processes": true
+}

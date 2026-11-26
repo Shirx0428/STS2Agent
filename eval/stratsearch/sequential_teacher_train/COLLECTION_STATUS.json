@@ -1,0 +1,56 @@
+{
+  "hkt": "2026-11-18T01:33:23.024545+08:00",
+  "worlds": {
+    "world_0": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 1,
+      "nodes_changed_from_greedy": 1,
+      "intervened_nodes": 17,
+      "calls": 52,
+      "unreached_first_cardreward": false,
+      "recording_capped": false
+    },
+    "world_1": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 1,
+      "sequential_win": 1,
+      "nodes_changed_from_greedy": 0,
+      "intervened_nodes": 23,
+      "calls": 70,
+      "unreached_first_cardreward": false,
+      "recording_capped": false
+    },
+    "world_2": {
+      "status": "complete",
+      "complete": true,
+      "greedy_win": 0,
+      "sequential_win": 1,
+      "nodes_changed_from_greedy": 1,
+      "intervened_nodes": 22,
+      "calls": 67,
+      "unreached_first_cardreward": false,
+      "recording_capped": false
+    },
+    "world_3": {
+      "status": "incomplete_or_error",
+      "complete": false,
+      "greedy_win": 0,
+      "sequential_win": null,
+      "nodes_changed_from_greedy": null,
+      "intervened_nodes": null,
+      "calls": 66,
+      "unreached_first_cardreward": false,
+      "recording_capped": false
+    }
+  },
+  "calls": {
+    "canary_ALL": 3,
+    "world_0": 52,
+    "world_1": 70,
+    "world_2": 67,
+    "world_3": 66
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "frozen_hkt": "2026-11-17T02:14:36.909886+08:00",
+  "absolute_deadline_hkt": "2026-11-17T02:42:00+08:00",
+  "model_count": 1,
+  "feature": "full256 policy_mlp p2(action,state) minus same-state mean all legal candidates",
+  "normalization": "train mean per coordinate; one scalar RMS over all centered train entries",
+  "formula": "logitQ = logit(clipped pretrained state PWin proxy) + bias + beta256 dot z",
+  "weight_ridge": 10.0,
+  "intercept_ridge": 0.1,
+  "loss": "unweighted mean Bernoulli BCE + .5*10*||beta||^2 + .5*.1*bias^2",
+  "supervised_parameters": 257,
+  "selection": "No CV or hyperparameter selection. Follow previously frozen FUTURE_READOUT_PREREG.json.",
+  "optimizer": "deterministic float64 Newton with Armijo backtracking",
+  "iterations": 100,
+  "tolerance": 1e-09,
+  "probability_clip": 1e-06,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 202611170212,
+  "bootstrap_unit": "independent validation run, paired indices across all fixed predictors",
+  "calibration_bins": [
+    0,
+    0.1,
+    0.25,
+    1.000001
+  ],
+  "minimum_support": {
+    "train_valid_roots": 100,
+    "train_wins": 15,
+    "validation_valid_roots": 30,
+    "validation_wins": 5
+  },
+  "training_source": "new stagecoverage valid Q train only",
+  "validation": "one fixed whole-seed validation evaluation; no tuning; no confirm",
+  "baselines": [
+    "exact unsmoothed train prevalence",
+    "official state PWin proxy NOT certified V_greedy or action Q",
+    "old PCA2 model transported without refit; changed distribution, descriptive only"
+  ],
+  "extra_train_pooling": false,
+  "deployment": false,
+  "new_game_runs": 0,
+  "new_data_collection": false
+}

@@ -1,0 +1,259 @@
+{
+  "character": "Ironclad",
+  "ascension": 10,
+  "n_seeds": 8,
+  "seeds": [
+    "V0476TK719",
+    "PKA8KT55XE",
+    "LXMDP7EQ72",
+    "Q722DRVTMU",
+    "TVX463JTFW",
+    "4JUKEHA843",
+    "12CRXHFMER",
+    "76Q5LZ3A25"
+  ],
+  "search": false,
+  "cli": "scripts/evaluate.py play flags plus --seed-protocol canonical",
+  "parser": "scripts/evaluate.py LINE and err=='-' success rule",
+  "mode": "official_play_greedy_zero_search_same_seed",
+  "not_a_privileged_eval": true,
+  "not_a_deployable_winrate": true,
+  "official": {
+    "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+    "n": 8,
+    "wins": 1,
+    "errors": 0,
+    "win_rate": 0.125,
+    "rows": [
+      {
+        "seed": "V0476TK719",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+        "floor": 48,
+        "act": 3,
+        "steps": 770
+      },
+      {
+        "seed": "PKA8KT55XE",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+        "floor": 14,
+        "act": 1,
+        "steps": 180
+      },
+      {
+        "seed": "LXMDP7EQ72",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+        "floor": 42,
+        "act": 3,
+        "steps": 495
+      },
+      {
+        "seed": "Q722DRVTMU",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+        "floor": 33,
+        "act": 2,
+        "steps": 352
+      },
+      {
+        "seed": "TVX463JTFW",
+        "won": true,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+        "floor": 49,
+        "act": 3,
+        "steps": 744
+      },
+      {
+        "seed": "4JUKEHA843",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+        "floor": 45,
+        "act": 3,
+        "steps": 513
+      },
+      {
+        "seed": "12CRXHFMER",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+        "floor": 30,
+        "act": 2,
+        "steps": 291
+      },
+      {
+        "seed": "76Q5LZ3A25",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/weights/ironclad.bin",
+        "floor": 49,
+        "act": 3,
+        "steps": 653
+      }
+    ]
+  },
+  "student": {
+    "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+    "n": 8,
+    "wins": 1,
+    "errors": 0,
+    "win_rate": 0.125,
+    "rows": [
+      {
+        "seed": "V0476TK719",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+        "floor": 17,
+        "act": 1,
+        "steps": 210
+      },
+      {
+        "seed": "PKA8KT55XE",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+        "floor": 48,
+        "act": 3,
+        "steps": 519
+      },
+      {
+        "seed": "LXMDP7EQ72",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+        "floor": 17,
+        "act": 1,
+        "steps": 148
+      },
+      {
+        "seed": "Q722DRVTMU",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+        "floor": 33,
+        "act": 2,
+        "steps": 337
+      },
+      {
+        "seed": "TVX463JTFW",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+        "floor": 48,
+        "act": 3,
+        "steps": 705
+      },
+      {
+        "seed": "4JUKEHA843",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+        "floor": 49,
+        "act": 3,
+        "steps": 597
+      },
+      {
+        "seed": "12CRXHFMER",
+        "won": false,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+        "floor": 30,
+        "act": 2,
+        "steps": 295
+      },
+      {
+        "seed": "76Q5LZ3A25",
+        "won": true,
+        "error": null,
+        "model": "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_train/student/student.bin",
+        "floor": 49,
+        "act": 3,
+        "steps": 692
+      }
+    ]
+  },
+  "paired": [
+    {
+      "seed": "V0476TK719",
+      "official_won": false,
+      "student_won": false,
+      "official_floor": 48,
+      "student_floor": 17,
+      "official_error": null,
+      "student_error": null
+    },
+    {
+      "seed": "PKA8KT55XE",
+      "official_won": false,
+      "student_won": false,
+      "official_floor": 14,
+      "student_floor": 48,
+      "official_error": null,
+      "student_error": null
+    },
+    {
+      "seed": "LXMDP7EQ72",
+      "official_won": false,
+      "student_won": false,
+      "official_floor": 42,
+      "student_floor": 17,
+      "official_error": null,
+      "student_error": null
+    },
+    {
+      "seed": "Q722DRVTMU",
+      "official_won": false,
+      "student_won": false,
+      "official_floor": 33,
+      "student_floor": 33,
+      "official_error": null,
+      "student_error": null
+    },
+    {
+      "seed": "TVX463JTFW",
+      "official_won": true,
+      "student_won": false,
+      "official_floor": 49,
+      "student_floor": 48,
+      "official_error": null,
+      "student_error": null
+    },
+    {
+      "seed": "4JUKEHA843",
+      "official_won": false,
+      "student_won": false,
+      "official_floor": 45,
+      "student_floor": 49,
+      "official_error": null,
+      "student_error": null
+    },
+    {
+      "seed": "12CRXHFMER",
+      "official_won": false,
+      "student_won": false,
+      "official_floor": 30,
+      "student_floor": 30,
+      "official_error": null,
+      "student_error": null
+    },
+    {
+      "seed": "76Q5LZ3A25",
+      "official_won": false,
+      "student_won": true,
+      "official_floor": 49,
+      "student_floor": 49,
+      "official_error": null,
+      "student_error": null
+    }
+  ],
+  "paired_student_minus_official_wins": 0,
+  "note": "First-round same-seed paired play only. n=8 is independent of train worlds and is not a published win rate; do not merge with confirm8 or old evals."
+}

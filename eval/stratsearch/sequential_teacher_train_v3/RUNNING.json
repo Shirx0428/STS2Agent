@@ -1,0 +1,11 @@
+{
+  "driver_pid": 351343,
+  "started_hkt": "2026-11-19T14:35:31.667270+08:00",
+  "absolute_deadline": "2026-11-19T20:45:31.649053+08:00",
+  "collection_deadline": "2026-11-19T20:05:31.649053+08:00",
+  "train_deadline": "2026-11-19T20:25:31.649053+08:00",
+  "mode": "wide_decision_collection_v3",
+  "teacher_dll": "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/binary_teacher_wide_20261119/Sts2Sim.dll",
+  "teacher_dll_sha256": "364bc22c9a42eb7a2b49d2bde87e029bc43cc0b502c5e450d3dd5773499b1bd4",
+  "online_eval": "deferred_to_preregistered_gate"
+}

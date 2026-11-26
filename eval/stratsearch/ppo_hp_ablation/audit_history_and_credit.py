@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,datetime,hashlib,sys
+import numpy as np
+import torch
+D=Path(__file__).resolve().parent;R=D.parents[2];torch.set_num_threads(1)
+ck=torch.load(R/'runs/ironclad_hi/latest.pt',map_location='cpu',weights_only=False);H={k:ck.get(k) for k in ['iter','total_steps','trained_steps','initial_model_sha256','cfg','asc_level','restart_requested_episodes','restart_actual_episodes','completed_episodes','engine_errors_total']};H.update(read_hkt=datetime.datetime.now().astimezone().isoformat(),external1280={k:v for k,v in json.loads((R/'eval/ironclad-hi-ext512/summary.json').read_text()).items() if k!='rows'},baseline_external512=dict(wins=75,n=512,source='explicit user-provided historical result, not re-read from protected eval/ironclad-table1'),train_log_tail=(R/'runs/ironclad_hi/train.log').read_text()[-5000:]);(D/'historical_audit.json').write_text(json.dumps(H,indent=2))
+P=R/'eval/stratsearch/critic_intervention/expansion_stagecoverage';rows=[]
+for rd in sorted((P/'runs').iterdir()):
+ t=json.loads((rd/'terminal.label.json').read_text())
+ if t['split']!='train' or not t['q_label_mask'] or t['q_y_win']!=1:continue
+ ev=[json.loads(l) for l in (rd/'events.jsonl').read_text().splitlines()];ints=[(j,e) for j,e in enumerate(ev) if e.get('phase')=='intervention'];assert len(ints)==1,rd
+ j,e=ints[0];delay=len(ev)-1-j;assert delay==t['post_intervention_policy_callbacks']
+ rows.append(dict(run_id=rd.name,eligible_ordinal=t['k'],remaining_policy_callbacks=delay,recorded_post_intervention_callbacks=t['post_intervention_policy_callbacks'],delay_matches=True,trace_weight_current=(.9998*.99)**delay,trace_weight_hypothetical_longer=(.9998*.999)**delay))
+def stats(v):return dict(n=len(v),min=float(np.min(v)),median=float(np.median(v)),max=float(np.max(v))) if len(v) else None
+out=dict(hkt=datetime.datetime.now().astimezone().isoformat(),purpose='bounded post-hoc TRAIN-only delayed-credit diagnostic, not policy performance or proof of cause',source=str(P.relative_to(R)),source_manifest_sha256=hashlib.sha256((P/'manifest.json').read_bytes()).hexdigest(),rows=rows,winning_intervention_training_roots=len(rows),remaining_policy_callbacks=stats([r['remaining_policy_callbacks'] for r in rows]),direct_terminal_reward_trace_weight_current=stats([r['trace_weight_current'] for r in rows]),hypothetical_longer_trace=stats([r['trace_weight_hypothetical_longer'] for r in rows]),caveats=['weights are linear terminal-delta coefficients in unnormalized GAE before bootstrapping/normalization, not total credit or proof of training cause','C# public-policy callback counts on these greedy trajectories are not identical to stochastic-PPO transitions; scale evidence only','uniform-K1to12 intervention then greedy trajectories, not fresh stochastic-PPO episodes','only existing TRAIN outcomes inspected; no extra game collection, fitting, validation or confirm access']);(D/'strategic_credit_scale.json').write_text(json.dumps(out,indent=2));print('historical+credit reproducibility PASS; training-win roots',len(rows))

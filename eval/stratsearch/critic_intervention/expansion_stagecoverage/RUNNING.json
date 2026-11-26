@@ -1,0 +1,22 @@
+{
+  "pid": 4034,
+  "started_hkt": "2026-11-17T00:33:24.399242+08:00",
+  "started_unix": 1794846804.3992312,
+  "hard_deadline_hkt": "2026-11-17T02:33:24.399231+08:00",
+  "hard_deadline_unix": 1794854004.3992312,
+  "stop_new_deadline_hkt": "2026-11-17T02:30:24.399231+08:00",
+  "planned_runs": 256,
+  "planned_train": 192,
+  "planned_validation": 64,
+  "max_workers": 2,
+  "per_run_timeout_seconds": 120,
+  "hard_seconds": 7200,
+  "model_sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17",
+  "dll_sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63",
+  "source_manifest_sha256": "5508a0d1054454eb9d1ef439ba118594820cb682b8aa73730df34a86c5a9d02b",
+  "manifest_sha256": "4ba1feb21fcef353f0bfd41d82da86687477c3791261925774cedf6e442561b3",
+  "driver_sha256": "98c496551a370d6ea29603bea4b6b764b32ecff6a022002fba171f1fab2dadc1",
+  "validator_sha256": "7116936925fa3f3306dad34ba56a4bb2bac24be75a6e8440da1aa00e042aed1c",
+  "summary_sha256": "8ecc82a55c9c2b8f306a642daea4cfb582f94be40243f779eb0f16d1c0f0abb6",
+  "automatic_training": false
+}

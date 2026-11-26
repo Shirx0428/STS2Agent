@@ -1,0 +1,1298 @@
+{
+  "status": "RUNNING",
+  "hkt": "2026-11-23T20:43:10.218743+08:00",
+  "n_seeds": 256,
+  "exclusion_union_count": 122408,
+  "output_dir": "/home/shi/project/sts2ai/eval/stratsearch/combat_gate_value_confirm_20261123",
+  "output_exists": false,
+  "decision_rule": "pilot n=32: b>c and McNemar exact two-sided p<0.05 -> confirmatory fresh n=128; otherwise result stands as recorded; panels never re-rolled or merged",
+  "arms": {
+    "official": "official DLL greedy",
+    "combat": "combat fork search k=3 n=2, out-of-combat greedy"
+  },
+  "seeds": [
+    {
+      "id": "cg_0",
+      "seed": "VQ7H4K3BFR",
+      "numeric_seed": 1545294988295377
+    },
+    {
+      "id": "cg_1",
+      "seed": "72PVJHPC6P",
+      "numeric_seed": 1407872205384079
+    },
+    {
+      "id": "cg_2",
+      "seed": "QSBEZWADY6",
+      "numeric_seed": 422147020877176
+    },
+    {
+      "id": "cg_3",
+      "seed": "5JWW1Y01M8",
+      "numeric_seed": 523291593968993
+    },
+    {
+      "id": "cg_4",
+      "seed": "3TQUS24U1N",
+      "numeric_seed": 1339036594533561
+    },
+    {
+      "id": "cg_5",
+      "seed": "N0VGRK1GMR",
+      "numeric_seed": 1556269306915002
+    },
+    {
+      "id": "cg_6",
+      "seed": "NMDSW0C1ZL",
+      "numeric_seed": 1273342156321732
+    },
+    {
+      "id": "cg_7",
+      "seed": "YE0YNAU88K",
+      "numeric_seed": 1168373140138652
+    },
+    {
+      "id": "cg_8",
+      "seed": "0UEYB9KJSN",
+      "numeric_seed": 1383179678869376
+    },
+    {
+      "id": "cg_9",
+      "seed": "SPQRHC3UYZ",
+      "numeric_seed": 2062282023421216
+    },
+    {
+      "id": "cg_10",
+      "seed": "F7W6JD7BMZ",
+      "numeric_seed": 2041751618763941
+    },
+    {
+      "id": "cg_11",
+      "seed": "RLRQMYHCQD",
+      "numeric_seed": 832837984527861
+    },
+    {
+      "id": "cg_12",
+      "seed": "S2AFVF0FSJ",
+      "numeric_seed": 1140125082462126
+    },
+    {
+      "id": "cg_13",
+      "seed": "866RA1FXXH",
+      "numeric_seed": 1089199943790900
+    },
+    {
+      "id": "cg_14",
+      "seed": "6D330ZLUEZ",
+      "numeric_seed": 2030164925345028
+    },
+    {
+      "id": "cg_15",
+      "seed": "JEDG8EY97K",
+      "numeric_seed": 1166646211220706
+    },
+    {
+      "id": "cg_16",
+      "seed": "DN89M7FGW8",
+      "numeric_seed": 540173651421905
+    },
+    {
+      "id": "cg_17",
+      "seed": "7ST8LTAB6H",
+      "numeric_seed": 1043498099184711
+    },
+    {
+      "id": "cg_18",
+      "seed": "WNXSBPEAZ9",
+      "numeric_seed": 605932055295974
+    },
+    {
+      "id": "cg_19",
+      "seed": "JQZYWG3G2L",
+      "numeric_seed": 1218757219508198
+    },
+    {
+      "id": "cg_20",
+      "seed": "54Z0ED7NUA",
+      "numeric_seed": 658339093743313
+    },
+    {
+      "id": "cg_21",
+      "seed": "NR23KV87GK",
+      "numeric_seed": 1182576930066264
+    },
+    {
+      "id": "cg_22",
+      "seed": "4UDN6Z5BVL",
+      "numeric_seed": 1266714867712608
+    },
+    {
+      "id": "cg_23",
+      "seed": "MUU7RR09X0",
+      "numeric_seed": 55833490805541
+    },
+    {
+      "id": "cg_24",
+      "seed": "81AGPCURTZ",
+      "numeric_seed": 2053234111604034
+    },
+    {
+      "id": "cg_25",
+      "seed": "KQ1KJZYWQ0",
+      "numeric_seed": 44485712134943
+    },
+    {
+      "id": "cg_26",
+      "seed": "7ZABD01ZHV",
+      "numeric_seed": 1792886119787257
+    },
+    {
+      "id": "cg_27",
+      "seed": "S8D7HCK55Z",
+      "numeric_seed": 2012882267085670
+    },
+    {
+      "id": "cg_28",
+      "seed": "0Y9BZRFK4X",
+      "numeric_seed": 1890392247527468
+    },
+    {
+      "id": "cg_29",
+      "seed": "KZTCAH6RLK",
+      "numeric_seed": 1190661879510401
+    },
+    {
+      "id": "cg_30",
+      "seed": "A0JA0RTHDS",
+      "numeric_seed": 1602792875662850
+    },
+    {
+      "id": "cg_31",
+      "seed": "KEXYKM2PA5",
+      "numeric_seed": 322655010371771
+    },
+    {
+      "id": "cg_32",
+      "seed": "39RR38KXFR",
+      "numeric_seed": 1546369671377617
+    },
+    {
+      "id": "cg_33",
+      "seed": "VHG7N1MU9X",
+      "numeric_seed": 1899802090730263
+    },
+    {
+      "id": "cg_34",
+      "seed": "KQHNZPSE3L",
+      "numeric_seed": 1220473818859815
+    },
+    {
+      "id": "cg_35",
+      "seed": "BRD0B2GBZH",
+      "numeric_seed": 1091722655200129
+    },
+    {
+      "id": "cg_36",
+      "seed": "H8GDTQJFFJ",
+      "numeric_seed": 1120509562162425
+    },
+    {
+      "id": "cg_37",
+      "seed": "0PFMXLQT9M",
+      "numeric_seed": 1292585149978082
+    },
+    {
+      "id": "cg_38",
+      "seed": "CBB80MTPC0",
+      "numeric_seed": 22680228102734
+    },
+    {
+      "id": "cg_39",
+      "seed": "DRUSH8U53Y",
+      "numeric_seed": 1948607408772143
+    },
+    {
+      "id": "cg_40",
+      "seed": "3RZ222192X",
+      "numeric_seed": 1886272712187017
+    },
+    {
+      "id": "cg_41",
+      "seed": "53N99M8YRX",
+      "numeric_seed": 1928565695572923
+    },
+    {
+      "id": "cg_42",
+      "seed": "838UJFYWC3",
+      "numeric_seed": 205206346099054
+    },
+    {
+      "id": "cg_43",
+      "seed": "QF1P1W9CGK",
+      "numeric_seed": 1182841113787362
+    },
+    {
+      "id": "cg_44",
+      "seed": "LWG5K6VCUJ",
+      "numeric_seed": 1143583476882216
+    },
+    {
+      "id": "cg_45",
+      "seed": "W6L0SHM2SD",
+      "numeric_seed": 835889842254650
+    },
+    {
+      "id": "cg_46",
+      "seed": "ZXB4ASA9L1",
+      "numeric_seed": 96922223915243
+    },
+    {
+      "id": "cg_47",
+      "seed": "E015ADZKHQ",
+      "numeric_seed": 1488615849198394
+    },
+    {
+      "id": "cg_48",
+      "seed": "P60KFCEC88",
+      "numeric_seed": 500674766851563
+    },
+    {
+      "id": "cg_49",
+      "seed": "9VL324NPSP",
+      "numeric_seed": 1444163682462827
+    },
+    {
+      "id": "cg_50",
+      "seed": "Z58625UMB5",
+      "numeric_seed": 324375171757915
+    },
+    {
+      "id": "cg_51",
+      "seed": "S2D11CEPEG",
+      "numeric_seed": 997703209862954
+    },
+    {
+      "id": "cg_52",
+      "seed": "MH24BBZ5W2",
+      "numeric_seed": 175321912625743
+    },
+    {
+      "id": "cg_53",
+      "seed": "R9KD1X6WWJ",
+      "numeric_seed": 1148066066641775
+    },
+    {
+      "id": "cg_54",
+      "seed": "0JWQR1YTGS",
+      "numeric_seed": 1608682158424012
+    },
+    {
+      "id": "cg_55",
+      "seed": "BFPFCVPN87",
+      "numeric_seed": 440497679089149
+    },
+    {
+      "id": "cg_56",
+      "seed": "3H99VKK92B",
+      "numeric_seed": 671961472067617
+    },
+    {
+      "id": "cg_57",
+      "seed": "B9KDWZJ4PP",
+      "numeric_seed": 1437803533313649
+    },
+    {
+      "id": "cg_58",
+      "seed": "14SPEC809E",
+      "numeric_seed": 866122967177865
+    },
+    {
+      "id": "cg_59",
+      "seed": "JNBXQS2M8E",
+      "numeric_seed": 865431544556514
+    },
+    {
+      "id": "cg_60",
+      "seed": "HDT5M3VYCX",
+      "numeric_seed": 1905382013749327
+    },
+    {
+      "id": "cg_61",
+      "seed": "Q5MTLNUMN5",
+      "numeric_seed": 344019702008430
+    },
+    {
+      "id": "cg_62",
+      "seed": "CG0ME474VT",
+      "numeric_seed": 1691367936244340
+    },
+    {
+      "id": "cg_63",
+      "seed": "JYJWT6A10J",
+      "numeric_seed": 1092974151085306
+    },
+    {
+      "id": "cg_64",
+      "seed": "DYDXQRLKTG",
+      "numeric_seed": 1020718328628889
+    },
+    {
+      "id": "cg_65",
+      "seed": "HNB2E962FK",
+      "numeric_seed": 1180524514382649
+    },
+    {
+      "id": "cg_66",
+      "seed": "KLT4C0V8KB",
+      "numeric_seed": 702282006978503
+    },
+    {
+      "id": "cg_67",
+      "seed": "SDH6N83JMV",
+      "numeric_seed": 1799244910084840
+    },
+    {
+      "id": "cg_68",
+      "seed": "2SKUKP7SB9",
+      "numeric_seed": 567474160115186
+    },
+    {
+      "id": "cg_69",
+      "seed": "7N3CGLWB1Y",
+      "numeric_seed": 1945354593981535
+    },
+    {
+      "id": "cg_70",
+      "seed": "QFFBCNL7EU",
+      "numeric_seed": 1725476487734442
+    },
+    {
+      "id": "cg_71",
+      "seed": "VV37E3FAUR",
+      "numeric_seed": 1568475609360955
+    },
+    {
+      "id": "cg_72",
+      "seed": "GMWCNZYE3W",
+      "numeric_seed": 1827653454627378
+    },
+    {
+      "id": "cg_73",
+      "seed": "JY71UR3BM0",
+      "numeric_seed": 38085236619158
+    },
+    {
+      "id": "cg_74",
+      "seed": "QGMS5RKX71",
+      "numeric_seed": 74876268853132
+    },
+    {
+      "id": "cg_75",
+      "seed": "URTUBG47MS",
+      "numeric_seed": 1616518069398634
+    },
+    {
+      "id": "cg_76",
+      "seed": "E1Q1EGD7J6",
+      "numeric_seed": 396834738537912
+    },
+    {
+      "id": "cg_77",
+      "seed": "FV6QT0NM2V",
+      "numeric_seed": 1765501391119729
+    },
+    {
+      "id": "cg_78",
+      "seed": "A2LBWZSYMA",
+      "numeric_seed": 646394051701494
+    },
+    {
+      "id": "cg_79",
+      "seed": "3QK6S4VZ6R",
+      "numeric_seed": 1530417869218831
+    },
+    {
+      "id": "cg_80",
+      "seed": "VMX90HVZDB",
+      "numeric_seed": 692881083870091
+    },
+    {
+      "id": "cg_81",
+      "seed": "Q3C9Z7EMR1",
+      "numeric_seed": 106486820518502
+    },
+    {
+      "id": "cg_82",
+      "seed": "99RVPKRKBR",
+      "numeric_seed": 1538606011056407
+    },
+    {
+      "id": "cg_83",
+      "seed": "BQ3L1JBXQE",
+      "numeric_seed": 894542989115383
+    },
+    {
+      "id": "cg_84",
+      "seed": "CHEHG1S6HP",
+      "numeric_seed": 1427204702529326
+    },
+    {
+      "id": "cg_85",
+      "seed": "42ELD0XA0Q",
+      "numeric_seed": 1457780967008176
+    },
+    {
+      "id": "cg_86",
+      "seed": "1YSBPEM41T",
+      "numeric_seed": 1641387800187889
+    },
+    {
+      "id": "cg_87",
+      "seed": "C2HRBLQVNK",
+      "numeric_seed": 1194471505341196
+    },
+    {
+      "id": "cg_88",
+      "seed": "8LQ1QPVQ95",
+      "numeric_seed": 320963545862456
+    },
+    {
+      "id": "cg_89",
+      "seed": "ZDLTG6N1XH",
+      "numeric_seed": 1087635292207683
+    },
+    {
+      "id": "cg_90",
+      "seed": "ET1H63MD30",
+      "numeric_seed": 6072771153840
+    },
+    {
+      "id": "cg_91",
+      "seed": "CJHQZVC92F",
+      "numeric_seed": 914819089800996
+    },
+    {
+      "id": "cg_92",
+      "seed": "BW0R5JSCP9",
+      "numeric_seed": 588197465330271
+    },
+    {
+      "id": "cg_93",
+      "seed": "JMK2SNJ2LN",
+      "numeric_seed": 1371623606565272
+    },
+    {
+      "id": "cg_94",
+      "seed": "FKS33B0TP8",
+      "numeric_seed": 528227836345509
+    },
+    {
+      "id": "cg_95",
+      "seed": "G78E6UJQJD",
+      "numeric_seed": 822754843904750
+    },
+    {
+      "id": "cg_96",
+      "seed": "0PBGBQ2B53",
+      "numeric_seed": 191661900076522
+    },
+    {
+      "id": "cg_97",
+      "seed": "YHBJWFFQHG",
+      "numeric_seed": 1003114835458590
+    },
+    {
+      "id": "cg_98",
+      "seed": "1E8BX7UDTN",
+      "numeric_seed": 1384716694286373
+    },
+    {
+      "id": "cg_99",
+      "seed": "QY1D34303L",
+      "numeric_seed": 1219702057721140
+    },
+    {
+      "id": "cg_100",
+      "seed": "P76EGPM0MK",
+      "numeric_seed": 1191158042411949
+    },
+    {
+      "id": "cg_101",
+      "seed": "K7PUASDTXD",
+      "numeric_seed": 846119925738845
+    },
+    {
+      "id": "cg_102",
+      "seed": "S9PEA1C7R8",
+      "numeric_seed": 530767050234072
+    },
+    {
+      "id": "cg_103",
+      "seed": "1Z9BPJZ135",
+      "numeric_seed": 309046696460111
+    },
+    {
+      "id": "cg_104",
+      "seed": "RQF4G5MJEX",
+      "numeric_seed": 1908206000358149
+    },
+    {
+      "id": "cg_105",
+      "seed": "2VZTH45JZJ",
+      "numeric_seed": 1152790418542344
+    },
+    {
+      "id": "cg_106",
+      "seed": "YDXC9603L8",
+      "numeric_seed": 521609675427590
+    },
+    {
+      "id": "cg_107",
+      "seed": "V4A3NCWLM8",
+      "numeric_seed": 524335000024005
+    },
+    {
+      "id": "cg_108",
+      "seed": "0W17CMUCE7",
+      "numeric_seed": 450694569216408
+    },
+    {
+      "id": "cg_109",
+      "seed": "GWUN7HXZAK",
+      "numeric_seed": 1173262743758076
+    },
+    {
+      "id": "cg_110",
+      "seed": "Y1PGG7AKNE",
+      "numeric_seed": 890339096419966
+    },
+    {
+      "id": "cg_111",
+      "seed": "TC02ZAT02U",
+      "numeric_seed": 1703689593522387
+    },
+    {
+      "id": "cg_112",
+      "seed": "Q6PG2WHGAA",
+      "numeric_seed": 625895868382048
+    },
+    {
+      "id": "cg_113",
+      "seed": "0G1W21CZYY",
+      "numeric_seed": 2001841030980180
+    },
+    {
+      "id": "cg_114",
+      "seed": "EPB75QAJL2",
+      "numeric_seed": 158111829398096
+    },
+    {
+      "id": "cg_115",
+      "seed": "1EDVK8HM47",
+      "numeric_seed": 433291767042025
+    },
+    {
+      "id": "cg_116",
+      "seed": "7KZG7JHT6K",
+      "numeric_seed": 1165782845980801
+    },
+    {
+      "id": "cg_117",
+      "seed": "RA2C541VXK",
+      "numeric_seed": 1210507384470885
+    },
+    {
+      "id": "cg_118",
+      "seed": "75MRV64786",
+      "numeric_seed": 378962462879965
+    },
+    {
+      "id": "cg_119",
+      "seed": "HEECQ2XYPC",
+      "numeric_seed": 771405932582917
+    },
+    {
+      "id": "cg_120",
+      "seed": "WXMFZ2ATGD",
+      "numeric_seed": 819327322525272
+    },
+    {
+      "id": "cg_121",
+      "seed": "L5ARNZS4UD",
+      "numeric_seed": 839574923379246
+    },
+    {
+      "id": "cg_122",
+      "seed": "ZLXESK3EH6",
+      "numeric_seed": 395401312901877
+    },
+    {
+      "id": "cg_123",
+      "seed": "B1GP0EZM1D",
+      "numeric_seed": 792261305786149
+    },
+    {
+      "id": "cg_124",
+      "seed": "DX5SWKL2HY",
+      "numeric_seed": 1973439112090575
+    },
+    {
+      "id": "cg_125",
+      "seed": "WZABLSHTWC",
+      "numeric_seed": 783623330966208
+    },
+    {
+      "id": "cg_126",
+      "seed": "6HVJG1Q81C",
+      "numeric_seed": 730847036767980
+    },
+    {
+      "id": "cg_127",
+      "seed": "4TF6MW0UXJ",
+      "numeric_seed": 1149737526032022
+    },
+    {
+      "id": "cg_128",
+      "seed": "YAXCTYXB2R",
+      "numeric_seed": 1522123543282368
+    },
+    {
+      "id": "cg_129",
+      "seed": "4BG473ZJEH",
+      "numeric_seed": 1058186536383466
+    },
+    {
+      "id": "cg_130",
+      "seed": "BWA20UNW7N",
+      "numeric_seed": 1349885356681023
+    },
+    {
+      "id": "cg_131",
+      "seed": "SCR9GK62A1",
+      "numeric_seed": 78690132379710
+    },
+    {
+      "id": "cg_132",
+      "seed": "X8Y6LQ85ZM",
+      "numeric_seed": 1334264139593375
+    },
+    {
+      "id": "cg_133",
+      "seed": "ZNHRXMA3E8",
+      "numeric_seed": 510911071468201
+    },
+    {
+      "id": "cg_134",
+      "seed": "YY4VYLDGYL",
+      "numeric_seed": 1272346668962456
+    },
+    {
+      "id": "cg_135",
+      "seed": "ZDYS83H4GX",
+      "numeric_seed": 1911035981370699
+    },
+    {
+      "id": "cg_136",
+      "seed": "JPQUDVHZHD",
+      "numeric_seed": 821440270705808
+    },
+    {
+      "id": "cg_137",
+      "seed": "3R3MUYJ8Q5",
+      "numeric_seed": 346893503011145
+    },
+    {
+      "id": "cg_138",
+      "seed": "E6T1EPY1W0",
+      "numeric_seed": 53676838032526
+    },
+    {
+      "id": "cg_139",
+      "seed": "ZXQRWJ88Z4",
+      "numeric_seed": 302232574103047
+    },
+    {
+      "id": "cg_140",
+      "seed": "QVHYMS4E3C",
+      "numeric_seed": 734704011694406
+    },
+    {
+      "id": "cg_141",
+      "seed": "9CQ89LSMSK",
+      "numeric_seed": 1201197580436049
+    },
+    {
+      "id": "cg_142",
+      "seed": "642LLT354M",
+      "numeric_seed": 1282468529150998
+    },
+    {
+      "id": "cg_143",
+      "seed": "FENLJCBJMH",
+      "numeric_seed": 1070653532275011
+    },
+    {
+      "id": "cg_144",
+      "seed": "LC0CL1S6LJ",
+      "numeric_seed": 1128977125544172
+    },
+    {
+      "id": "cg_145",
+      "seed": "DD527MPNC3",
+      "numeric_seed": 204772512945979
+    },
+    {
+      "id": "cg_146",
+      "seed": "H695WCV83M",
+      "numeric_seed": 1280879801461961
+    },
+    {
+      "id": "cg_147",
+      "seed": "8L550J5798",
+      "numeric_seed": 502184292789484
+    },
+    {
+      "id": "cg_148",
+      "seed": "2SZBSM1PUF",
+      "numeric_seed": 961967692051794
+    },
+    {
+      "id": "cg_149",
+      "seed": "0DVMX19GT3",
+      "numeric_seed": 231221778294822
+    },
+    {
+      "id": "cg_150",
+      "seed": "ZA49RLWB63",
+      "numeric_seed": 193490785188445
+    },
+    {
+      "id": "cg_151",
+      "seed": "P58QZ6390H",
+      "numeric_seed": 1032666539258801
+    },
+    {
+      "id": "cg_152",
+      "seed": "LL332MTCPZ",
+      "numeric_seed": 2045406967965536
+    },
+    {
+      "id": "cg_153",
+      "seed": "RDYW97GF5A",
+      "numeric_seed": 616911795603507
+    },
+    {
+      "id": "cg_154",
+      "seed": "K6ZK8E6GTP",
+      "numeric_seed": 1445557559061435
+    },
+    {
+      "id": "cg_155",
+      "seed": "YRD9DG7TQZ",
+      "numeric_seed": 2047949503804414
+    },
+    {
+      "id": "cg_156",
+      "seed": "P9UE0MBQ9M",
+      "numeric_seed": 1292407501218697
+    },
+    {
+      "id": "cg_157",
+      "seed": "E80KDZ7CUP",
+      "numeric_seed": 1447135674286822
+    },
+    {
+      "id": "cg_158",
+      "seed": "KNE8P509W2",
+      "numeric_seed": 175480771075335
+    },
+    {
+      "id": "cg_159",
+      "seed": "UDWERFCUPH",
+      "numeric_seed": 1074752043824686
+    },
+    {
+      "id": "cg_160",
+      "seed": "3WNVW2EDA3",
+      "numeric_seed": 200713480289247
+    },
+    {
+      "id": "cg_161",
+      "seed": "R6SJVSKGTM",
+      "numeric_seed": 1324144229226669
+    },
+    {
+      "id": "cg_162",
+      "seed": "MAPLBZ7WT9",
+      "numeric_seed": 596257399347317
+    },
+    {
+      "id": "cg_163",
+      "seed": "7RS403VSAK",
+      "numeric_seed": 1172891344537985
+    },
+    {
+      "id": "cg_164",
+      "seed": "37GBV2GURU",
+      "numeric_seed": 1746216145833753
+    },
+    {
+      "id": "cg_165",
+      "seed": "CZNV2XTVX6",
+      "numeric_seed": 421227866861166
+    },
+    {
+      "id": "cg_166",
+      "seed": "VTKJG8W6QT",
+      "numeric_seed": 1682579728240527
+    },
+    {
+      "id": "cg_167",
+      "seed": "M5UDWCZPVN",
+      "numeric_seed": 1388821465561911
+    },
+    {
+      "id": "cg_168",
+      "seed": "GQF6A2GT4R",
+      "numeric_seed": 1526510946593932
+    },
+    {
+      "id": "cg_169",
+      "seed": "59X04CK83G",
+      "numeric_seed": 977279354669747
+    },
+    {
+      "id": "cg_170",
+      "seed": "0JYHBQ0N9C",
+      "numeric_seed": 745832677900444
+    },
+    {
+      "id": "cg_171",
+      "seed": "XY6KGBABLR",
+      "numeric_seed": 1554234424081135
+    },
+    {
+      "id": "cg_172",
+      "seed": "VBS1FRV2MF",
+      "numeric_seed": 948407565528531
+    },
+    {
+      "id": "cg_173",
+      "seed": "TKPRSR3CSQ",
+      "numeric_seed": 1504274554177605
+    },
+    {
+      "id": "cg_174",
+      "seed": "B0A9LE3UHA",
+      "numeric_seed": 639004375453115
+    },
+    {
+      "id": "cg_175",
+      "seed": "ZAFULH1JRR",
+      "numeric_seed": 1563517432138161
+    },
+    {
+      "id": "cg_176",
+      "seed": "QRVWJC0MJ0",
+      "numeric_seed": 33247851133806
+    },
+    {
+      "id": "cg_177",
+      "seed": "3P0PQB1JAQ",
+      "numeric_seed": 1476013263317609
+    },
+    {
+      "id": "cg_178",
+      "seed": "0AL4NVWCV5",
+      "numeric_seed": 356050958615876
+    },
+    {
+      "id": "cg_179",
+      "seed": "ZXRSL0P6V3",
+      "numeric_seed": 234289699922419
+    },
+    {
+      "id": "cg_180",
+      "seed": "72PU6654YG",
+      "numeric_seed": 1028835388400487
+    },
+    {
+      "id": "cg_181",
+      "seed": "8BB7Z4W4KE",
+      "numeric_seed": 884224646585586
+    },
+    {
+      "id": "cg_182",
+      "seed": "WVJ3E9H6M4",
+      "numeric_seed": 280711472611864
+    },
+    {
+      "id": "cg_183",
+      "seed": "DXBAVAJMXB",
+      "numeric_seed": 724377821830199
+    },
+    {
+      "id": "cg_184",
+      "seed": "4HKK2AAS0P",
+      "numeric_seed": 1397872346572810
+    },
+    {
+      "id": "cg_185",
+      "seed": "G6087NVP29",
+      "numeric_seed": 551278368337676
+    },
+    {
+      "id": "cg_186",
+      "seed": "ZUFFVPU76E",
+      "numeric_seed": 861164664510909
+    },
+    {
+      "id": "cg_187",
+      "seed": "6RKNLBJ8C2",
+      "numeric_seed": 143312033076212
+    },
+    {
+      "id": "cg_188",
+      "seed": "5SBYRPP46V",
+      "numeric_seed": 1771754257253461
+    },
+    {
+      "id": "cg_189",
+      "seed": "RF0MBY8HJ5",
+      "numeric_seed": 336635978967407
+    },
+    {
+      "id": "cg_190",
+      "seed": "8B452239CU",
+      "numeric_seed": 1721982762629334
+    },
+    {
+      "id": "cg_191",
+      "seed": "7K2S0AE9LL",
+      "numeric_seed": 1250550526219429
+    },
+    {
+      "id": "cg_192",
+      "seed": "SVLSW28E0S",
+      "numeric_seed": 1579389629272372
+    },
+    {
+      "id": "cg_193",
+      "seed": "W31C5EMZXK",
+      "numeric_seed": 1210748828312632
+    },
+    {
+      "id": "cg_194",
+      "seed": "QEDDVKQM3D",
+      "numeric_seed": 795819255891008
+    },
+    {
+      "id": "cg_195",
+      "seed": "XFW9MBCFXA",
+      "numeric_seed": 663336454863245
+    },
+    {
+      "id": "cg_196",
+      "seed": "61MHQAF6NQ",
+      "numeric_seed": 1496834091588740
+    },
+    {
+      "id": "cg_197",
+      "seed": "AJQMJMS43D",
+      "numeric_seed": 794929525045814
+    },
+    {
+      "id": "cg_198",
+      "seed": "ATZVP8Q0AP",
+      "numeric_seed": 1414386243381628
+    },
+    {
+      "id": "cg_199",
+      "seed": "J0P7ZD00CH",
+      "numeric_seed": 1053619038949974
+    },
+    {
+      "id": "cg_200",
+      "seed": "2RS5Y5Z7RW",
+      "numeric_seed": 1866573542780356
+    },
+    {
+      "id": "cg_201",
+      "seed": "1284R9W7X9",
+      "numeric_seed": 602226996027189
+    },
+    {
+      "id": "cg_202",
+      "seed": "QM07710RMH",
+      "numeric_seed": 1071003687851946
+    },
+    {
+      "id": "cg_203",
+      "seed": "ZD47NNTH24",
+      "numeric_seed": 247375194806275
+    },
+    {
+      "id": "cg_204",
+      "seed": "YVY24Z43WK",
+      "numeric_seed": 1207361933808746
+    },
+    {
+      "id": "cg_205",
+      "seed": "W14Q5PNALX",
+      "numeric_seed": 1918502925701312
+    },
+    {
+      "id": "cg_206",
+      "seed": "9LVJV6PBCH",
+      "numeric_seed": 1054232003349765
+    },
+    {
+      "id": "cg_207",
+      "seed": "4MZPYDCLSF",
+      "numeric_seed": 958255172046250
+    },
+    {
+      "id": "cg_208",
+      "seed": "LHZZVXZQJY",
+      "numeric_seed": 1976401046351826
+    },
+    {
+      "id": "cg_209",
+      "seed": "8ZE8WGHDN5",
+      "numeric_seed": 343582262355586
+    },
+    {
+      "id": "cg_210",
+      "seed": "FT919BRWJ7",
+      "numeric_seed": 458778072135425
+    },
+    {
+      "id": "cg_211",
+      "seed": "W8FY1HG0E4",
+      "numeric_seed": 267894577618970
+    },
+    {
+      "id": "cg_212",
+      "seed": "KUKMY2DBYU",
+      "numeric_seed": 1757819176208575
+    },
+    {
+      "id": "cg_213",
+      "seed": "XRQ0RRZJ40",
+      "numeric_seed": 8140743790529
+    },
+    {
+      "id": "cg_214",
+      "seed": "GZG7HTM4BE",
+      "numeric_seed": 869925415746586
+    },
+    {
+      "id": "cg_215",
+      "seed": "EYQ57MT6J0",
+      "numeric_seed": 32502103831846
+    },
+    {
+      "id": "cg_216",
+      "seed": "JEL26J8GKB",
+      "numeric_seed": 702670562619630
+    },
+    {
+      "id": "cg_217",
+      "seed": "11DD23DA7J",
+      "numeric_seed": 1105951882594431
+    },
+    {
+      "id": "cg_218",
+      "seed": "L3B912QXQU",
+      "numeric_seed": 1744600242912702
+    },
+    {
+      "id": "cg_219",
+      "seed": "TUZRB6J8Y4",
+      "numeric_seed": 300461657637135
+    },
+    {
+      "id": "cg_220",
+      "seed": "XY28FKUYSM",
+      "numeric_seed": 1323212374987255
+    },
+    {
+      "id": "cg_221",
+      "seed": "A755F068RH",
+      "numeric_seed": 1077263200527524
+    },
+    {
+      "id": "cg_222",
+      "seed": "Z4TE93FD2T",
+      "numeric_seed": 1643636517037365
+    },
+    {
+      "id": "cg_223",
+      "seed": "Q0LEBXBU8V",
+      "numeric_seed": 1776568211890472
+    },
+    {
+      "id": "cg_224",
+      "seed": "90AGX2U683",
+      "numeric_seed": 196795857100769
+    },
+    {
+      "id": "cg_225",
+      "seed": "N15YNP8N56",
+      "numeric_seed": 374399873939468
+    },
+    {
+      "id": "cg_226",
+      "seed": "DEWYHLP1BU",
+      "numeric_seed": 1719808516985649
+    },
+    {
+      "id": "cg_227",
+      "seed": "30VD0JYQF9",
+      "numeric_seed": 574550655998495
+    },
+    {
+      "id": "cg_228",
+      "seed": "9GV8GAAS5M",
+      "numeric_seed": 1285367348852253
+    },
+    {
+      "id": "cg_229",
+      "seed": "00X2JCR4JX",
+      "numeric_seed": 1914620348953068
+    },
+    {
+      "id": "cg_230",
+      "seed": "QHH25NGF33",
+      "numeric_seed": 188321933496766
+    },
+    {
+      "id": "cg_231",
+      "seed": "0G8TMWJTBS",
+      "numeric_seed": 1599732874012072
+    },
+    {
+      "id": "cg_232",
+      "seed": "0L1UU1NGCV",
+      "numeric_seed": 1783096760340844
+    },
+    {
+      "id": "cg_233",
+      "seed": "32K8YRG7UH",
+      "numeric_seed": 1082584665673459
+    },
+    {
+      "id": "cg_234",
+      "seed": "2CG10SFJML",
+      "numeric_seed": 1252811301080162
+    },
+    {
+      "id": "cg_235",
+      "seed": "AZB343SS5J",
+      "numeric_seed": 1103240753122768
+    },
+    {
+      "id": "cg_236",
+      "seed": "4L6AAY2LNC",
+      "numeric_seed": 768946403414580
+    },
+    {
+      "id": "cg_237",
+      "seed": "644FQJ7PBH",
+      "numeric_seed": 1053052311171990
+    },
+    {
+      "id": "cg_238",
+      "seed": "5DTPS7GJAK",
+      "numeric_seed": 1172451292513379
+    },
+    {
+      "id": "cg_239",
+      "seed": "JJBPEULJ8K",
+      "numeric_seed": 1168886822010810
+    },
+    {
+      "id": "cg_240",
+      "seed": "RLDNNQ0LHH",
+      "numeric_seed": 1063598961145989
+    },
+    {
+      "id": "cg_241",
+      "seed": "KF66MPA581",
+      "numeric_seed": 75282482121609
+    },
+    {
+      "id": "cg_242",
+      "seed": "Q9G90S3V1E",
+      "numeric_seed": 853352685896402
+    },
+    {
+      "id": "cg_243",
+      "seed": "0EXAC2272Y",
+      "numeric_seed": 1946886216732712
+    },
+    {
+      "id": "cg_244",
+      "seed": "ZZ8U8536L1",
+      "numeric_seed": 96752884357219
+    },
+    {
+      "id": "cg_245",
+      "seed": "M1QR93U911",
+      "numeric_seed": 63018900689999
+    },
+    {
+      "id": "cg_246",
+      "seed": "NTZ8JS38FK",
+      "numeric_seed": 1180835798079248
+    },
+    {
+      "id": "cg_247",
+      "seed": "PZ6BHQ5TU0",
+      "numeric_seed": 51429197421369
+    },
+    {
+      "id": "cg_248",
+      "seed": "H3APJZS4FJ",
+      "numeric_seed": 1119944561023895
+    },
+    {
+      "id": "cg_249",
+      "seed": "ABKR2LN7K1",
+      "numeric_seed": 95049638493748
+    },
+    {
+      "id": "cg_250",
+      "seed": "PBVJ14P7VJ",
+      "numeric_seed": 1145097270810337
+    },
+    {
+      "id": "cg_251",
+      "seed": "FZ138AFK2R",
+      "numeric_seed": 1522517987855501
+    },
+    {
+      "id": "cg_252",
+      "seed": "SCZ2GZ2KLD",
+      "numeric_seed": 826039338191078
+    },
+    {
+      "id": "cg_253",
+      "seed": "0DWWSFEFR8",
+      "numeric_seed": 531190984758434
+    },
+    {
+      "id": "cg_254",
+      "seed": "DK0DA07Z2Z",
+      "numeric_seed": 2008976447163739
+    },
+    {
+      "id": "cg_255",
+      "seed": "1WF5FAHLRY",
+      "numeric_seed": 1988665819441361
+    }
+  ],
+  "frozen_hkt": "2026-11-23T20:43:10.219183+08:00",
+  "hard_deadline_hkt": "2026-11-24T00:43:10.219183+08:00",
+  "combat_dll_sha256": "c6caf26a87d16cc6af3d4e34e6105fdd93d777cfdaf1055c720db298d65dbfa6"
+}

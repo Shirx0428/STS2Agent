@@ -1,0 +1,1 @@
+{"status":"PUBLIC_PARTIAL_LEDGER_ONLY_NOT_FULL_POSTERIOR","enabled":true,"rows":[{"seed":"AX67DW3X0K","Won":false,"floor":39,"Steps":449,"error":null,"pulls":8,"reveals":11,"auditFailures":0,"unknownEligibility":0},{"seed":"WLHSV4VHNZ","Won":false,"floor":43,"Steps":636,"error":null,"pulls":7,"reveals":10,"auditFailures":0,"unknownEligibility":0}],"minutes":0.8107053366666667}

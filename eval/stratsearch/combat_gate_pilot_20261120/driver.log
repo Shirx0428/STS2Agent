@@ -1,0 +1,34 @@
+MAIN_START 2026-11-20T20:20:33.043450+08:00
+COMBAT_DONE cg_1 won=False floor=33 decisions=247 sec=263
+COMBAT_DONE cg_2 won=False floor=33 decisions=296 sec=291
+COMBAT_DONE cg_4 won=False floor=17 decisions=125 sec=133
+COMBAT_DONE cg_5 won=False floor=48 decisions=321 sec=343
+COMBAT_DONE cg_3 won=False floor=49 decisions=498 sec=729
+COMBAT_DONE cg_0 won=True floor=49 decisions=388 sec=844
+COMBAT_DONE cg_9 won=False floor=9 decisions=54 sec=38
+COMBAT_DONE cg_7 won=False floor=48 decisions=354 sec=368
+COMBAT_DONE cg_6 won=True floor=49 decisions=500 sec=721
+COMBAT_DONE cg_11 won=True floor=49 decisions=398 sec=658
+COMBAT_DONE cg_8 won=False floor=49 decisions=526 sec=940
+COMBAT_DONE cg_10 won=True floor=49 decisions=525 sec=900
+COMBAT_DONE cg_12 won=False floor=49 decisions=472 sec=896
+COMBAT_DONE cg_13 won=False floor=29 decisions=317 sec=403
+COMBAT_DONE cg_14 won=False floor=48 decisions=366 sec=448
+COMBAT_DONE cg_18 won=False floor=17 decisions=89 sec=69
+COMBAT_DONE cg_16 won=False floor=33 decisions=232 sec=221
+COMBAT_DONE cg_15 won=False floor=48 decisions=406 sec=529
+COMBAT_DONE cg_21 won=False floor=33 decisions=321 sec=406
+COMBAT_DONE cg_19 won=False floor=49 decisions=420 sec=605
+COMBAT_DONE cg_17 won=True floor=49 decisions=517 sec=839
+COMBAT_DONE cg_23 won=False floor=17 decisions=149 sec=145
+COMBAT_DONE cg_20 won=False floor=48 decisions=489 sec=774
+COMBAT_DONE cg_25 won=False floor=48 decisions=308 sec=383
+COMBAT_DONE cg_24 won=False floor=48 decisions=458 sec=749
+COMBAT_DONE cg_27 won=False floor=49 decisions=391 sec=426
+COMBAT_DONE cg_22 won=False floor=48 decisions=536 sec=1167
+COMBAT_DONE cg_26 won=True floor=49 decisions=595 sec=1262
+COMBAT_DONE cg_28 won=False floor=49 decisions=466 sec=779
+COMBAT_DONE cg_29 won=True floor=49 decisions=490 sec=732
+COMBAT_DONE cg_31 won=True floor=49 decisions=454 sec=589
+COMBAT_DONE cg_30 won=False floor=48 decisions=701 sec=1163
+RESULT {"combat_wins": 8, "official_wins": 7, "discordant": {"b_combat_only": 3, "c_official_only": 2}, "mcnemar_exact_two_sided_p": 1.0, "mean_floor": {"combat": 41.8, "official": 42.4}}

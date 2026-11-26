@@ -1,0 +1,7 @@
+{
+  "driver_pid": 92218,
+  "started_hkt": "2026-11-17T16:58:48.048320+08:00",
+  "mode": "world2_missing_only_resume",
+  "skipped_canary": true,
+  "config_sha256": "b96f3078b1e2b0867a34ca07ea3f075bd0ebbe22d1bd4462603ab300a8ddf271"
+}

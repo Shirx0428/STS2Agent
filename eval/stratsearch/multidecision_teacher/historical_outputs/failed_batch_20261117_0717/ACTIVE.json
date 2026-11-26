@@ -1,0 +1,11 @@
+{
+  "hkt": "2026-11-17T07:30:02.519997+08:00",
+  "driver_pid": 46505,
+  "active": {},
+  "calls": {
+    "canary_ALL": 2
+  },
+  "worlds": {},
+  "seconds_since_driver": 101.75693488121033,
+  "hard_deadline": "2026-11-17T08:01:55+08:00"
+}

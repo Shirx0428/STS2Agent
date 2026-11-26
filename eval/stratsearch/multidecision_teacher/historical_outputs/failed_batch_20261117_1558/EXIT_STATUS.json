@@ -1,0 +1,33 @@
+{
+  "status": "FAILED",
+  "success": false,
+  "canary_passed": true,
+  "canary_validation_scope": "terminal_summary_only",
+  "full_trajectory_verified": false,
+  "error_type": "RuntimeError",
+  "error": "not all preregistered worlds complete; no success DONE",
+  "hkt": "2026-11-17T15:58:57.468751+08:00",
+  "worlds": {
+    "world_0": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 1
+    },
+    "world_1": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_2": {
+      "status": "incomplete_or_error",
+      "grid_cells": 11,
+      "baseline_win": 0
+    },
+    "world_3": {
+      "status": "complete",
+      "grid_cells": 7,
+      "baseline_win": 0
+    }
+  },
+  "ended_by_absolute_budget": true
+}

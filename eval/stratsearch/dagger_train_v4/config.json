@@ -1,0 +1,106 @@
+{
+  "status": "RUNNING",
+  "hkt": "2026-11-19T22:13:38.989728+08:00",
+  "output_dir": "/home/shi/project/sts2ai/eval/stratsearch/dagger_train_v4",
+  "output_exists": false,
+  "n_worlds": 8,
+  "label_nodes": 24,
+  "futures": 2,
+  "parents": 2,
+  "budget_seconds": 31200,
+  "exclusion_union_count": 121552,
+  "seeds": [
+    {
+      "id": "world_0",
+      "seed": "VRTR09WMXL",
+      "numeric_seed": 1270849210800067,
+      "role": "dagger_train",
+      "split": "train"
+    },
+    {
+      "id": "world_1",
+      "seed": "M7M0Q0GY4Y",
+      "numeric_seed": 1951792440318295,
+      "role": "dagger_train",
+      "split": "train"
+    },
+    {
+      "id": "world_2",
+      "seed": "E8JDH40DJV",
+      "numeric_seed": 1793620089058910,
+      "role": "dagger_train",
+      "split": "train"
+    },
+    {
+      "id": "world_3",
+      "seed": "EFH7UZQ9BA",
+      "numeric_seed": 627324983157480,
+      "role": "dagger_train",
+      "split": "train"
+    },
+    {
+      "id": "world_4",
+      "seed": "4L1N7W6ASX",
+      "numeric_seed": 1929193292899216,
+      "role": "dagger_train",
+      "split": "train"
+    },
+    {
+      "id": "world_5",
+      "seed": "3HHPF15QJF",
+      "numeric_seed": 944167532615313,
+      "role": "dagger_train",
+      "split": "train"
+    },
+    {
+      "id": "world_6",
+      "seed": "31P4L2N4L6",
+      "numeric_seed": 400262031575841,
+      "role": "dagger_train",
+      "split": "train"
+    },
+    {
+      "id": "world_7",
+      "seed": "5F9FQER72E",
+      "numeric_seed": 854016438870175,
+      "role": "dagger_train",
+      "split": "train"
+    }
+  ],
+  "student_walk": "eval/stratsearch/sequential_teacher_train_v3/student/student.bin",
+  "dagger_dll": "eval/stratsearch/multidecision_teacher/binary_teacher_dagger_v4_20261119/Sts2Sim.dll",
+  "frozen_hkt": "2026-11-19T22:13:39.034676+08:00",
+  "hard_collection_deadline_hkt": "2026-11-20T06:13:39.034676+08:00",
+  "hard_train_deadline_hkt": "2026-11-20T06:33:39.034676+08:00",
+  "hard_overall_deadline_hkt": "2026-11-20T06:53:39.034676+08:00",
+  "protected_before": {
+    "sim/bin/Release/net9.0/Sts2Sim.dll": {
+      "exists": true,
+      "sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63"
+    },
+    "weights/ironclad.bin": {
+      "exists": true,
+      "sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17"
+    },
+    "eval/stratsearch/multidecision_teacher/binary_teacher/Sts2Sim.dll": {
+      "exists": true,
+      "sha256": "a1d91654f50bd04360816c34e218b17410d27ac6597f7cff05c9b498ce63b069"
+    },
+    "eval/stratsearch/multidecision_teacher/binary_teacher_prefix_20261117/Sts2Sim.dll": {
+      "exists": true,
+      "sha256": "785c6f7b8b2a7e7499c79dcc250d93749f765a4e72b2ce1e7df7e6b02c930155"
+    },
+    "eval/stratsearch/multidecision_teacher/binary_teacher_wide_20261119/Sts2Sim.dll": {
+      "exists": true,
+      "sha256": "364bc22c9a42eb7a2b49d2bde87e029bc43cc0b502c5e450d3dd5773499b1bd4"
+    },
+    "eval/stratsearch/multidecision_teacher/binary_teacher_dagger_v4_20261119/Sts2Sim.dll": {
+      "exists": true,
+      "sha256": "c894a5d8f9be59704f1c4b85a8dd5989a400e34eb00c456c546bf7171ca395d5"
+    },
+    "eval/stratsearch/sequential_teacher_train_v3/student/student.bin": {
+      "exists": true,
+      "sha256": "505c0cb1ebbced3c80ad2d0614399a90d88450ab20a4bb5525fbd6200858b4a2"
+    }
+  }
+}

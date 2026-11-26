@@ -1,0 +1,30 @@
+{
+  "sim/bin/Release/net9.0/Sts2Sim.dll": {
+    "exists": true,
+    "sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63"
+  },
+  "weights/ironclad.bin": {
+    "exists": true,
+    "sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17"
+  },
+  "eval/stratsearch/multidecision_teacher/binary_teacher/Sts2Sim.dll": {
+    "exists": true,
+    "sha256": "a1d91654f50bd04360816c34e218b17410d27ac6597f7cff05c9b498ce63b069"
+  },
+  "eval/stratsearch/multidecision_teacher/binary_teacher_prefix_20261117/Sts2Sim.dll": {
+    "exists": true,
+    "sha256": "785c6f7b8b2a7e7499c79dcc250d93749f765a4e72b2ce1e7df7e6b02c930155"
+  },
+  "eval/stratsearch/multidecision_teacher/binary_teacher_wide_20261119/Sts2Sim.dll": {
+    "exists": true,
+    "sha256": "364bc22c9a42eb7a2b49d2bde87e029bc43cc0b502c5e450d3dd5773499b1bd4"
+  },
+  "eval/stratsearch/sequential_teacher_train_v3/student/student.bin": {
+    "exists": true,
+    "sha256": "505c0cb1ebbced3c80ad2d0614399a90d88450ab20a4bb5525fbd6200858b4a2"
+  },
+  "eval/stratsearch/mixed_play_decisions_v3/Sts2Sim.dll": {
+    "exists": true,
+    "sha256": "9fe057661a3122aa2aec636c7576737304fd85fc48a8d137acecd0adaba0a296"
+  }
+}

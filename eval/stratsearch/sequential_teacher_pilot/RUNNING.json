@@ -1,0 +1,9 @@
+{
+  "driver_pid": 122250,
+  "started_hkt": "2026-11-17T21:52:24.611900+08:00",
+  "absolute_deadline": "2026-11-17T22:52:24.571020+08:00",
+  "config_sha256": "7a7b18c0347ea997585e7553509d8a5ff2db2e935b1917f4970ad3a2f77f3c9a",
+  "mode": "full_sequential_teacher_pilot",
+  "merge_with_exp12": false,
+  "max_prefix_ordinals": 32
+}

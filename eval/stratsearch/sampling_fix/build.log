@@ -1,0 +1,22 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+/home/shi/project/sts2ai/sim/GodotShim/VirtualFs.cs(217,20): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/FutureSampling.cs(123,45): warning CS8602: Dereference of a possibly null reference. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/GodotShim/VirtualFs.cs(223,20): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/StratSearch.cs(214,19): warning CS0219: The variable 'pwin' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/StratSearch.cs(214,30): warning CS0219: The variable 'vret' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/RunDriver.cs(63,10): warning CS0414: The field 'RunDriver._pendingNextAct' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+  Sts2Sim -> /home/shi/project/sts2ai/sim/bin/Release/net9.0/Sts2Sim.dll
+
+Build succeeded.
+
+/home/shi/project/sts2ai/sim/GodotShim/VirtualFs.cs(217,20): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/FutureSampling.cs(123,45): warning CS8602: Dereference of a possibly null reference. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/GodotShim/VirtualFs.cs(223,20): warning CS8619: Nullability of reference types in value of type 'string?[]' doesn't match target type 'string[]'. [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/StratSearch.cs(214,19): warning CS0219: The variable 'pwin' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/StratSearch.cs(214,30): warning CS0219: The variable 'vret' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+/home/shi/project/sts2ai/sim/Engine/RunDriver.cs(63,10): warning CS0414: The field 'RunDriver._pendingNextAct' is assigned but its value is never used [/home/shi/project/sts2ai/sim/Sts2Sim.csproj]
+    6 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.27

@@ -1,0 +1,75 @@
+{
+  "hkt": "2026-11-17T07:30:02.666472+08:00",
+  "planned_worlds": 4,
+  "completed_worlds": 0,
+  "worlds": [
+    {
+      "id": "world_0",
+      "status": "pending_or_running",
+      "complete": false
+    },
+    {
+      "id": "world_1",
+      "status": "pending_or_running",
+      "complete": false
+    },
+    {
+      "id": "world_2",
+      "status": "pending_or_running",
+      "complete": false
+    },
+    {
+      "id": "world_3",
+      "status": "pending_or_running",
+      "complete": false
+    }
+  ],
+  "complete_subset_descriptive_only": {
+    "n": 0,
+    "greedy_wins": 0,
+    "best_at_most_one_wins": 0,
+    "best_two_node_wins": 0,
+    "wins_requiring_two_changes": 0,
+    "all_lose_worlds": 0
+  },
+  "worlds_within_node2_preferences": 0,
+  "worlds_within_node1_preferences": 0,
+  "n_correlated_preferences": 0,
+  "n_independent_dev_worlds": 0,
+  "process_calls": 2,
+  "valid_terminal_replays": 1,
+  "process_seconds": 96.56992858599915,
+  "mean_valid_full_replay_seconds": 60.16522386699944,
+  "timeouts": 0,
+  "process_nonzero": 0,
+  "protected_unchanged": {
+    "weights/ironclad.bin": true,
+    "weights/ironclad_released_ema.pt": true,
+    "sim/bin/Release/net9.0/Sts2Sim.dll": true,
+    "runs/ironclad_hi/latest.pt": true,
+    "runs/ironclad_hi/STOP": true,
+    "train/sts2ai/ppo.py": true
+  },
+  "training": false,
+  "online_teacher": false,
+  "confirm8_used": false,
+  "student_inputs": [
+    "num_tokens",
+    "num_actions",
+    "tok_cat",
+    "tok_num_f32_le_b64",
+    "act_cat",
+    "act_ref",
+    "act_num_f32_le_b64"
+  ],
+  "config_sha256": "8844d6135f21c69ef7789d2d05df13a3bed96052f96f97213d2f05f0f5588ab0",
+  "limits": [
+    "ONLY two prespecified CardReward ordinals; no shop/rest/remove teacher intervention",
+    "4 dev worlds only, no significance/fair performance estimate; labels privileged by actual future",
+    "bounded tree maximum conditional on frozen ordinary policy and public width rule, not global game bound",
+    "incomplete worlds/errors/timeouts unknown, never losses; completed subset may be biased",
+    "many branches/preferences share worlds and histories, not independent samples",
+    "winning path advantage can be irreducible hidden-world noise, no proof public student can learn it",
+    "same canonical starting world does not mean unchanged RNG consumption across changed action paths"
+  ]
+}

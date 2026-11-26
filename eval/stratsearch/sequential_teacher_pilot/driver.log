@@ -1,0 +1,38 @@
+CANARY {"hkt": "2026-11-17T21:54:11.258836+08:00", "passed": true, "validation_scope": "terminal_summary_only", "full_trajectory_verified": false, "act_mapping_source": "ab06220cd7409e35e242113533a9b51448cc6303 SimMain.cs:201; teacher v1 CurrentActIndex", "canary": "canary_0", "normal_play_vs_offline_greedy": {"won": false, "floor": 49, "act": 3, "steps": 642, "error": "-"}, "normalized_terminal": {"canonical": {"won": false, "floor": 49, "act_index": 2, "steps": 642, "error": null}, "play_act_ordinal_raw": 3, "teacher_act_index_raw": 2, "act_index": 2, "teacher_dead_fact": true, "mapping": "play ordinal minus one vs teacher CurrentActIndex", "full_parity_verified": false}, "complete_parity": {"full_parity_verified": false, "explicit_standard_death_verified": false, "scope": "terminal_summary_only"}, "teacher_reference_seconds": 51.361707800999284, "normal_reference_seconds": 46.31997030200728, "current_public_observation_invariant_to_future_forcing": true, "public_serialization_roundtrip": "C# forward/hash equality enforced for both nodes", "model_feature_keys_exact_allowlist": true, "attempts": []}
+MAIN_START 2026-11-17T21:54:11.258988+08:00
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/prepare_sequential_teacher.py", line 608, in study_world
+    q = teacher_prefix(E, row, f"eval_o{ordinal}_a{a}", filled_prefix(overrides, max_ordinals), expected=expected)
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/prepare_sequential_teacher.py", line 608, in study_world
+    q = teacher_prefix(E, row, f"eval_o{ordinal}_a{a}", filled_prefix(overrides, max_ordinals), expected=expected)
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/prepare_sequential_teacher.py", line 521, in teacher_prefix
+    rec = E.run_cli(row, name, cmd, out)
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/prepare_sequential_teacher.py", line 521, in teacher_prefix
+    rec = E.run_cli(row, name, cmd, out)
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 46, in run_cli
+    if timed or p.returncode!=0 or (is_teacher and 'terminal' not in rec):raise RuntimeError('unlabeled failed/timeout process '+name+'; NOT a death0')
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/run_experiment.py", line 46, in run_cli
+    if timed or p.returncode!=0 or (is_teacher and 'terminal' not in rec):raise RuntimeError('unlabeled failed/timeout process '+name+'; NOT a death0')
+                                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: unlabeled failed/timeout process eval_o21_a1; NOT a death0
+WORLD_INCOMPLETE world_0 eval_ord21 RuntimeError('unlabeled failed/timeout process eval_o21_a1; NOT a death0')
+RuntimeError: unlabeled failed/timeout process eval_o19_a0; NOT a death0
+WORLD_INCOMPLETE world_1 eval_ord19 RuntimeError('unlabeled failed/timeout process eval_o19_a0; NOT a death0')
+SUMMARY 2026-11-17T22:52:19.612625+08:00 completed 0 of2 {'n_worlds': 2, 'completed': 0, 'greedy_wins': 0, 'sequential_wins': 0, 'worlds_with_any_change': 0, 'nodes_changed_from_greedy_sum': 0, 'unreached_first_cardreward': 0, 'recording_capped': 0, 'calls_sum': 0}
+WORLD world_1 incomplete_or_error sequential_win None nodes None calls 57
+SUMMARY 2026-11-17T22:52:19.641252+08:00 completed 0 of2 {'n_worlds': 2, 'completed': 0, 'greedy_wins': 0, 'sequential_wins': 0, 'worlds_with_any_change': 0, 'nodes_changed_from_greedy_sum': 0, 'unreached_first_cardreward': 0, 'recording_capped': 0, 'calls_sum': 0}
+WORLD world_0 incomplete_or_error sequential_win None nodes None calls 63
+SUMMARY 2026-11-17T22:52:19.665690+08:00 completed 0 of2 {'n_worlds': 2, 'completed': 0, 'greedy_wins': 0, 'sequential_wins': 0, 'worlds_with_any_change': 0, 'nodes_changed_from_greedy_sum': 0, 'unreached_first_cardreward': 0, 'recording_capped': 0, 'calls_sum': 0}
+FAILED 2026-11-17T22:52:19.681576+08:00
+Traceback (most recent call last):
+  File "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_pilot/run_sequential.py", line 70, in <module>
+    guarded_execution(body, [("kill_owned", E.kill_owned), ("progress", E.progress), ("summarize", E.summarize)], emit, state)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/canary_checks.py", line 113, in guarded_execution
+    body()
+    ~~~~^^
+  File "/home/shi/project/sts2ai/eval/stratsearch/sequential_teacher_pilot/run_sequential.py", line 60, in body
+    raise RuntimeError("not all preregistered worlds complete; no success DONE")
+RuntimeError: not all preregistered worlds complete; no success DONE

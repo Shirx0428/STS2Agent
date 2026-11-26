@@ -1,0 +1,178 @@
+{
+  "status": "RUNNING",
+  "hkt": "2026-11-20T22:51:09.929100+08:00",
+  "n_seeds": 32,
+  "exclusion_union_count": 121832,
+  "output_dir": "/home/shi/project/sts2ai/eval/stratsearch/combat_gate_margin_20261120",
+  "output_exists": false,
+  "decision_rule": "pilot n=32: b>c and McNemar exact two-sided p<0.05 -> confirmatory fresh n=128; otherwise result stands as recorded; panels never re-rolled or merged",
+  "arms": {
+    "official": "official DLL greedy",
+    "combat": "combat fork search k=3 n=2, out-of-combat greedy"
+  },
+  "seeds": [
+    {
+      "id": "cg_0",
+      "seed": "TZKX7M80X9",
+      "numeric_seed": 601825869125073
+    },
+    {
+      "id": "cg_1",
+      "seed": "0E0E2KKFEE",
+      "numeric_seed": 875857081431564
+    },
+    {
+      "id": "cg_2",
+      "seed": "DJAXR2YJQB",
+      "numeric_seed": 711740953702369
+    },
+    {
+      "id": "cg_3",
+      "seed": "F2E1XCE5EV",
+      "numeric_seed": 1786078735615619
+    },
+    {
+      "id": "cg_4",
+      "seed": "N8M7PAA0TZ",
+      "numeric_seed": 2051893130159330
+    },
+    {
+      "id": "cg_5",
+      "seed": "YYNC0LGF1P",
+      "numeric_seed": 1399090103863064
+    },
+    {
+      "id": "cg_6",
+      "seed": "X7VUSTAB4D",
+      "numeric_seed": 797058549114849
+    },
+    {
+      "id": "cg_7",
+      "seed": "59GAWK185N",
+      "numeric_seed": 1345125445767239
+    },
+    {
+      "id": "cg_8",
+      "seed": "LB1CSJWMSS",
+      "numeric_seed": 1626222640996430
+    },
+    {
+      "id": "cg_9",
+      "seed": "U4L0M02CUW",
+      "numeric_seed": 1872145410227908
+    },
+    {
+      "id": "cg_10",
+      "seed": "A34DAGN26Y",
+      "numeric_seed": 1953798305199496
+    },
+    {
+      "id": "cg_11",
+      "seed": "79F32S35C3",
+      "numeric_seed": 203848940451373
+    },
+    {
+      "id": "cg_12",
+      "seed": "BCN50YHPSY",
+      "numeric_seed": 1990610162938467
+    },
+    {
+      "id": "cg_13",
+      "seed": "E13RD0V6S6",
+      "numeric_seed": 411092555913492
+    },
+    {
+      "id": "cg_14",
+      "seed": "868BP4THH9",
+      "numeric_seed": 577746250872316
+    },
+    {
+      "id": "cg_15",
+      "seed": "EVP20HL70A",
+      "numeric_seed": 607569259712372
+    },
+    {
+      "id": "cg_16",
+      "seed": "Q3EW6T8Q01",
+      "numeric_seed": 61991147575142
+    },
+    {
+      "id": "cg_17",
+      "seed": "16CHBMBK5H",
+      "numeric_seed": 1042133752581525
+    },
+    {
+      "id": "cg_18",
+      "seed": "HQ5TG3X896",
+      "numeric_seed": 380842336236365
+    },
+    {
+      "id": "cg_19",
+      "seed": "8ACNHJ2H3Z",
+      "numeric_seed": 2009914971003532
+    },
+    {
+      "id": "cg_20",
+      "seed": "PATFFNEQUK",
+      "numeric_seed": 1204908299810687
+    },
+    {
+      "id": "cg_21",
+      "seed": "5ZBMJZ2TQR",
+      "numeric_seed": 1562206617204091
+    },
+    {
+      "id": "cg_22",
+      "seed": "09L5CBJK2P",
+      "numeric_seed": 1401088687616330
+    },
+    {
+      "id": "cg_23",
+      "seed": "MWLL13XTVC",
+      "numeric_seed": 781858094283185
+    },
+    {
+      "id": "cg_24",
+      "seed": "K2DL90SZ29",
+      "numeric_seed": 551797971005755
+    },
+    {
+      "id": "cg_25",
+      "seed": "W9Q7QZ6DEQ",
+      "numeric_seed": 1482902545186312
+    },
+    {
+      "id": "cg_26",
+      "seed": "Z2CYG03NT4",
+      "numeric_seed": 292244577267541
+    },
+    {
+      "id": "cg_27",
+      "seed": "2J7D1D390G",
+      "numeric_seed": 971949821344474
+    },
+    {
+      "id": "cg_28",
+      "seed": "8PX5FNG3BY",
+      "numeric_seed": 1962770808259306
+    },
+    {
+      "id": "cg_29",
+      "seed": "SK6BGMNPTU",
+      "numeric_seed": 1749535231608880
+    },
+    {
+      "id": "cg_30",
+      "seed": "45QLKCGHBA",
+      "numeric_seed": 627731845871070
+    },
+    {
+      "id": "cg_31",
+      "seed": "V5CWNT5NCV",
+      "numeric_seed": 1783386812160487
+    }
+  ],
+  "frozen_hkt": "2026-11-20T22:51:09.929225+08:00",
+  "hard_deadline_hkt": "2026-11-21T02:51:09.929225+08:00",
+  "combat_dll_sha256": "a5c72bede83abbabb38a38258511b21de097641d2bce9ac4dbc025aa2cdd1b13"
+}

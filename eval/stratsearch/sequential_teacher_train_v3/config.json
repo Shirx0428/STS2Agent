@@ -1,0 +1,156 @@
+{
+  "version": "wide-decision-collection-v3",
+  "frozen_hkt": "2026-11-19T14:35:31.649053+08:00",
+  "budget_start_hkt": "2026-11-19T14:35:31.649053+08:00",
+  "hard_collection_deadline_hkt": "2026-11-19T20:05:31.649053+08:00",
+  "hard_train_deadline_hkt": "2026-11-19T20:25:31.649053+08:00",
+  "hard_overall_deadline_hkt": "2026-11-19T20:45:31.649053+08:00",
+  "hard_game_deadline_hkt": "2026-11-19T20:05:31.649053+08:00",
+  "collection_seconds": 19800,
+  "train_seconds": 1200,
+  "slack_seconds": 1200,
+  "budget_seconds": 22200,
+  "main_worlds": [
+    {
+      "id": "world_0",
+      "seed": "KZQ0UDDYG7",
+      "numeric_seed": 455293109612405,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_1",
+      "seed": "051U05B4ZG",
+      "numeric_seed": 1030630397653102,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_2",
+      "seed": "XEB97T7UPV",
+      "numeric_seed": 1803348753952767,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_3",
+      "seed": "46Q4C57SPQ",
+      "numeric_seed": 1499657750340720,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_4",
+      "seed": "2SGJMWV3KG",
+      "numeric_seed": 1005605729687574,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_5",
+      "seed": "PDAUENGP3D",
+      "numeric_seed": 795912061003257,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_6",
+      "seed": "KVEX9H3G92",
+      "numeric_seed": 138351924357389,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    },
+    {
+      "id": "world_7",
+      "seed": "7EHZM17TBW",
+      "numeric_seed": 1842582534848223,
+      "k1": 1,
+      "k2": 2,
+      "role": "train",
+      "split": "train"
+    }
+  ],
+  "canaries": [
+    {
+      "id": "canary_0",
+      "seed": "HAY5DEEWS1",
+      "numeric_seed": 108745615762077,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    },
+    {
+      "id": "canary_1",
+      "seed": "966CQBA2CF",
+      "numeric_seed": 932305445440685,
+      "k1": 1,
+      "k2": 2,
+      "role": "canary"
+    }
+  ],
+  "eval_seeds": [],
+  "wide_teacher_decisions": [
+    "CardReward",
+    "Shop",
+    "Rest",
+    "Event",
+    "Map",
+    "Treasure",
+    "RelicSelect",
+    "BundleSelect",
+    "CardSelect"
+  ],
+  "max_game_parents": 2,
+  "max_process_calls_per_world": 120,
+  "max_prefix_ordinals": 32,
+  "per_process_timeout_seconds": 180,
+  "total_canary_game_calls_cap": 8,
+  "retries": 0,
+  "training": true,
+  "online_search": false,
+  "distribution": false,
+  "push": false,
+  "merge_with_exp12": false,
+  "merge_with_v2": false,
+  "min_groups_to_train": 80,
+  "official_weights_rel": "weights/ironclad.bin",
+  "official_weights_sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17",
+  "wide_teacher_dll": "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/binary_teacher_wide_20261119/Sts2Sim.dll",
+  "wide_teacher_dll_sha256": "364bc22c9a42eb7a2b49d2bde87e029bc43cc0b502c5e450d3dd5773499b1bd4",
+  "isolated_teacher_dll": "/home/shi/project/sts2ai/eval/stratsearch/multidecision_teacher/binary_teacher_prefix_20261117/Sts2Sim.dll",
+  "isolated_teacher_dll_sha256": "785c6f7b8b2a7e7499c79dcc250d93749f765a4e72b2ce1e7df7e6b02c930155",
+  "official_play_dll": "/home/shi/project/sts2ai/sim/bin/Release/net9.0/Sts2Sim.dll",
+  "official_play_dll_sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63",
+  "mixed_play_dll_for_future_gate": "/home/shi/project/sts2ai/eval/stratsearch/mixed_play_decisions_v3/Sts2Sim.dll",
+  "character": "Ironclad",
+  "ascension": 10,
+  "purpose": "wide_decision_collection_v3",
+  "student_controls": [
+    "CardReward",
+    "Shop",
+    "Rest",
+    "Event",
+    "Map",
+    "Treasure",
+    "RelicSelect",
+    "BundleSelect",
+    "CardSelect"
+  ],
+  "online_eval": "deferred_to_preregistered_gate",
+  "init_from_official_weights": true,
+  "not_using_round1_or_v2_students": true
+}

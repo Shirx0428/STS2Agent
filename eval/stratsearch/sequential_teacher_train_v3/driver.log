@@ -1,0 +1,37 @@
+CANARY {"hkt": "2026-11-19T14:37:19.880780+08:00", "passed": true, "validation_scope": "terminal_summary_only", "full_trajectory_verified": false, "act_mapping_source": "ab06220cd7409e35e242113533a9b51448cc6303 SimMain.cs:201; teacher v1 CurrentActIndex", "canary": "canary_0", "normal_play_vs_offline_greedy": {"won": true, "floor": 49, "act": 3, "steps": 697, "error": "-"}, "normalized_terminal": {"canonical": {"won": true, "floor": 49, "act_index": 2, "steps": 697, "error": null}, "play_act_ordinal_raw": 3, "teacher_act_index_raw": 2, "act_index": 2, "teacher_dead_fact": true, "mapping": "play ordinal minus one vs teacher CurrentActIndex", "full_parity_verified": false}, "complete_parity": {"full_parity_verified": false, "explicit_standard_death_verified": false, "scope": "terminal_summary_only"}, "teacher_reference_seconds": 57.91447461702046, "normal_reference_seconds": 47.1937824980123, "current_public_observation_invariant_to_future_forcing": true, "public_serialization_roundtrip": "C# forward/hash equality enforced for both nodes", "model_feature_keys_exact_allowlist": true, "attempts": []}
+MAIN_START 2026-11-19T14:37:19.880911+08:00 collection_deadline 2026-11-19T20:05:31.649053+08:00
+WORLD world_1 complete sequential_win 1 nodes 32 calls 69
+WORLD world_0 complete sequential_win 1 nodes 32 calls 70
+WORLD world_2 complete sequential_win 1 nodes 32 calls 67
+WORLD world_3 complete sequential_win 0 nodes 32 calls 74
+WORLD world_5 complete sequential_win 0 nodes 32 calls 69
+WORLD world_4 complete sequential_win 1 nodes 32 calls 69
+WORLD world_6 complete sequential_win 0 nodes 32 calls 66
+WORLD world_7 complete sequential_win 1 nodes 32 calls 75
+{"collection": {"n_groups": 256, "n_outcome_pairs": 298, "n_worlds": 8, "n_complete_worlds": 8}}
+{"train": {"epoch": 1, "ce": 0.4552306079422124, "pair": 0.34905240990337916, "kl": 0.0021093059159066896, "loss": 0.806392343249172}}
+{"train": {"epoch": 2, "ce": 0.37898918020073324, "pair": 0.3332875168562168, "kl": 0.011631424895313103, "loss": 0.7239081230945885}}
+{"train": {"epoch": 3, "ce": 0.3476140551501885, "pair": 0.2841719148782431, "kl": 0.012506557326560142, "loss": 0.6442925224546343}}
+{"train": {"epoch": 4, "ce": 0.3088512495451141, "pair": 0.26418630313128233, "kl": 0.015360855191829614, "loss": 0.5883984069805592}}
+{"train": {"epoch": 5, "ce": 0.2923666689894162, "pair": 0.23792206424695905, "kl": 0.01755372393381549, "loss": 0.5478424592874944}}
+{"train": {"epoch": 6, "ce": 0.2628483474254608, "pair": 0.21728309532045387, "kl": 0.018220695317722857, "loss": 0.49835213273763657}}
+{"train": {"epoch": 7, "ce": 0.24263598199468106, "pair": 0.19465117117215414, "kl": 0.020873039873549715, "loss": 0.4581601908430457}}
+{"train": {"epoch": 8, "ce": 0.22881347918882966, "pair": 0.18837923952378333, "kl": 0.02135419493424706, "loss": 0.4385469052940607}}
+{"train": {"epoch": 9, "ce": 0.20343686931300908, "pair": 0.17014633989310823, "kl": 0.025620211352361366, "loss": 0.3992034161929041}}
+{"train": {"epoch": 10, "ce": 0.19001954107079655, "pair": 0.14954788985778578, "kl": 0.025904205540427938, "loss": 0.36547163827344775}}
+{"train": {"epoch": 11, "ce": 0.17360203305725008, "pair": 0.14308329398045316, "kl": 0.02800652789301239, "loss": 0.3446918549016118}}
+{"train": {"epoch": 12, "ce": 0.1588147880975157, "pair": 0.14231193225714378, "kl": 0.032073370268335566, "loss": 0.3332000910304487}}
+{"train": {"epoch": 13, "ce": 0.14875244320137426, "pair": 0.1304473156342283, "kl": 0.03319383831694722, "loss": 0.31239360105246305}}
+{"train": {"epoch": 14, "ce": 0.1405673718545586, "pair": 0.12573779007652774, "kl": 0.03169006438110955, "loss": 0.2979952306486666}}
+{"train": {"epoch": 15, "ce": 0.12960560934152454, "pair": 0.11354988961829804, "kl": 0.03367868435452692, "loss": 0.27683418488595635}}
+{"train": {"epoch": 16, "ce": 0.11867115646600723, "pair": 0.11505015980219468, "kl": 0.035273636371130124, "loss": 0.2689949511550367}}
+{"train": {"epoch": 17, "ce": 0.11201637424528599, "pair": 0.09966672700829804, "kl": 0.03445376534364186, "loss": 0.24613686464726925}}
+{"train": {"epoch": 18, "ce": 0.10108438925817609, "pair": 0.09120640988112427, "kl": 0.03724771726410836, "loss": 0.22953851614147425}}
+{"train": {"epoch": 19, "ce": 0.0916581901255995, "pair": 0.0898887858929811, "kl": 0.03616908914409578, "loss": 0.21771606779657304}}
+{"train": {"epoch": 20, "ce": 0.08357848366722465, "pair": 0.09213387744966894, "kl": 0.03731832280755043, "loss": 0.21303068497218192}}
+{"train": {"epoch": 21, "ce": 0.0784500545123592, "pair": 0.08349180899676867, "kl": 0.04109180317027494, "loss": 0.2030336675234139}}
+{"train": {"epoch": 22, "ce": 0.07663989765569568, "pair": 0.07321964429866057, "kl": 0.041782597778365016, "loss": 0.19164214050397277}}
+{"train": {"epoch": 23, "ce": 0.07523816172033548, "pair": 0.06916004249069374, "kl": 0.04175272327847779, "loss": 0.1861509275622666}}
+{"train": {"epoch": 24, "ce": 0.07251024729339406, "pair": 0.0624540807766607, "kl": 0.0438916168641299, "loss": 0.17885594465769827}}
+{"train": {"epoch": 25, "ce": 0.07816707529127598, "pair": 0.05799930545617826, "kl": 0.03935966518474743, "loss": 0.1755260480567813}}
+FAILED 2026-11-19T18:49:55.052279+08:00

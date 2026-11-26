@@ -1,0 +1,59 @@
+{
+  "status": "STAGE3_PUBLIC_PREDICATES_AND_EVENT_COMPONENT_ONLY_FULL_SAMPLER_NOT_PASSED",
+  "runs": [
+    {
+      "seed": "AX67DW3X0K",
+      "complete": true,
+      "actions": 417,
+      "allPolicyObservationActionHashesEqual": true,
+      "observerChecks": 126,
+      "observerFailures": 0,
+      "forks": 8,
+      "hung": 0,
+      "childErrors": 0,
+      "allForkParentsUnchanged": true,
+      "eventRequests": 8,
+      "completeEligibility": 8,
+      "domainSupported": 8,
+      "publicAdvanceTruthChecks": 16,
+      "publicAdvanceTruthPass": 16
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "complete": true,
+      "actions": 599,
+      "allPolicyObservationActionHashesEqual": true,
+      "observerChecks": 148,
+      "observerFailures": 0,
+      "forks": 7,
+      "hung": 0,
+      "childErrors": 0,
+      "allForkParentsUnchanged": true,
+      "eventRequests": 7,
+      "completeEligibility": 7,
+      "domainSupported": 7,
+      "publicAdvanceTruthChecks": 14,
+      "publicAdvanceTruthPass": 14
+    }
+  ],
+  "totalPredicateChecks": 525,
+  "knownPredicateChecks": 517,
+  "predicateMismatches": 0,
+  "eventComponent": {
+    "status": "EVENT_COMPONENT_UNIFORM_PRIOR_ONLY_NOT_FULL_SAMPLER",
+    "N": 8,
+    "maxProposals": 100000,
+    "requests": 15,
+    "completed": 13,
+    "incomplete": 2,
+    "accepted": 104,
+    "inputHistoryUnchanged": true,
+    "replayCheck": {
+      "sameKey": true,
+      "preActionCRN": true,
+      "differentKey": true
+    },
+    "seconds": 1.0471990679999976,
+    "scope": "No integration into stratplay. Uniform-permutation event component conditional on public eligibility/history, including public Neow/Ancient cursor advances. No actual hidden order or original seed input."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "hkt": "2026-11-17T15:58:57.303711+08:00",
+  "driver_pid": 84263,
+  "active": {},
+  "calls": {
+    "canary_ALL": 3,
+    "world_0": 20,
+    "world_1": 19,
+    "world_2": 14,
+    "world_3": 8
+  },
+  "worlds": {
+    "world_0": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 1
+    },
+    "world_1": {
+      "status": "complete",
+      "grid_cells": 16,
+      "baseline_win": 0
+    },
+    "world_2": {
+      "status": "incomplete_or_error",
+      "grid_cells": 11,
+      "baseline_win": 0
+    },
+    "world_3": {
+      "status": "complete",
+      "grid_cells": 7,
+      "baseline_win": 0
+    }
+  },
+  "seconds_since_driver": 1915.1640455722809,
+  "hard_deadline": "2026-11-17T15:58:57.116907+08:00"
+}

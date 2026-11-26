@@ -1,0 +1,180 @@
+{
+  "hkt": "2026-11-17T01:31:54.157210+08:00",
+  "planned_runs": 256,
+  "attempts_accounted": 256,
+  "validated_terminal_records": 256,
+  "missing_terminal": [],
+  "validation_failures": [],
+  "completed_attempt_prefix": 256,
+  "completed_label_prefix": 256,
+  "normal_outcome_prefix": 256,
+  "normal_prefix_valid_Q": 230,
+  "normal_prefix_positive_Q": 34,
+  "unintervened_count": 26,
+  "unintervened_ids": [
+    "sc_0006",
+    "sc_0021",
+    "sc_0030",
+    "sc_0031",
+    "sc_0033",
+    "sc_0045",
+    "sc_0050",
+    "sc_0065",
+    "sc_0078",
+    "sc_0103",
+    "sc_0108",
+    "sc_0126",
+    "sc_0141",
+    "sc_0150",
+    "sc_0165",
+    "sc_0166",
+    "sc_0176",
+    "sc_0181",
+    "sc_0188",
+    "sc_0200",
+    "sc_0202",
+    "sc_0215",
+    "sc_0221",
+    "sc_0222",
+    "sc_0225",
+    "sc_0239"
+  ],
+  "censored_intervened_ids": [],
+  "valid_Q": 230,
+  "positive_Q": 34,
+  "negative_Q": 196,
+  "terminal_wins": 34,
+  "changed_actions": 176,
+  "class_balance": {
+    "train": {
+      "completed_runs": 192,
+      "terminal_wins": 25,
+      "valid_Q": 170,
+      "positive_Q": 25,
+      "negative_Q": 145,
+      "unintervened": 22,
+      "censored_Q": 0
+    },
+    "validation": {
+      "completed_runs": 64,
+      "terminal_wins": 9,
+      "valid_Q": 60,
+      "positive_Q": 9,
+      "negative_Q": 51,
+      "unintervened": 4,
+      "censored_Q": 0
+    }
+  },
+  "K_support": {
+    "1": {
+      "assigned_complete_runs": 21,
+      "intervened": 21,
+      "valid_Q": 21,
+      "wins_Q": 0
+    },
+    "2": {
+      "assigned_complete_runs": 24,
+      "intervened": 24,
+      "valid_Q": 24,
+      "wins_Q": 3
+    },
+    "3": {
+      "assigned_complete_runs": 17,
+      "intervened": 17,
+      "valid_Q": 17,
+      "wins_Q": 3
+    },
+    "4": {
+      "assigned_complete_runs": 18,
+      "intervened": 18,
+      "valid_Q": 18,
+      "wins_Q": 1
+    },
+    "5": {
+      "assigned_complete_runs": 28,
+      "intervened": 27,
+      "valid_Q": 27,
+      "wins_Q": 5
+    },
+    "6": {
+      "assigned_complete_runs": 17,
+      "intervened": 16,
+      "valid_Q": 16,
+      "wins_Q": 4
+    },
+    "7": {
+      "assigned_complete_runs": 32,
+      "intervened": 28,
+      "valid_Q": 28,
+      "wins_Q": 2
+    },
+    "8": {
+      "assigned_complete_runs": 21,
+      "intervened": 19,
+      "valid_Q": 19,
+      "wins_Q": 0
+    },
+    "9": {
+      "assigned_complete_runs": 16,
+      "intervened": 14,
+      "valid_Q": 14,
+      "wins_Q": 3
+    },
+    "10": {
+      "assigned_complete_runs": 21,
+      "intervened": 13,
+      "valid_Q": 13,
+      "wins_Q": 4
+    },
+    "11": {
+      "assigned_complete_runs": 26,
+      "intervened": 20,
+      "valid_Q": 20,
+      "wins_Q": 6
+    },
+    "12": {
+      "assigned_complete_runs": 15,
+      "intervened": 13,
+      "valid_Q": 13,
+      "wins_Q": 3
+    }
+  },
+  "candidate_count_histogram": {
+    "4": 226,
+    "5": 4
+  },
+  "supported_slots": {
+    "card": 693,
+    "true_skip": 230,
+    "other_alternative": 1
+  },
+  "chosen_kinds": {
+    "card": 172,
+    "true_skip": 57,
+    "other_alternative": 1
+  },
+  "root_floor_distribution": {
+    "min": 1,
+    "max": 35,
+    "mean": 12.582608695652175,
+    "bins": {
+      "floor17to33": 73,
+      "floor1to16": 156,
+      "floor34plus": 1
+    }
+  },
+  "engine_errors": 0,
+  "process_failures": 0,
+  "timeouts": 0,
+  "checks_passed": 7213,
+  "checks_total": 7213,
+  "full256_all_terminal_validated": true,
+  "official_model_unchanged": true,
+  "pinned_binary_unchanged": true,
+  "old_confirm8_used": 0,
+  "training_started": false,
+  "source_dll_sha256": "f440a0aa2eb93568a6bbc5049deaa2f3c272b408e6d7ab55f2a1c7c5d06c5d63",
+  "source_manifest_sha256": "5508a0d1054454eb9d1ef439ba118594820cb682b8aa73730df34a86c5a9d02b",
+  "distribution": "K uniform1..12, not pooled unconditionally with old K1..3 evaluation",
+  "partial_warning": "If incomplete, all retained labels are inventory, not a complete-cohort win-rate estimate. Report predetermined normal prefix plus missing/failures; do not select only fast-finishing outcomes."
+}

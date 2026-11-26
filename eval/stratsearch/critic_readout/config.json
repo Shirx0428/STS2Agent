@@ -1,0 +1,54 @@
+{
+  "frozen_hkt": "2026-11-17T00:11:18.172382+08:00",
+  "stage_started_hkt": "2026-11-17T00:06:00+08:00",
+  "collection_original_deadline_hkt": "2026-11-17T00:33:45.744159+08:00",
+  "wait_absolute_deadline_hkt": "2026-11-17T00:34:30+08:00",
+  "stage_absolute_deadline_hkt": "2026-11-17T00:38:00+08:00",
+  "max_new_game_runs": 0,
+  "collection_source": "eval/stratsearch/critic_intervention/attempt2",
+  "model_count": 1,
+  "model": "fixed PWin logit offset + intercept + two train-only PCA components of frozen candidate-centered policy_mlp penultimate activation",
+  "supervised_parameters": 3,
+  "pca_rank": 2,
+  "pca_data": "TRAIN ONLY; selected p2 minus mean all available actions p2; no labels in PCA",
+  "ridge_lambda": 0.1,
+  "penalize_intercept": true,
+  "coefficient_prior": [
+    0,
+    0,
+    0
+  ],
+  "optimizer": "deterministic convex Newton with backtracking, no val tuning",
+  "max_iterations": 100,
+  "tolerance": 1e-09,
+  "probability_clip": 1e-06,
+  "class_weighting": "none; one root per independent run",
+  "minimum_research_support": {
+    "train_roots": 30,
+    "train_positive": 5,
+    "train_negative": 5,
+    "val_roots": 10,
+    "val_positive": 2,
+    "val_negative": 2
+  },
+  "otherwise": "smoke-only if both training classes; skip fitting if one class or incomplete/failed collection; never present smoke as predictive improvement",
+  "baselines": [
+    "Jeffreys-smoothed training prevalence constant",
+    "official frozen state PWin (V_greedy, ignores actual sampled action; not Q)"
+  ],
+  "validation": "fixed manifest train/validation by whole original seed;8 confirm never read/executed",
+  "bootstrap_replicates": 5000,
+  "bootstrap_rng_seed": 202611170006,
+  "bootstrap_unit": "one validation run; paired indices across predictors; conditional on fitted training data/model, not training/projection uncertainty",
+  "calibration_bins": [
+    0,
+    0.1,
+    0.25,
+    1.000001
+  ],
+  "accuracy_primary": false,
+  "deployment": false,
+  "new_training_checkpoints_under": "this directory only; official weights frozen",
+  "resource": "CPU only,1 process/BLAS thread; wait until existing2 collector parents terminate; no CUDA",
+  "claim_limit": "early first1-3 CardReward root distribution only, no action advantage/online win-rate claim, no deployment/confirm selection"
+}

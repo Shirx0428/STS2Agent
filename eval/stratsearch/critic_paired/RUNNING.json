@@ -1,0 +1,8 @@
+{
+  "pid": 15563,
+  "started_hkt": "2026-11-17T02:23:16.161386+08:00",
+  "hard_deadline_hkt": "2026-11-17T02:46:00+08:00",
+  "max_workers": 2,
+  "mode": "offline labels only; no fork/online choice",
+  "model_sha256": "312a6c04d922ff18d6d289cf5d5cc6831142bc395ce6aa7d3b9d955324fc2e17"
+}

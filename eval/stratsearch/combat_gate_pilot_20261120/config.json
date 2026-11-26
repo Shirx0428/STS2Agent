@@ -1,0 +1,178 @@
+{
+  "status": "RUNNING",
+  "hkt": "2026-11-20T20:20:33.041655+08:00",
+  "n_seeds": 32,
+  "exclusion_union_count": 121832,
+  "output_dir": "/home/shi/project/sts2ai/eval/stratsearch/combat_gate_pilot_20261120",
+  "output_exists": false,
+  "decision_rule": "pilot n=32: b>c and McNemar exact two-sided p<0.05 -> confirmatory fresh n=128; otherwise result stands as recorded; panels never re-rolled or merged",
+  "arms": {
+    "official": "official DLL greedy",
+    "combat": "combat fork search k=3 n=2, out-of-combat greedy"
+  },
+  "seeds": [
+    {
+      "id": "cg_0",
+      "seed": "YMYMB47LHM",
+      "numeric_seed": 1306476822417282
+    },
+    {
+      "id": "cg_1",
+      "seed": "BLVNJJT5XZ",
+      "numeric_seed": 2059325541605623
+    },
+    {
+      "id": "cg_2",
+      "seed": "DAFQF8ZBWR",
+      "numeric_seed": 1572127756195213
+    },
+    {
+      "id": "cg_3",
+      "seed": "7RB2LELYBK",
+      "numeric_seed": 1174978901724437
+    },
+    {
+      "id": "cg_4",
+      "seed": "BD71RND4AU",
+      "numeric_seed": 1718164945403513
+    },
+    {
+      "id": "cg_5",
+      "seed": "GWLB96DKE6",
+      "numeric_seed": 390321382473540
+    },
+    {
+      "id": "cg_6",
+      "seed": "FMB6YZ7UUS",
+      "numeric_seed": 1630127051081109
+    },
+    {
+      "id": "cg_7",
+      "seed": "BVUXA0L5US",
+      "numeric_seed": 1628937568719341
+    },
+    {
+      "id": "cg_8",
+      "seed": "5ZQ83WAFZJ",
+      "numeric_seed": 1152641734369271
+    },
+    {
+      "id": "cg_9",
+      "seed": "SQH4Y3UA7V",
+      "numeric_seed": 1773862014833550
+    },
+    {
+      "id": "cg_10",
+      "seed": "3FJU1EPBNK",
+      "numeric_seed": 1193524254377785
+    },
+    {
+      "id": "cg_11",
+      "seed": "Y27WVRYB5V",
+      "numeric_seed": 1770350126171488
+    },
+    {
+      "id": "cg_12",
+      "seed": "80BW57EDUV",
+      "numeric_seed": 1811499776299732
+    },
+    {
+      "id": "cg_13",
+      "seed": "41P1FBFR2G",
+      "numeric_seed": 976380247793690
+    },
+    {
+      "id": "cg_14",
+      "seed": "U24CRC75CB",
+      "numeric_seed": 689590456781344
+    },
+    {
+      "id": "cg_15",
+      "seed": "T3ST8SKMFF",
+      "numeric_seed": 938675334810433
+    },
+    {
+      "id": "cg_16",
+      "seed": "65NTWMK2CT",
+      "numeric_seed": 1660923724858272
+    },
+    {
+      "id": "cg_17",
+      "seed": "AK52DC2N9H",
+      "numeric_seed": 1049420188168452
+    },
+    {
+      "id": "cg_18",
+      "seed": "R91JTMYDUL",
+      "numeric_seed": 1265075312893487
+    },
+    {
+      "id": "cg_19",
+      "seed": "DA45XLBARD",
+      "numeric_seed": 834508930272841
+    },
+    {
+      "id": "cg_20",
+      "seed": "VDC2H4BH0L",
+      "numeric_seed": 1215249949682663
+    },
+    {
+      "id": "cg_21",
+      "seed": "94W8MRAFJD",
+      "numeric_seed": 822269658846393
+    },
+    {
+      "id": "cg_22",
+      "seed": "NDAMVP8UNY",
+      "numeric_seed": 1983715331279824
+    },
+    {
+      "id": "cg_23",
+      "seed": "T51RX0G75W",
+      "numeric_seed": 1830831175250433
+    },
+    {
+      "id": "cg_24",
+      "seed": "NJFFWDZDKW",
+      "numeric_seed": 1856174280642670
+    },
+    {
+      "id": "cg_25",
+      "seed": "13RNJQU64Y",
+      "numeric_seed": 1950446454168859
+    },
+    {
+      "id": "cg_26",
+      "seed": "1MTNNYBH0A",
+      "numeric_seed": 608081301695239
+    },
+    {
+      "id": "cg_27",
+      "seed": "K49BKFWNW5",
+      "numeric_seed": 358361346179495
+    },
+    {
+      "id": "cg_28",
+      "seed": "7VMD9N8Q7C",
+      "numeric_seed": 742378401513197
+    },
+    {
+      "id": "cg_29",
+      "seed": "23YQYRTFWB",
+      "numeric_seed": 722291477178120
+    },
+    {
+      "id": "cg_30",
+      "seed": "74TX68UPU4",
+      "numeric_seed": 294121864731091
+    },
+    {
+      "id": "cg_31",
+      "seed": "2URSMUVD92",
+      "numeric_seed": 138235034863614
+    }
+  ],
+  "frozen_hkt": "2026-11-20T20:20:33.041791+08:00",
+  "hard_deadline_hkt": "2026-11-21T00:20:33.041791+08:00",
+  "combat_dll_sha256": "ea5e41a8035c05ba4c3a8dc02efc359886c028fa640437005bfb2eec5170e5d3"
+}

@@ -1,0 +1,844 @@
+{
+  "status": "FEASIBILITY_ONLY_NOT_CERTIFIED_NO_POLICY_CHANGES",
+  "driver": {
+    "status": "FEASIBILITY_ONLY_GUARD_NOT_CERTIFIED",
+    "nodes": 8,
+    "forks": 193,
+    "hung": 0,
+    "errors": 0,
+    "changed": 0,
+    "minutes": 4.502906053333334,
+    "runs": [
+      {
+        "seed": "AX67DW3X0K",
+        "Won": false,
+        "floor": 39,
+        "Steps": 449,
+        "error": null
+      },
+      {
+        "seed": "WLHSV4VHNZ",
+        "Won": false,
+        "floor": 43,
+        "Steps": 636,
+        "error": null
+      }
+    ]
+  },
+  "nodes": 8,
+  "nodeTypes": {
+    "CardReward": 3,
+    "Rest": 2,
+    "CardSelect": 2,
+    "Shop": 1
+  },
+  "branches": 193,
+  "statuses": {
+    "REJECT_HIDDEN_OR_OPAQUE": 146,
+    "NEED_SECONDARY": 3,
+    "PROVISIONAL_NORMAL_CALLBACK": 44
+  },
+  "certifiedBranches": 0,
+  "parentAudits": 8,
+  "parentAuditFailures": 0,
+  "guardPatched": 2744,
+  "guardPatchFailures": 0,
+  "guardSkippedGeneric": 18,
+  "metamorphicPairs": [
+    {
+      "node": 1,
+      "action": 2,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 1,
+      "action": 0,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 1,
+      "action": 1,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 1,
+      "action": 3,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 2,
+      "action": 1,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 2,
+      "action": 0,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 2,
+      "action": 2,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 2,
+      "action": 3,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 3,
+      "action": 2,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 3,
+      "action": 0,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 3,
+      "action": 1,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 3,
+      "action": 3,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 0,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 2,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 0,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 2,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 3,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 4,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 5,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 6,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 7,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 8,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 9,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 10,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 11,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 12,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 13,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 4,
+      "action": 1,
+      "secondary": 14,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 0,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 2,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 0,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 2,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 3,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 4,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 5,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 6,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 7,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 8,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 9,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 10,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 11,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 12,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 13,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 5,
+      "action": 1,
+      "secondary": 14,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 8,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 0,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 1,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 2,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 3,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 4,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 5,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 6,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 7,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 9,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 10,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 11,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 12,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 13,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 6,
+      "action": 14,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 8,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 0,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 1,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 2,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 3,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 4,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 5,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 6,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 7,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 9,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 10,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 7,
+      "action": 11,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": false,
+      "scoreAndEncodingEqual": null
+    },
+    {
+      "node": 8,
+      "action": 1,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 0,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 2,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 3,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 4,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 5,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 7,
+      "secondary": -1,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 0,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 1,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 2,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 3,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 4,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 5,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 6,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 7,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 8,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 9,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 10,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 11,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 12,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 13,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    },
+    {
+      "node": 8,
+      "action": 6,
+      "secondary": 14,
+      "sameStatus": true,
+      "bothProvisionalScored": true,
+      "scoreAndEncodingEqual": true
+    }
+  ],
+  "scoreVariation": [
+    {
+      "node": 8,
+      "scoredActions": 22,
+      "distinctDecks": 15,
+      "distinctObservations": 15,
+      "minPWin": 0.007698266,
+      "maxPWin": 0.022857798,
+      "nextTypes": [
+        "Map",
+        "Shop"
+      ]
+    }
+  ],
+  "regression": [
+    {
+      "seed": "AX67DW3X0K",
+      "currentActions": 417,
+      "baselineActions": 417,
+      "fullTraceEqual": true
+    },
+    {
+      "seed": "WLHSV4VHNZ",
+      "currentActions": 599,
+      "baselineActions": 599,
+      "fullTraceEqual": true
+    }
+  ],
+  "refusals": {
+    "hidden_rng_odds_or_queue_type": 84,
+    "hidden_generation_entry": 4,
+    "NEED_SECONDARY": 3,
+    "unapproved_concrete_model_override": 52,
+    "hidden_or_opaque_field_read:PaelsTooth._serializableCards": 6
+  }
+}

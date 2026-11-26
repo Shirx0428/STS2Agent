@@ -1,0 +1,8 @@
+{
+  "driver_pid": 96279,
+  "started_hkt": "2026-11-17T17:49:35.461308+08:00",
+  "absolute_deadline": "2026-11-17T19:49:35.427354+08:00",
+  "config_sha256": "948ea74761f5e9fefca465d49edd179a220df79d4d2b2e1b021341aa9e814335",
+  "mode": "twonode_exp12_diagnostic",
+  "merge_with_pilot4": false
+}

@@ -1,0 +1,5 @@
+{
+  "status": "FAILED",
+  "error": "[Errno 2] No such file or directory: '/home/shi/project/sts2ai/eval/stratsearch/oracle_bound_20261120/official_runs/VBFFHEGVQ3.json'",
+  "hkt": "2026-11-20T16:20:22.340512+08:00"
+}
